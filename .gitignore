@@ -13,24 +13,17 @@
 *.png
 *.jpg
 *.jpeg
-
-# Narration chunks
-narration_chunks/
-narration_chunks_s3/
-narration_chunks_test/
-
-# Video segments
-visuals/segments/
+*.heic
 
 # Word documents
 *.docx
 
-# STT output
-*_stt.json
+# STT cache
+stories/*/narration/stt.json
 
 # YouTube upload results
-youtube_upload_result.json
-youtube_upload.json
+stories/*/upload/upload.json
+stories/*/upload/result.json
 
 # macOS
 .DS_Store
