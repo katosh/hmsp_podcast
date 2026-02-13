@@ -81,7 +81,7 @@ Podcast ────────────────────── prepa
 
 **Orchestrator:** Claude Code. Writes the story, all Python scripts, all prompts, all metadata. Human directs and curates.
 
-**Runtime:** All scripts use [PEP 723](https://peps.python.org/pep-0723/) inline metadata and run via `uv run` — no virtual environment management needed.
+**Runtime:** All scripts use [PEP 723](https://peps.python.org/pep-0723/) inline metadata and run via `uv run` — no virtual environment management needed. **Never use bare `python3` — always `uv run`**, even for one-off scripts and ad-hoc analysis. This ensures dependency resolution is consistent and reproducible.
 
 **Convention:** Every script takes a story directory as its first argument:
 ```bash
