@@ -30,6 +30,7 @@ ANIM_DUR = 8.0
 CRF = "18"
 PRESET = "fast"
 KB_PRESETS = ["zoom_in", "pan_right", "zoom_out", "pan_left"]
+KB_QUIZ_PRESETS = ["zoom_in", "zoom_out"]  # gentle motion for text readability
 UPSCALE_W = 5120
 
 
@@ -58,29 +59,31 @@ def run_ffmpeg(args: list[str], desc: str = ""):
         raise RuntimeError(f"ffmpeg failed: {desc}")
 
 
-def zoompan_filter(duration: float, preset: str) -> str:
+def zoompan_filter(duration: float, preset: str,
+                   zoom_range: float = 0.15) -> str:
     frames = int(duration * FPS)
     if preset == "zoom_in":
-        z = f"'1.0+0.15*(on/{frames})'"
+        z = f"'1.0+{zoom_range}*(on/{frames})'"
         x = "'(iw-ow/zoom)/2'"
         y = "'(ih-oh/zoom)/2'"
     elif preset == "zoom_out":
-        z = f"'1.15-0.15*(on/{frames})'"
+        z = f"'{1.0 + zoom_range}-{zoom_range}*(on/{frames})'"
         x = "'(iw-ow/zoom)/2'"
         y = "'(ih-oh/zoom)/2'"
     elif preset == "pan_right":
-        z = "'1.15'"
+        z = f"'{1.0 + zoom_range}'"
         x = f"'(iw-ow/zoom)*(on/{frames})'"
         y = "'(ih-oh/zoom)/2'"
     else:
-        z = "'1.15'"
+        z = f"'{1.0 + zoom_range}'"
         x = f"'(iw-ow/zoom)*(1-on/{frames})'"
         y = "'(ih-oh/zoom)/2'"
     return f"zoompan=z={z}:x={x}:y={y}:d={frames}:s={WIDTH}x{HEIGHT}:fps={FPS}"
 
 
-def create_zoompan_clip(image_path, duration, preset, output):
-    zp = zoompan_filter(duration, preset)
+def create_zoompan_clip(image_path, duration, preset, output,
+                        zoom_range: float = 0.15):
+    zp = zoompan_filter(duration, preset, zoom_range)
     run_ffmpeg([
         "-i", str(image_path),
         "-vf", f"scale={UPSCALE_W}:-1,{zp}",
@@ -145,13 +148,14 @@ def chain_xfade(clip_paths, output):
 
 
 def create_segment(img_idx, image_path, duration, preset, anim_info,
-                   visuals_dir, segments_dir):
+                   visuals_dir, segments_dir, zoom_range: float = 0.15):
     segment_path = segments_dir / f"segment_{img_idx:02d}.mp4"
     if segment_path.exists() and segment_path.stat().st_size > 1000:
         return segment_path
 
     if anim_info is None:
-        create_zoompan_clip(image_path, duration, preset, segment_path)
+        create_zoompan_clip(image_path, duration, preset, segment_path,
+                            zoom_range)
         return segment_path
 
     if duration <= ANIM_DUR + 4:
@@ -173,7 +177,7 @@ def create_segment(img_idx, image_path, duration, preset, anim_info,
         still_dur = (t - current) + extra_per_still
         if still_dur >= 2.0:
             p = segments_dir / f"_still_{img_idx:02d}_{len(sub_clips):02d}.mp4"
-            create_zoompan_clip(image_path, still_dur, preset, p)
+            create_zoompan_clip(image_path, still_dur, preset, p, zoom_range)
             sub_clips.append(p)
         sub_clips.append(anim_clip)
         current = t + ANIM_DUR
@@ -181,7 +185,7 @@ def create_segment(img_idx, image_path, duration, preset, anim_info,
     remaining = (duration - current) + extra_per_still
     if remaining >= 2.0:
         p = segments_dir / f"_still_{img_idx:02d}_{len(sub_clips):02d}.mp4"
-        create_zoompan_clip(image_path, remaining, preset, p)
+        create_zoompan_clip(image_path, remaining, preset, p, zoom_range)
         sub_clips.append(p)
 
     chain_xfade(sub_clips, segment_path)
@@ -233,22 +237,47 @@ def main():
     segments_dir = visuals_dir / "segments"
 
     manifest = json.loads((visuals_dir / "manifest.json").read_text())
-    image_files = [m["file"] or f"{m['index']:02d}_{m['name']}.png"
-                   for m in manifest]
+    image_files = {m["index"]: m["file"] or f"{m['index']:02d}_{m['name']}.png"
+                   for m in manifest}
+
+    # Build quiz card image paths (indices 30+)
+    quiz_cfg = video_cfg.get("quiz", [])
+    quiz_indices: set[int] = set()
+    quiz_dir = visuals_dir / "quiz"
+    manifest_max = max(image_files.keys()) if image_files else -1
+    quiz_start = manifest_max + 1
+
+    for i, q in enumerate(quiz_cfg):
+        q_idx = quiz_start + 2 * i
+        a_idx = quiz_start + 2 * i + 1
+        image_files[q_idx] = str(
+            quiz_dir / f"q_{i:02d}_{q['word']}.png")
+        image_files[a_idx] = str(
+            quiz_dir / f"a_{i:02d}_{q['word']}.png")
+        quiz_indices.add(q_idx)
+        quiz_indices.add(a_idx)
 
     chapters = ffprobe_chapters(audio_file)
     audio_dur = ffprobe_duration(audio_file)
     timeline = calculate_timeline(chapters, chapter_images)
     title = config.get("title", story_dir.name)
+    max_idx = max(idx for idx, _, _ in timeline)
 
     print(f"Audio:    {audio_dur:.1f}s ({audio_dur/60:.0f}m{audio_dur%60:.0f}s)")
     print(f"Segments: {len(timeline)}")
+    if quiz_indices:
+        print(f"Quiz:     {len(quiz_cfg)} questions, "
+              f"{len(quiz_indices)} cards")
     print(f"Output:   {output_file}\n")
 
     total_anim = 0
     for img_idx, start, duration in timeline:
+        is_quiz = img_idx in quiz_indices
         anim = animations.get(img_idx)
-        preset = KB_PRESETS[img_idx % len(KB_PRESETS)]
+        if is_quiz:
+            preset = KB_QUIZ_PRESETS[img_idx % len(KB_QUIZ_PRESETS)]
+        else:
+            preset = KB_PRESETS[img_idx % len(KB_PRESETS)]
         mm, ss = divmod(int(start), 60)
         if anim:
             ins = calculate_insertions(duration, anim["loopable"])
@@ -256,12 +285,14 @@ def main():
             anim_str = f" \u2605 anim \u00d7{len(ins)}"
         else:
             anim_str = ""
+        tag = " [quiz]" if is_quiz else ""
         seg_path = segments_dir / f"segment_{img_idx:02d}.mp4"
         done = seg_path.exists() and seg_path.stat().st_size > 1000
         status = "DONE" if done else "    "
+        fname = Path(image_files[img_idx]).name
         print(f"  {img_idx:2d}. [{status}] {mm:02d}:{ss:02d}  "
               f"{duration:5.1f}s  {preset:<10s} "
-              f"{image_files[img_idx]}{anim_str}")
+              f"{fname}{anim_str}{tag}")
 
     print(f"\n  Animation coverage: {total_anim:.0f}s of {audio_dur:.0f}s "
           f"({total_anim/audio_dur*100:.1f}%)")
@@ -275,22 +306,34 @@ def main():
     t0 = time_mod.time()
 
     for img_idx, start, duration in timeline:
-        image_path = visuals_dir / image_files[img_idx]
-        preset = KB_PRESETS[img_idx % len(KB_PRESETS)]
+        is_quiz = img_idx in quiz_indices
+        # Quiz card paths are absolute; scene images are relative to visuals_dir
+        img_file = image_files[img_idx]
+        image_path = (Path(img_file) if Path(img_file).is_absolute()
+                      else visuals_dir / img_file)
+        if is_quiz:
+            preset = KB_QUIZ_PRESETS[img_idx % len(KB_QUIZ_PRESETS)]
+            zoom_range = 0.05
+        else:
+            preset = KB_PRESETS[img_idx % len(KB_PRESETS)]
+            zoom_range = 0.15
         anim = animations.get(img_idx)
         seg_path = segments_dir / f"segment_{img_idx:02d}.mp4"
 
         if seg_path.exists() and seg_path.stat().st_size > 1000:
-            print(f"  [{img_idx:2d}/29] {image_files[img_idx]} \u2014 SKIP (exists)")
+            print(f"  [{img_idx:2d}/{max_idx}] "
+                  f"{image_path.name} \u2014 SKIP (exists)")
             continue
 
         label = "animated" if anim else preset
-        print(f"  [{img_idx:2d}/29] {image_files[img_idx]} ({label}, "
+        if is_quiz:
+            label = f"quiz-{preset}"
+        print(f"  [{img_idx:2d}/{max_idx}] {image_path.name} ({label}, "
               f"{duration:.0f}s)...", end="", flush=True)
 
         seg_t0 = time_mod.time()
         create_segment(img_idx, image_path, duration, preset, anim,
-                       visuals_dir, segments_dir)
+                       visuals_dir, segments_dir, zoom_range)
         elapsed = time_mod.time() - seg_t0
         size_mb = seg_path.stat().st_size / (1024 * 1024)
         print(f" \u2713 {size_mb:.1f}MB ({elapsed:.0f}s)")

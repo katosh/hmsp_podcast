@@ -273,3 +273,178 @@ The salon on the Rue Saint-Honore is gone. Its walls have been rebuilt, its furn
 <break time="2.0s" />
 
 The End.
+
+<break time="5.0s" />
+
+%% VOICE: stability=0.55 similarity=0.75 style=0.20 speed=0.90
+%% NOTE: Vocabulary Review
+
+Now let us revisit some of the remarkable words you encountered in this story. You will hear each word in the context where it first appeared. Take a moment to recall its meaning — then listen for an explanation that brings the word to life once more.
+
+<break time="3.0s" />
+
+%% QUIZ: word=caliginous image=2
+We described the lanes of Paris as caliginous — where daylight barely penetrated. <break time="1.0s" /> What does caliginous mean?
+
+<break time="5.0s" />
+
+Caliginous means dark and misty, thick with murky gloom. Picture those narrow alleys so starved of sunlight that even at noon, you would need a lantern to read the shop signs above your head.
+
+<break time="3.0s" />
+
+%% QUIZ: word=coruscating image=3
+Marguerite was led up a staircase lit by coruscating chandeliers. <break time="1.0s" /> What does coruscating mean?
+
+<break time="5.0s" />
+
+Coruscating means sparkling or glittering with flashes of light. Imagine a chandelier so alive with reflected candlelight that the crystals seem to throw off tiny stars with every tremor of air.
+
+<break time="3.0s" />
+
+%% QUIZ: word=facund image=4
+Diderot was facund in a way that seemed almost involuntary. <break time="1.0s" /> What does facund mean?
+
+<break time="5.0s" />
+
+Facund means powerfully eloquent — fluent and persuasive in speech. A facund orator does not merely communicate ideas; he makes you feel them, as though the words themselves had weight and temperature.
+
+<break time="3.0s" />
+
+%% QUIZ: word=pauciloquent image=5
+D'Alembert, by contrast, was pauciloquent and wry. <break time="1.0s" /> What does pauciloquent mean?
+
+<break time="5.0s" />
+
+Pauciloquent means using very few words. A pauciloquent speaker says in one sentence what others require a paragraph to express — not from poverty of thought but from an exacting economy of language.
+
+<break time="3.0s" />
+
+%% QUIZ: word=rebarbative image=4
+There was nothing rebarbative about Diderot's learning. <break time="1.0s" /> What does rebarbative mean?
+
+<break time="5.0s" />
+
+Rebarbative means unappealing or objectionable — repellent in the way that dense, showy erudition can be when wielded to intimidate rather than to illuminate. A rebarbative lecture sends its audience reaching for the door.
+
+<break time="3.0s" />
+
+%% QUIZ: word=selcouth image=8
+Rousseau was described as a selcouth figure in his Armenian caftan. <break time="1.0s" /> What does selcouth mean?
+
+<break time="5.0s" />
+
+Selcouth means strange and unfamiliar, yet wonderful — a word that captures the feeling of encountering something so foreign it leaves you uncertain whether to be fascinated or unsettled. A selcouth visitor arrives from a world whose rules are not your own.
+
+<break time="3.0s" />
+
+%% QUIZ: word=limerence image=7
+Julie confided to Marguerite the limerence she felt for d'Alembert. <break time="1.0s" /> What does limerence mean?
+
+<break time="5.0s" />
+
+Limerence is an intense, involuntary state of romantic infatuation — the kind of longing that makes concentration impossible and turns every mundane moment into either agony or ecstasy, depending on whether the beloved is present or absent.
+
+<break time="3.0s" />
+
+%% QUIZ: word=schadenfreude image=9
+Some onlookers watched the quarrel between Diderot and Rousseau with schadenfreude. <break time="1.0s" /> What does schadenfreude mean?
+
+<break time="5.0s" />
+
+Schadenfreude is the pleasure derived from witnessing another's misfortune — that guilty satisfaction you feel when a rival stumbles, even as your better self knows you should offer a hand.
+
+<break time="3.0s" />
+
+%% QUIZ: word=munificent image=10
+D'Holbach was described as a munificent German baron. <break time="1.0s" /> What does munificent mean?
+
+<break time="5.0s" />
+
+Munificent means extraordinarily generous — lavish in giving, on a scale that astonishes. A munificent host does not merely feed his guests; he overwhelms them with abundance until they suspect his generosity is itself a philosophical argument.
+
+<break time="3.0s" />
+
+%% QUIZ: word=iconoclastic image=10
+At d'Holbach's table, the most iconoclastic minds in Europe gathered. <break time="1.0s" /> What does iconoclastic mean?
+
+<break time="5.0s" />
+
+Iconoclastic means attacking or overthrowing cherished beliefs and institutions — smashing the sacred images, whether literal or figurative. An iconoclast does not merely disagree with tradition; he questions whether tradition deserves to exist at all.
+
+<break time="3.0s" />
+
+%% QUIZ: word=encomium image=12
+A single encomium from Voltaire's pen bestowed more kudos than a lifetime of lesser acclaim. <break time="1.0s" /> What does encomium mean?
+
+<break time="5.0s" />
+
+An encomium is a formal expression of high praise — a tribute so eloquent and deliberate that it elevates its subject in the eyes of everyone who reads it. Voltaire's encomia could launch a career with a single paragraph.
+
+<break time="3.0s" />
+
+%% QUIZ: word=insouciant image=13
+Morellet emerged from the Bastille with insouciant pride. <break time="1.0s" /> What does insouciant mean?
+
+<break time="5.0s" />
+
+Insouciant means showing a casual lack of concern — a breezy indifference to danger or consequence. An insouciant prisoner treats his cell as a temporary inconvenience rather than a catastrophe, and writes about it afterward as though describing a holiday.
+
+<break time="3.0s" />
+
+%% QUIZ: word=euphonious image=16
+Julie's voice was euphonious — warm, musical, capable of modulating from playful to profound. <break time="1.0s" /> What does euphonious mean?
+
+<break time="5.0s" />
+
+Euphonious means pleasing to the ear — having a sweet, harmonious sound. A euphonious voice is one you could listen to for hours without fatigue, because its very timbre is a form of music.
+
+<break time="3.0s" />
+
+%% QUIZ: word=propinquity image=15
+Julie established herself in lodgings on the same street as du Deffand — a propinquity that must have been excruciating. <break time="1.0s" /> What does propinquity mean?
+
+<break time="5.0s" />
+
+Propinquity means physical nearness or proximity — closeness in space. The propinquity of a rival or a former friend can transform a familiar street into a minefield of accidental encounters.
+
+<break time="3.0s" />
+
+%% QUIZ: word=sehnsucht image=20
+Marguerite felt something closer to sehnsucht — that untranslatable ache for a wholeness that perhaps never existed. <break time="1.0s" /> What does sehnsucht mean?
+
+<break time="5.0s" />
+
+Sehnsucht is a German word for a deep, inconsolable longing — an ache for something you cannot name, a yearning for a place or a time or a state of being that may never have existed. It is the homesickness of the soul for a home it has never known.
+
+<break time="3.0s" />
+
+%% QUIZ: word=antediluvian image=24
+The Estates-General's procedures were encumbered by antediluvian protocols. <break time="1.0s" /> What does antediluvian mean?
+
+<break time="5.0s" />
+
+Antediluvian means extremely old or outdated — literally, from before the biblical flood. An antediluvian institution is one so ancient and fossilized that it belongs to a different era entirely, stubbornly persisting long after the world has moved on.
+
+<break time="3.0s" />
+
+%% QUIZ: word=lugubrious image=27
+The Terror brought lugubrious tumbrils rattling through streets once filled with philosophic debate. <break time="1.0s" /> What does lugubrious mean?
+
+<break time="5.0s" />
+
+Lugubrious means looking or sounding sad and dismal — mournful to the point of exaggeration. A lugubrious procession moves with the heavy solemnity of grief made public, turning every street it passes through into a corridor of sorrow.
+
+<break time="3.0s" />
+
+%% QUIZ: word=perduring image=29
+The ideas the salons had revealed proved more perduring than the chandeliers that held the light. <break time="1.0s" /> What does perduring mean?
+
+<break time="5.0s" />
+
+Perduring means lasting indefinitely — enduring through time without fading or diminishing. A perduring idea is one that outlives the people who conceived it, the buildings where it was spoken, and the century that gave it birth.
+
+<break time="3.0s" />
+
+That concludes our vocabulary review. These eighteen words are now part of your working vocabulary — not as definitions memorized from a list, but as living instruments of thought, forged in the context of a story that gave each one its meaning.
+
+<break time="3.0s" />
