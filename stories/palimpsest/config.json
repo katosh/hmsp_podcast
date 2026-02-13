@@ -1,5 +1,48 @@
 {
-  "title": "The Palimpsest of Human Trafficking",
+  "title": "The Palimpsest of Ashworth Hall",
   "artist": "Dominik J. Otto",
-  "voice_id": "lfBVYbXnblkOddWFfEIg"
+  "album": "Rare Vocabulary in Context",
+  "year": "2026",
+  "voice_id": "e5WNhrdI30aXpS2RSGm1",
+  "video": {
+    "chapter_images": [],
+    "quiz": [
+      {"word": "tenebrous", "image": 1, "question": "What does tenebrous mean?", "definition": "Dark and gloomy, shrouded in deep shadow"},
+      {"word": "palimpsest", "image": 1, "question": "What does palimpsest mean?", "definition": "A manuscript with traces of earlier, erased writing"},
+      {"word": "chicanery", "image": 2, "question": "What does chicanery mean?", "definition": "Trickery or deception through manipulation"},
+      {"word": "perspicacious", "image": 3, "question": "What does perspicacious mean?", "definition": "Having keen insight and understanding"},
+      {"word": "meretricious", "image": 4, "question": "What does meretricious mean?", "definition": "Superficially attractive but lacking real value"},
+      {"word": "sesquipedalian", "image": 5, "question": "What does sesquipedalian mean?", "definition": "Using excessively long words"},
+      {"word": "stentorian", "image": 4, "question": "What does stentorian mean?", "definition": "Extremely loud and powerful"},
+      {"word": "iconoclast", "image": 5, "question": "What does iconoclast mean?", "definition": "One who attacks cherished beliefs and institutions"},
+      {"word": "pusillanimous", "image": 8, "question": "What does pusillanimous mean?", "definition": "Lacking courage or determination; cowardly"},
+      {"word": "toska", "image": 6, "question": "What does toska mean?", "definition": "Deep spiritual anguish without specific cause"},
+      {"word": "fugacious", "image": 8, "question": "What does fugacious mean?", "definition": "Fleeting and transient, lasting only an instant"},
+      {"word": "stygian", "image": 10, "question": "What does stygian mean?", "definition": "Extremely dark, like the River Styx"},
+      {"word": "mephitic", "image": 10, "question": "What does mephitic mean?", "definition": "Foul-smelling and poisonous"},
+      {"word": "casuistry", "image": 12, "question": "What does casuistry mean?", "definition": "Clever but unsound moral reasoning"},
+      {"word": "ignominy", "image": 14, "question": "What does ignominy mean?", "definition": "Public shame or disgrace"},
+      {"word": "mendacity", "image": 16, "question": "What does mendacity mean?", "definition": "Habitual untruthfulness and deception"},
+      {"word": "crepuscular", "image": 17, "question": "What does crepuscular mean?", "definition": "Relating to twilight, dim and uncertain"},
+      {"word": "indefatigable", "image": 17, "question": "What does indefatigable mean?", "definition": "Persisting tirelessly, never flagging"}
+    ],
+    "animations": {}
+  },
+  "podcast": {
+    "genre": "Podcast",
+    "language": "eng",
+    "description": "A thirty-minute audiobook that teaches rare English vocabulary through vivid fiction. Follow archivist Eleanor Vance as she uncovers decades of corruption hidden in the palimpsest pages of a university's founding documents.",
+    "chapter_art": {
+      "Title": 0,
+      "Part I": 1,
+      "Part II": 4,
+      "Part III": 6,
+      "Part IV": 8,
+      "Part V": 9,
+      "Part VI": 10,
+      "Part VII": 12,
+      "Part VIII": 14,
+      "Part IX": 16
+    }
+  }
 }

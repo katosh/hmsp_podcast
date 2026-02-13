@@ -1,0 +1,75 @@
+[
+  {
+    "title": "Title",
+    "start": 0.0,
+    "end": 3.88
+  },
+  {
+    "title": "Part 1",
+    "title_text": "Part One: The Nascent Discovery.",
+    "start": 6.9,
+    "header_end": 10.26,
+    "end": 162.89
+  },
+  {
+    "title": "Part 2",
+    "title_text": "Part Two: The Characters Emerge.",
+    "start": 165.9,
+    "header_end": 169.3,
+    "end": 365.62
+  },
+  {
+    "title": "Part 3",
+    "title_text": "Part Three:The conspiracy deepens.",
+    "start": 369.46,
+    "header_end": 373.219,
+    "end": 565.8
+  },
+  {
+    "title": "Part 4",
+    "title_text": "Part four, the iconoclast's warning.",
+    "start": 569.22,
+    "header_end": 572.46,
+    "end": 688.98
+  },
+  {
+    "title": "Part 5",
+    "title_text": "Part fi, the gathering storm.",
+    "start": 692.0,
+    "header_end": 694.94,
+    "end": 844.482
+  },
+  {
+    "title": "Part 6",
+    "title_text": "Part 6: The Revelation.",
+    "start": 848.812,
+    "header_end": 851.112,
+    "end": 1000.432
+  },
+  {
+    "title": "Part 7",
+    "title_text": "Part 7: The Confrontation.",
+    "start": 1003.472,
+    "header_end": 1006.972,
+    "end": 1310.192
+  },
+  {
+    "title": "Part 8",
+    "title_text": "Part 8. The aftermath.",
+    "start": 1313.232,
+    "header_end": 1315.952,
+    "end": 1595.476
+  },
+  {
+    "title": "Part 9",
+    "title_text": "Part 9. Epilogue.",
+    "start": 1599.576,
+    "header_end": 1602.376,
+    "end": 1813.476
+  },
+  {
+    "title": "Vocabulary Review",
+    "start": 1818.809342,
+    "end": 2423.890431
+  }
+]
