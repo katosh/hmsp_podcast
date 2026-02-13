@@ -125,6 +125,7 @@ stories/{story}/
 │   ├── NN_scene_name.png       # Illustrations
 │   ├── NN_scene_name.mp4       # Animations (subset)
 │   ├── quiz/                   # Quiz card overlays (Step 7.5)
+│   │   ├── cover.png           # Quiz intro cover card
 │   │   ├── q_NN_word.png       # Question cards
 │   │   └── a_NN_word.png       # Answer cards
 │   ├── segments/               # Intermediate video segments
@@ -142,7 +143,7 @@ stories/{story}/
     ├── chapters.json           # Podcasting 2.0 chapter file
     ├── feed.xml                # RSS feed template
     ├── subtitles.vtt           # WebVTT transcript
-    ├── chapter_guide.txt       # Copy-paste data for hosting dashboard
+    ├── chapter_entry_guide.txt # Copy-paste data for hosting dashboard
     ├── descriptions.txt        # Show and episode descriptions
     └── art/                    # Square chapter artwork (3000×3000)
         └── NN_scene_name.jpg
@@ -687,16 +688,18 @@ Without them, the same character may look different in every scene. A character 
 
 **Historical characters:** Use the reference portraits collected in Step 5 as the primary anchor. The sheet expands a single portrait into multiple angles and poses while staying faithful to the known likeness. Include the original reference painting in every generation call.
 
-**Fictional characters:** Generate from scratch based on the character description in the story and reference document. The first generation establishes the canonical look; subsequent angles reference that first image.
+**Fictional characters:** Design deliberately before generating. For each character, write a detailed visual brief in `reference.md` specifying: age, build, coloring, face shape, distinctive features, and signature styling. Clothing communicates character: an archivist in a worn cardigan tells a different story than one in a crisp blazer. Make every choice deliberate. Generate from the description; the first successful generation establishes the canonical look.
 
 ### What each sheet contains
 
-1. **Face — front view** — neutral expression, clear lighting, head and shoulders
-2. **Face — three-quarter view** — the angle most commonly used in scene illustrations
-3. **Full body** — standing pose showing costume, build, posture, proportions
-4. **Expression range** (optional) — 2–3 key emotional states the character displays in the story
+A single composite image showing the character from multiple angles, establishing their canonical appearance for all subsequent illustrations:
 
-All views must use the same period-authentic costume and the same physical features.
+1. **Face — front view** — neutral expression, clear even lighting, head and shoulders
+2. **Face — three-quarter view** — the angle most commonly used in scene illustrations
+3. **Full body** — standing pose showing build, posture, proportions, and signature outfit
+4. **Styling sample** — the character's signature wardrobe, accessories, and grooming as a deliberate design statement. Clothing, accessories, and grooming are character-building choices, not afterthoughts.
+
+All views must maintain consistent physical features, coloring, and costume across angles. The sheet is the single visual source of truth for what this person looks like — every subsequent illustration references it.
 
 ### Script
 `generate_character_sheets.py`
@@ -866,6 +869,16 @@ uv run generate_quiz_cards.py stories/salon --confirm     # generate all
 - `visuals/manifest.json` — maps image indices to filenames
 - `visuals/*.png` — scene illustrations (used as card backgrounds)
 
+### Cover card
+
+A **cover card** (`visuals/quiz/cover.png`) displays during the quiz intro narration (~20 seconds of "Now let us revisit some of the remarkable words...") before the first vocabulary word begins. Without it, the first question card appears immediately when the chapter starts, causing every card to display ~20 seconds too early.
+
+- Background: title card image (index 0) with heavy dark overlay
+- Title: "Vocabulary Review" in large gold text
+- Bullet points in white describing the quiz format
+- Subtitle: word count in italic grey
+- Generated automatically alongside Q&A cards (skipped if already exists)
+
 ### For each quiz question, generates two images:
 
 1. **Question card** (`visuals/quiz/q_NN_word.png`):
@@ -919,9 +932,13 @@ uv run assemble_video.py stories/salon --confirm     # build
 
 ### Timeline structure
 
-Chapter boundaries come from the M4B audiobook's embedded chapter markers. Images are assigned to chapters, then divided equally by duration within each chapter.
+Image timing is driven by audio timestamps, not equal division. Two sources provide the timestamps:
 
-**Quiz chapter:** The Vocabulary Review chapter gets its own entry in `chapter_images`. Quiz card indices (30+) alternate question/answer pairs — each pair displays during the narration of that question. The quiz card images are loaded from `visuals/quiz/` and assembled with gentle Ken Burns motion (5% zoom) to keep text readable. No animations are used in the quiz chapter.
+**Story chapters (manifest timestamps):** Each entry in `visuals/manifest.json` has a `"timestamp": "MM:SS"` field indicating when that scene begins in the narration. The first image of each chapter starts at the chapter boundary (from M4B chapter markers); subsequent images start at their manifest timestamp; the last image extends to the chapter end. This produces variable durations per image that match the actual narration.
+
+**Quiz chapter (SRT timestamps):** The vocabulary review chapter uses timestamps extracted from `narration/subtitles.srt`. For each quiz word, the script finds the first subtitle cue containing that word after the chapter start. The cover card (auto-detected from `visuals/quiz/cover.png`) absorbs the intro narration. Each question card starts when its word appears in the audio; each answer card starts at the midpoint between its word and the next. Quiz cards use gentle Ken Burns motion (5% zoom) to keep text readable. No animations are used in the quiz chapter.
+
+**Fallback:** If a chapter has fewer than two timestamped images, equal division is used.
 
 ### Ken Burns effects
 
@@ -1150,8 +1167,9 @@ Provide both ID3 CHAP and Podcasting 2.0 JSON for maximum compatibility.
 6. Embed CTOC frame for chapter navigation
 7. Generate `chapters.json` (Podcasting 2.0, per-scene granularity)
 8. Generate `feed.xml` (RSS 2.0 + iTunes + Podcasting 2.0 namespaces)
-9. Convert SRT to WebVTT → `podcast/subtitles.vtt`
-10. Generate `chapter_guide.txt` — copy-paste reference for hosting dashboard
+9. Convert `narration/subtitles.srt` to WebVTT → `podcast/subtitles.vtt`
+10. Generate `chapter_entry_guide.txt` — copy-paste chapter data for hosting dashboard
+11. Generate `descriptions.txt` — show-level and episode descriptions (includes YouTube link from `upload/result.json` if available)
 
 ### Output
 
@@ -1162,8 +1180,8 @@ All output goes to `stories/{story}/podcast/`:
 | `podcast.mp3` | Enhanced MP3 with chapters, artwork, metadata, transcript |
 | `chapters.json` | Podcasting 2.0 chapter file |
 | `feed.xml` | RSS feed template |
-| `subtitles.vtt` | WebVTT transcript |
-| `chapter_guide.txt` | Copy-paste chapter data for hosting dashboard |
+| `subtitles.vtt` | WebVTT transcript (converted from SRT) |
+| `chapter_entry_guide.txt` | Copy-paste chapter data for hosting dashboard |
 | `descriptions.txt` | Show and episode descriptions |
 | `art/*.jpg` | Square chapter artworks + cover (3000×3000) |
 
