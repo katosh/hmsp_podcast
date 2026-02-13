@@ -18,6 +18,10 @@
 # Word documents
 *.docx
 
+# Intermediate build artifacts (ffmpeg concat lists, chapter metadata)
+**/filelist.txt
+**/ffmetadata.txt
+
 # STT cache
 stories/*/narration/stt.json
 
