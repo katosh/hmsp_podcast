@@ -20,6 +20,7 @@
 
 # Intermediate build artifacts (ffmpeg concat lists, chapter metadata)
 **/filelist.txt
+**/append_list.txt
 **/ffmetadata.txt
 
 # STT cache
