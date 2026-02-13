@@ -9,6 +9,8 @@ Square 3000x3000 artwork showing the diversity of topics
 (historical, scientific, philosophical) unified by the theme
 of rare vocabulary. Must be readable at small sizes.
 
+This is a show-level asset, not per-story. Output goes to podcast/.
+
 Usage:
   uv run generate_podcast_cover.py
 """
@@ -25,20 +27,21 @@ from PIL import Image
 
 API_KEY = os.environ.get("GOOGLE_API_KEY", "")
 MODEL = "gemini-3-pro-image-preview"
-OUTPUT = Path("/Users/dotto/Projects/english/podcast/art/cover_hmsp.png")
+SCRIPT_DIR = Path(__file__).resolve().parent
+OUTPUT = SCRIPT_DIR / "podcast" / "cover_hmsp.png"
 
-PROMPT = """Design a square podcast cover art for a show called "HMSP" (which stands for Hippopotomonstrosesquippedaliophobia — the fear of long words).
+PROMPT = """Design a square podcast cover art for a show called "HMSP" (which stands for Hippopotomonstrosesquippedaliophobia \u2014 the fear of long words).
 
 The cover must:
 - Feature the letters "HMSP" large and centered, in an elegant serif typeface
 - Below in smaller text: "hippopotomonstrosesquippedaliophobia"
 - Rich, dark background (deep navy or black) with golden/amber luminous elements
-- Around the typography, arrange a subtle collage of visual motifs representing diverse knowledge domains: an antique globe, astronomical instruments, botanical illustrations, architectural fragments, chemical apparatus, ancient manuscripts, a compass rose, musical notation — all rendered as golden line art or faintly glowing etchings emerging from the dark background
+- Around the typography, arrange a subtle collage of visual motifs representing diverse knowledge domains: an antique globe, astronomical instruments, botanical illustrations, architectural fragments, chemical apparatus, ancient manuscripts, a compass rose, musical notation \u2014 all rendered as golden line art or faintly glowing etchings emerging from the dark background
 - The overall effect should feel like a cabinet of curiosities illuminated by candlelight
 - Clean, modern typography contrasting with classical imagery
 - Must be readable when displayed at 100x100 pixels (the "HMSP" must dominate)
 - Square 1:1 aspect ratio
-- No photographic elements — entirely illustrated/designed
+- No photographic elements \u2014 entirely illustrated/designed
 - Color palette: deep navy/black background, gold/amber/warm white for all elements
 """
 
@@ -53,6 +56,7 @@ def main():
         print("Delete to regenerate.")
         sys.exit(0)
 
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     client = genai.Client(api_key=API_KEY)
 
     print("Generating HMSP podcast cover art...")
@@ -93,10 +97,9 @@ def main():
             img = img.crop((left, top, left + side, top + side))
             img = img.resize((3000, 3000), Image.LANCZOS)
 
-            OUTPUT.parent.mkdir(parents=True, exist_ok=True)
             img.save(OUTPUT, "PNG")
             size_kb = OUTPUT.stat().st_size / 1024
-            print(f"\n✓ {OUTPUT.name} ({img.size[0]}x{img.size[1]}, {size_kb:.0f} KB)")
+            print(f"\n\u2713 {OUTPUT.name} ({img.size[0]}x{img.size[1]}, {size_kb:.0f} KB)")
             return
 
     print("Error: no image in response")

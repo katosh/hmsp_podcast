@@ -3,17 +3,22 @@
 # requires-python = ">=3.10"
 # dependencies = []
 # ///
-"""Audit vocabulary usage across all stories. Output a TSV report."""
+"""Audit vocabulary usage across all stories. Output a markdown report.
+
+Auto-discovers stories by globbing stories/*/clean.txt. Dynamic column
+headers from directory names. No story dir argument needed.
+
+Usage:
+  uv run audit_vocab.py
+"""
 
 import re
 from pathlib import Path
-from collections import Counter
 
-VOCAB_FILE = Path("/Users/dotto/Projects/english/vocabulary.md")
-STORY1_FILE = Path("/Users/dotto/Projects/english/story_clean.txt")
-STORY2_FILE = Path("/Users/dotto/Projects/english/story2_clean.txt")
-STORY3_FILE = Path("/Users/dotto/Projects/english/story3_clean.txt")
-OUTPUT_FILE = Path("/Users/dotto/Projects/english/vocab_audit.md")
+SCRIPT_DIR = Path(__file__).resolve().parent
+VOCAB_FILE = SCRIPT_DIR / "vocabulary.md"
+STORIES_DIR = SCRIPT_DIR / "stories"
+OUTPUT_FILE = SCRIPT_DIR / "vocab_audit.md"
 
 
 def extract_vocab_words(vocab_text: str) -> list[tuple[str, str]]:
@@ -22,24 +27,14 @@ def extract_vocab_words(vocab_text: str) -> list[tuple[str, str]]:
     current_section = "Starter Words"
 
     for line in vocab_text.splitlines():
-        # Detect section headers
         m = re.match(r"^## (\d+\.\s+.+|Starter Words)", line)
         if m:
             current_section = m.group(1).strip()
             continue
         m = re.match(r"^### (.+)", line)
         if m:
-            subsection = m.group(1).strip()
-            # Skip non-word subsections
-            if subsection in ("Superlative (Highest Quality)", "Excellent (High Quality)",
-                              "Good (Above Average)", "Mediocre (Average/Middle Quality)",
-                              "Poor (Below Average)", "Bad (Low Quality)", "Execrable (Worst Quality)"):
-                current_section_sub = current_section + " > " + subsection
-            else:
-                current_section_sub = current_section + " > " + subsection
             continue
 
-        # Match word entries: | **word** | definition |
         m = re.match(r"\|\s*\*\*(.+?)\*\*\s*\|", line)
         if m:
             word = m.group(1).strip()
@@ -49,9 +44,7 @@ def extract_vocab_words(vocab_text: str) -> list[tuple[str, str]]:
 
 
 def inflected_forms(word: str) -> list[str]:
-    """Generate common English inflections of a base word."""
     forms = [word]
-    # Skip multi-word or hyphenated terms — just match as-is
     if ' ' in word or '-' in word:
         return forms
 
@@ -65,7 +58,6 @@ def inflected_forms(word: str) -> list[str]:
     else:
         forms += [word + 's', word + 'es', word + 'ed', word + 'ing',
                   word + 'ly']
-        # Handle consonant doubling for short words (e.g., gambol→gambolled)
         if (len(word) >= 3 and word[-1] not in 'aeiouwxy'
                 and word[-2] in 'aeiou' and word[-3] not in 'aeiou'):
             doubled = word + word[-1]
@@ -75,10 +67,6 @@ def inflected_forms(word: str) -> list[str]:
 
 
 def count_word_in_text(word: str, text: str) -> int:
-    """Count occurrences of a word in text (case-insensitive, word boundary).
-
-    Matches the base form and common inflections (plurals, past tense, gerunds).
-    """
     total = 0
     for form in inflected_forms(word):
         escaped = re.escape(form)
@@ -91,36 +79,42 @@ def count_word_in_text(word: str, text: str) -> int:
 
 
 def main():
-    vocab_text = VOCAB_FILE.read_text()
-    story1_text = STORY1_FILE.read_text()
-    story2_text = STORY2_FILE.read_text()
-    story3_text = STORY3_FILE.read_text()
-    combined_text = story1_text + "\n" + story2_text + "\n" + story3_text
+    # Auto-discover stories
+    story_files = sorted(STORIES_DIR.glob("*/clean.txt"))
+    if not story_files:
+        print(f"No stories found in {STORIES_DIR}/*/clean.txt")
+        return
 
+    story_names: list[str] = []
+    story_texts: list[str] = []
+    for f in story_files:
+        name = f.parent.name
+        story_names.append(name)
+        story_texts.append(f.read_text())
+
+    print(f"Found {len(story_names)} stories: {', '.join(story_names)}")
+
+    vocab_text = VOCAB_FILE.read_text()
     vocab_words = extract_vocab_words(vocab_text)
     print(f"Extracted {len(vocab_words)} vocabulary words")
 
-    # Count each word
+    # Count each word across all stories
     results = []
     for word, section in vocab_words:
-        s1 = count_word_in_text(word, story1_text)
-        s2 = count_word_in_text(word, story2_text)
-        s3 = count_word_in_text(word, story3_text)
-        total = s1 + s2 + s3
-        results.append((word, section, s1, s2, s3, total))
+        counts = [count_word_in_text(word, text) for text in story_texts]
+        total = sum(counts)
+        results.append((word, section, counts, total))
 
-    # Sort by total usage (ascending), then by section
-    results.sort(key=lambda r: (r[5], r[1], r[0]))
+    results.sort(key=lambda r: (r[3], r[1], r[0]))
 
     # Stats
-    unused = [r for r in results if r[5] == 0]
-    used_once = [r for r in results if r[5] == 1]
-    used_twice = [r for r in results if r[5] == 2]
-    used_more = [r for r in results if r[5] > 2]
+    unused = [r for r in results if r[3] == 0]
+    used_once = [r for r in results if r[3] == 1]
+    used_twice = [r for r in results if r[3] == 2]
+    used_more = [r for r in results if r[3] > 2]
 
-    # Section-level stats
     section_stats: dict[str, dict] = {}
-    for word, section, s1, s2, s3, total in results:
+    for word, section, counts, total in results:
         if section not in section_stats:
             section_stats[section] = {"total": 0, "used": 0, "unused_words": []}
         section_stats[section]["total"] += 1
@@ -130,8 +124,9 @@ def main():
             section_stats[section]["unused_words"].append(word)
 
     # Write report
+    n_stories = len(story_names)
     lines = []
-    lines.append("# Vocabulary Audit: Coverage Across All Three Stories\n")
+    lines.append(f"# Vocabulary Audit: Coverage Across {n_stories} Stories\n")
     lines.append(f"**Total vocabulary words:** {len(results)}")
     lines.append(f"**Used in at least one story:** {len(results) - len(unused)} ({(len(results) - len(unused)) / len(results) * 100:.0f}%)")
     lines.append(f"**Never used:** {len(unused)} ({len(unused) / len(results) * 100:.0f}%)")
@@ -159,14 +154,16 @@ def main():
             lines.append(", ".join(s["unused_words"]))
             lines.append("")
 
-    # Full table sorted by usage
+    # Full table with dynamic story columns
     lines.append("\n## Full Word List (sorted by usage, ascending)\n")
-    lines.append("| Word | Section | Story 1 | Story 2 | Story 3 | Total |")
-    lines.append("|------|---------|---------|---------|---------|-------|")
-    for word, section, s1, s2, s3, total in results:
-        # Truncate section name for readability
-        short_sec = section[:30] + "…" if len(section) > 30 else section
-        lines.append(f"| {word} | {short_sec} | {s1} | {s2} | {s3} | {total} |")
+    header = "| Word | Section | " + " | ".join(story_names) + " | Total |"
+    sep = "|------|---------|" + "|".join("---------" for _ in story_names) + "|-------|"
+    lines.append(header)
+    lines.append(sep)
+    for word, section, counts, total in results:
+        short_sec = section[:30] + "\u2026" if len(section) > 30 else section
+        counts_str = " | ".join(str(c) for c in counts)
+        lines.append(f"| {word} | {short_sec} | {counts_str} | {total} |")
 
     report = "\n".join(lines)
     OUTPUT_FILE.write_text(report)

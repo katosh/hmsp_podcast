@@ -3,13 +3,17 @@
 # requires-python = ">=3.10"
 # dependencies = ["google-genai", "Pillow"]
 # ///
-"""Generate a YouTube thumbnail for "The Salon on the Rue Saint-Honoré".
+"""Generate a YouTube thumbnail for a story.
+
+Loads prompt and character refs from {story_dir}/config.json. Style anchors
+from {story_dir}/visuals.json. Outputs to {story_dir}/visuals/thumbnail.png.
 
 Usage:
-  uv run generate_thumbnail.py
+  uv run generate_thumbnail.py stories/salon
 """
 
 import io
+import json
 import os
 import sys
 import time
@@ -22,42 +26,9 @@ from PIL import Image
 API_KEY = os.environ.get("GOOGLE_API_KEY", "")
 MODEL = "gemini-3-pro-image-preview"
 
-REFS_DIR = Path("/Users/dotto/Projects/english/references")
-OUTPUT_DIR = Path("/Users/dotto/Projects/english/visuals")
 
-STYLE_ANCHORS = [
-    "10_salon_geoffrin_lemonnier.jpg",
-    "18_experiment_airpump_wright.jpg",
-]
-
-THUMBNAIL_PROMPT = (
-    "A YouTube thumbnail for a historical audiobook. The image is a grand "
-    "18th-century Parisian salon painting with elegant title text woven "
-    "into the composition.\n\n"
-
-    "SCENE: A large man in a rumpled blue-grey robe stands center-frame, "
-    "one arm raised in passionate mid-gesture, face alight with conviction. "
-    "Around him in a wide semicircle, men and women in silk and powdered "
-    "wigs lean forward from gilded fauteuils. A crystal chandelier blazes "
-    "overhead. The room is flooded with luminous golden atmospheric haze "
-    "— light pours through tall windows, catching every surface in amber "
-    "and gold. High contrast between golden light and rich shadow.\n\n"
-
-    "TEXT — rendered in elegant cream/ivory serif lettering with subtle "
-    "warm shadow, integrated naturally into the painting's composition:\n"
-    "• Top of image, large and prominent: THE SALON\n"
-    "• Below that, smaller elegant serif: on the Rue Saint-Honoré\n"
-    "• Bottom of image, small refined caps: PARIS · 1753–1794\n\n"
-
-    "The text should look like it belongs in the painting — as if it were "
-    "the title of a classic novel or museum exhibition poster. The letters "
-    "must be perfectly spelled and legible even at small sizes. "
-    "16:9 cinematic widescreen. No canvas texture, no grain."
-)
-
-
-def load_reference(filename: str, max_edge: int = 1024) -> Image.Image:
-    path = REFS_DIR / filename
+def load_reference(refs_dir: Path, filename: str, max_edge: int = 1024) -> Image.Image:
+    path = refs_dir / filename
     img = Image.open(path)
     img.thumbnail((max_edge, max_edge), Image.LANCZOS)
     if img.mode != "RGB":
@@ -70,42 +41,76 @@ def main():
         print("Error: GOOGLE_API_KEY not set")
         sys.exit(1)
 
-    OUTPUT_DIR.mkdir(exist_ok=True)
-    out_path = OUTPUT_DIR / "thumbnail.png"
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if not args:
+        print("Usage: uv run generate_thumbnail.py stories/{story}")
+        sys.exit(1)
+
+    story_dir = Path(args[0])
+    config = json.loads((story_dir / "config.json").read_text())
+    thumbnail_cfg = config.get("thumbnail")
+    if not thumbnail_cfg:
+        print(f"Error: no thumbnail config in {story_dir}/config.json")
+        sys.exit(1)
+
+    refs_dir = story_dir / "references"
+    visuals_dir = story_dir / "visuals"
+    visuals_dir.mkdir(exist_ok=True)
+    out_path = visuals_dir / "thumbnail.png"
 
     if out_path.exists():
         print(f"Thumbnail already exists: {out_path}")
         print("Delete it to regenerate.")
         sys.exit(0)
 
-    print("Loading style anchors...")
-    anchors = [load_reference(f) for f in STYLE_ANCHORS]
-    diderot = load_reference("02_diderot_vanloo.jpg")
+    # Load style anchors from visuals.json if available
+    visuals_json = story_dir / "visuals.json"
+    style_anchors = []
+    if visuals_json.exists():
+        vj = json.loads(visuals_json.read_text())
+        for filename in vj.get("style_anchors", []):
+            try:
+                style_anchors.append(load_reference(refs_dir, filename))
+            except Exception:
+                pass
 
-    contents: list = [
-        "STYLE REFERENCE — use the period setting and warm golden "
-        "lighting of these paintings, but render with the luminous "
-        "atmospheric glow and smooth radiant gradients of Albert "
-        "Bierstadt's Mount Corcoran. Light should feel epic and alive:",
-        anchors[0],
-        anchors[1],
-        "CHARACTER REFERENCE — the central figure should resemble "
-        "this man (Diderot) in face and clothing:",
-        diderot,
-        f"Generate this scene:\n\n{THUMBNAIL_PROMPT}",
-    ]
+    # Load character refs
+    char_refs = []
+    for filename in thumbnail_cfg.get("character_refs", []):
+        try:
+            char_refs.append(load_reference(refs_dir, filename))
+        except Exception:
+            pass
+
+    contents: list = []
+    if style_anchors:
+        contents.append(
+            "STYLE REFERENCE \u2014 use the period setting and warm golden "
+            "lighting of these paintings, but render with the luminous "
+            "atmospheric glow and smooth radiant gradients of Albert "
+            "Bierstadt's Mount Corcoran. Light should feel epic and alive:"
+        )
+        for img in style_anchors:
+            contents.append(img)
+    if char_refs:
+        contents.append(
+            "CHARACTER REFERENCE \u2014 the central figure should resemble "
+            "this person in face and clothing:"
+        )
+        for img in char_refs:
+            contents.append(img)
+
+    contents.append(f"Generate this scene:\n\n{thumbnail_cfg['prompt']}")
 
     client = genai.Client(api_key=API_KEY)
-    config = types.GenerateContentConfig(
-        response_modalities=["TEXT", "IMAGE"],
-    )
+    config_gen = types.GenerateContentConfig(response_modalities=["TEXT", "IMAGE"])
 
     print("Generating thumbnail...", flush=True)
 
     for attempt in range(3):
         try:
             response = client.models.generate_content(
-                model=MODEL, contents=contents, config=config,
+                model=MODEL, contents=contents, config=config_gen,
             )
             for part in response.candidates[0].content.parts:
                 if part.inline_data is not None:
@@ -113,7 +118,7 @@ def main():
                     img.save(out_path, "PNG")
                     w, h = img.size
                     size_kb = out_path.stat().st_size / 1024
-                    print(f"  ✓ {w}×{h} ({size_kb:.0f} KB) → {out_path}")
+                    print(f"  \u2713 {w}\u00d7{h} ({size_kb:.0f} KB) \u2192 {out_path}")
                     return
             print(f"  No image in response (attempt {attempt + 1})")
         except Exception as e:

@@ -5,14 +5,15 @@
 # ///
 """Generate SRT subtitles from the audiobook narration.
 
-1. Transcribe story3_narration.mp3 via ElevenLabs Scribe (word timestamps)
-2. Save raw transcription to story3_stt.json for reuse
-3. Align per-chapter against original text (story3_clean.txt)
-4. Replace transcribed text with original, keeping timestamps
-5. Group into subtitle cues and write SRT
+Derives all paths from story dir:
+  - {story_dir}/narration/narration.mp3 (audio source)
+  - {story_dir}/narration/narration.m4b (chapters)
+  - {story_dir}/clean.txt (original text)
+  - {story_dir}/narration/stt.json (STT cache)
+  - {story_dir}/narration/subtitles.srt (output)
 
 Usage:
-  uv run generate_subtitles.py
+  uv run generate_subtitles.py stories/salon
 """
 
 import difflib
@@ -27,37 +28,25 @@ from elevenlabs import ElevenLabs
 
 API_KEY = os.environ.get("ELEVEN_LABS_API_KEY", "")
 
-AUDIO_FILE = Path("/Users/dotto/Projects/english/story3_narration.mp3")
-M4B_FILE = Path("/Users/dotto/Projects/english/story3_narration.m4b")
-ORIGINAL_TEXT = Path("/Users/dotto/Projects/english/story3_clean.txt")
-OUTPUT_SRT = Path("/Users/dotto/Projects/english/story3_subtitles.srt")
-STT_CACHE = Path("/Users/dotto/Projects/english/story3_stt.json")
-
 MAX_CUE_CHARS = 80
 MAX_CUE_WORDS = 12
 MAX_CUE_SECS = 7.0
 
 
-# ── Transcription ───────────────────────────────────────────────────────────
-
-def transcribe(client: ElevenLabs, audio_path: Path) -> list[dict]:
-    """Transcribe audio via ElevenLabs Scribe, return word-level timestamps."""
-    # Check cache first
-    if STT_CACHE.exists():
-        print(f"Loading cached transcription from {STT_CACHE.name}...")
-        data = json.loads(STT_CACHE.read_text())
+def transcribe(client: ElevenLabs, audio_path: Path, cache_path: Path) -> list[dict]:
+    if cache_path.exists():
+        print(f"Loading cached transcription from {cache_path.name}...")
+        data = json.loads(cache_path.read_text())
         print(f"  Loaded: {len(data)} words")
         return data
 
     size_mb = audio_path.stat().st_size / (1024 * 1024)
     print(f"Transcribing {audio_path.name} ({size_mb:.0f} MB) via ElevenLabs Scribe...")
-    print("  (this may take a few minutes for a 60-minute file)", flush=True)
+    print("  (this may take a few minutes)", flush=True)
 
     with open(audio_path, "rb") as f:
         result = client.speech_to_text.convert(
-            file=f,
-            model_id="scribe_v1",
-            language_code="eng",
+            file=f, model_id="scribe_v1", language_code="eng",
             timestamps_granularity="word",
         )
 
@@ -71,24 +60,15 @@ def transcribe(client: ElevenLabs, audio_path: Path) -> list[dict]:
             })
 
     print(f"  Transcribed: {len(words)} words")
-    if words:
-        dur = words[-1]["end"]
-        print(f"  Duration: {dur / 60:.0f}m{dur % 60:.0f}s")
-
-    # Cache for reuse
-    STT_CACHE.write_text(json.dumps(words))
-    print(f"  Cached to {STT_CACHE.name}")
-
+    cache_path.write_text(json.dumps(words))
+    print(f"  Cached to {cache_path.name}")
     return words
 
 
-# ── Chapter extraction ──────────────────────────────────────────────────────
-
-def get_chapters() -> list[dict]:
-    """Read chapter markers from M4B via ffprobe."""
+def get_chapters(m4b_path: Path) -> list[dict]:
     result = subprocess.run(
         ["ffprobe", "-v", "quiet", "-print_format", "json",
-         "-show_chapters", str(M4B_FILE)],
+         "-show_chapters", str(m4b_path)],
         capture_output=True, text=True, check=True,
     )
     data = json.loads(result.stdout)
@@ -103,10 +83,8 @@ def get_chapters() -> list[dict]:
 
 
 def split_original_by_parts(text: str) -> list[tuple[str, str, int]]:
-    """Split original text into (part_label, text, header_word_count) tuples."""
     parts = []
     sections = re.split(r"\n\n+", text.strip())
-
     current_label = "Title"
     current_text = []
     header_words = 0
@@ -134,16 +112,11 @@ def split_original_by_parts(text: str) -> list[tuple[str, str, int]]:
     return parts
 
 
-# ── Text alignment ──────────────────────────────────────────────────────────
-
 def normalize(w: str) -> str:
-    """Normalize a word for fuzzy comparison."""
-    # Lowercase, strip punctuation except apostrophes
     return re.sub(r"[^\w']", "", w.lower().replace("\u2019", "'"))
 
 
 def attach_emdashes(tokens: list[str]) -> list[str]:
-    """Attach standalone em/en-dashes to the preceding word."""
     result = []
     for token in tokens:
         if token in ("\u2014", "\u2013", "--") and result:
@@ -153,16 +126,14 @@ def attach_emdashes(tokens: list[str]) -> list[str]:
     return result
 
 
-def align_chapter(stt_words: list[dict], orig_text: str) -> list[dict]:
-    """Align STT words with original text for one chapter."""
+def align_chapter(stt_words: list[dict], orig_text: str) -> tuple[list[dict], int]:
     orig_tokens = attach_emdashes(orig_text.split())
     if not stt_words or not orig_tokens:
-        return []
+        return [], 0
 
     stt_norm = [normalize(w["text"]) for w in stt_words]
     orig_norm = [normalize(w) for w in orig_tokens]
 
-    # Filter out empty normalized tokens from STT
     stt_filtered = [(i, n) for i, n in enumerate(stt_norm) if n]
     stt_indices = [i for i, _ in stt_filtered]
     stt_norm_filtered = [n for _, n in stt_filtered]
@@ -190,7 +161,6 @@ def align_chapter(stt_words: list[dict], orig_text: str) -> list[dict]:
                 })
         elif op == "replace":
             mismatches += (o2 - o1)
-            # Map original words to STT time span proportionally
             si_start = stt_indices[s1]
             si_end = stt_indices[s2 - 1]
             t_start = stt_words[si_start]["start"]
@@ -206,14 +176,12 @@ def align_chapter(stt_words: list[dict], orig_text: str) -> list[dict]:
                 })
         elif op == "insert":
             mismatches += (o2 - o1)
-            # Original words not in STT — interpolate from neighbors
             if corrected:
                 t_base = corrected[-1]["end"]
             elif s1 < len(stt_indices):
                 t_base = stt_words[stt_indices[s1]]["start"]
             else:
                 t_base = 0.0
-            # Estimate ~0.3s per word (typical speaking rate)
             for j in range(o2 - o1):
                 oi = orig_indices[o1 + j]
                 corrected.append({
@@ -221,20 +189,12 @@ def align_chapter(stt_words: list[dict], orig_text: str) -> list[dict]:
                     "start": t_base + j * 0.3,
                     "end": t_base + (j + 1) * 0.3,
                 })
-        # "delete": STT words not in original — skip
 
     return corrected, mismatches
 
 
-def align_all(stt_words: list[dict], chapters: list[dict],
-              original_text: str) -> list[dict]:
-    """Align STT words against original text, chapter by chapter."""
+def align_all(stt_words, chapters, original_text):
     orig_parts = split_original_by_parts(original_text)
-
-    # Match chapters to original parts by position
-    # chapters: [Title, Part I, Part II, ..., Part X] (11 items)
-    # orig_parts: [(Title, text), (Part I, text), ...] (11 items)
-
     all_corrected: list[dict] = []
     total_mismatches = 0
     total_words = 0
@@ -245,7 +205,6 @@ def align_all(stt_words: list[dict], chapters: list[dict],
         label = chapter["title"]
         orig_label, orig_text, header_words = orig_part
 
-        # Filter STT words in this chapter's time range
         ch_stt = [w for w in stt_words
                   if w["start"] >= ch_start - 0.5 and w["start"] < ch_end + 0.5]
 
@@ -254,7 +213,6 @@ def align_all(stt_words: list[dict], chapters: list[dict],
 
         corrected, mismatches = align_chapter(ch_stt, orig_text)
 
-        # Mark chapter boundaries for cue grouping
         if corrected:
             corrected[0]["force_break"] = True
             if header_words < len(corrected):
@@ -265,7 +223,7 @@ def align_all(stt_words: list[dict], chapters: list[dict],
         total_words += len(orig_text.split())
 
         pct = mismatches / max(len(orig_text.split()), 1) * 100
-        print(f"  → {len(corrected):5d} words ({pct:.0f}% corrected)")
+        print(f"  \u2192 {len(corrected):5d} words ({pct:.0f}% corrected)")
 
     print(f"\n  Total: {len(all_corrected)} words, "
           f"{total_mismatches} corrected ({total_mismatches / max(total_words, 1) * 100:.1f}%)")
@@ -273,10 +231,7 @@ def align_all(stt_words: list[dict], chapters: list[dict],
     return all_corrected
 
 
-# ── SRT generation ──────────────────────────────────────────────────────────
-
 def format_ts(seconds: float) -> str:
-    """Format seconds as SRT timestamp HH:MM:SS,mmm."""
     h = int(seconds // 3600)
     m = int((seconds % 3600) // 60)
     s = int(seconds % 60)
@@ -284,15 +239,13 @@ def format_ts(seconds: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
-def group_into_cues(words: list[dict]) -> list[list[dict]]:
-    """Group words into subtitle cues with sensible line lengths."""
+def group_into_cues(words):
     cues: list[list[dict]] = []
     current: list[dict] = []
     current_chars = 0
 
     for w in words:
         text = w["text"]
-
         should_break = False
         if current:
             if w.get("force_break"):
@@ -324,16 +277,12 @@ def group_into_cues(words: list[dict]) -> list[list[dict]]:
     return cues
 
 
-def write_srt(cues: list[list[dict]], path: Path):
-    """Write subtitle cues to SRT file."""
+def write_srt(cues, path):
     lines: list[str] = []
-
     for i, cue in enumerate(cues, 1):
         start = format_ts(cue[0]["start"])
         end = format_ts(cue[-1]["end"])
         text = " ".join(w["text"] for w in cue)
-
-        # Split long lines roughly in half at a space
         if len(text) > 42:
             mid = len(text) // 2
             left = text.rfind(" ", 0, mid + 10)
@@ -346,52 +295,56 @@ def write_srt(cues: list[list[dict]], path: Path):
                 split = -1
             if split > 0:
                 text = text[:split] + "\n" + text[split + 1:]
-
         lines.append(str(i))
         lines.append(f"{start} --> {end}")
         lines.append(text)
         lines.append("")
-
     path.write_text("\n".join(lines), encoding="utf-8")
 
-
-# ── Main ────────────────────────────────────────────────────────────────────
 
 def main():
     if not API_KEY:
         print("Error: ELEVEN_LABS_API_KEY not set")
         sys.exit(1)
 
-    if not AUDIO_FILE.exists():
-        print(f"Error: audio not found: {AUDIO_FILE}")
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if not args:
+        print("Usage: uv run generate_subtitles.py stories/{story}")
         sys.exit(1)
 
-    if OUTPUT_SRT.exists():
-        print(f"SRT already exists: {OUTPUT_SRT}")
+    story_dir = Path(args[0])
+    narration_dir = story_dir / "narration"
+    audio_file = narration_dir / "narration.mp3"
+    m4b_file = narration_dir / "narration.m4b"
+    original_text_file = story_dir / "clean.txt"
+    output_srt = narration_dir / "subtitles.srt"
+    stt_cache = narration_dir / "stt.json"
+
+    if not audio_file.exists():
+        print(f"Error: audio not found: {audio_file}")
+        sys.exit(1)
+
+    if output_srt.exists():
+        print(f"SRT already exists: {output_srt}")
         print("Delete to regenerate.")
         sys.exit(0)
 
     client = ElevenLabs(api_key=API_KEY)
 
-    # 1. Transcribe (or load from cache)
-    stt_words = transcribe(client, AUDIO_FILE)
+    stt_words = transcribe(client, audio_file, stt_cache)
     if not stt_words:
         print("Error: transcription returned no words")
         sys.exit(1)
 
-    # 2. Get chapters
-    chapters = get_chapters()
+    chapters = get_chapters(m4b_file)
     print(f"\nChapters: {len(chapters)}")
 
-    # 3. Align per-chapter with original text
     print("Aligning per-chapter with original text...\n")
-    original = ORIGINAL_TEXT.read_text()
+    original = original_text_file.read_text()
     corrected = align_all(stt_words, chapters, original)
 
-    # 4. Group into cues
     cues = group_into_cues(corrected)
 
-    # 5. Fix overlaps (clamp end time to next cue's start)
     fixed = 0
     for i in range(len(cues) - 1):
         cur_end = cues[i][-1]["end"]
@@ -404,11 +357,10 @@ def main():
 
     print(f"\n  Cues: {len(cues)}")
 
-    # 5. Write SRT
-    write_srt(cues, OUTPUT_SRT)
+    write_srt(cues, output_srt)
     duration = corrected[-1]["end"] if corrected else 0
-    size_kb = OUTPUT_SRT.stat().st_size / 1024
-    print(f"\n✓ {OUTPUT_SRT.name} ({len(cues)} cues, "
+    size_kb = output_srt.stat().st_size / 1024
+    print(f"\n\u2713 {output_srt.name} ({len(cues)} cues, "
           f"{duration / 60:.0f}m{duration % 60:.0f}s, {size_kb:.0f} KB)")
 
 

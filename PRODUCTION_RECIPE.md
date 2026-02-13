@@ -89,7 +89,11 @@ Each story gets its own directory under `stories/`. All generated outputs use st
 stories/{story}/
 ├── {story}.txt                 # Annotated source (single source of truth)
 ├── clean.txt                   # Derived clean text (no annotations)
+├── config.json                 # Story metadata (title, voice, video, podcast)
 ├── reference.md                # Research document
+├── references.json             # Reference image URLs for download
+├── visuals.json                # Image specs + style config
+├── animations.json             # Animation specs (tier, motion prompts)
 │
 ├── references/                 # Downloaded paintings/photos (Step 5)
 │   └── NN_description.jpg
@@ -104,7 +108,8 @@ stories/{story}/
 │   │   └── ...
 │   ├── narration.mp3           # Concatenated audio
 │   ├── narration.m4b           # Audiobook with chapters
-│   └── subtitles.srt           # SRT subtitles
+│   ├── subtitles.srt           # SRT subtitles
+│   └── stt.json                # STT cache (gitignored)
 │
 ├── visuals/                    # Illustrations + animations (Steps 7–9)
 │   ├── NN_scene_name.png       # Illustrations
@@ -137,6 +142,9 @@ vocabulary.md                   # Master word list
 vocabulary_story.md             # Story concepts
 vocab_audit.md                  # Cumulative coverage report
 elevenlabs_reference.md         # TTS API reference
+podcast/                        # Show-level podcast assets
+    cover_hmsp.heic             # Show cover art (original)
+    cover_hmsp.png              # Show cover art (generated)
 ```
 
 **Scripts** also live at the project root and operate on any story directory:
@@ -145,13 +153,16 @@ elevenlabs_reference.md         # TTS API reference
 extract_clean.py                # Derive clean text from annotated source
 audit_vocab.py                  # Vocabulary coverage audit
 narrate.py                      # TTS synthesis + SRT generation
+generate_subtitles.py           # SRT subtitles from STT alignment
 download_references.py          # Download reference images
 generate_character_sheets.py    # Character reference sheets
 generate_visuals.py             # Scene illustrations
 generate_animations.py          # Veo 3 animations
 generate_thumbnail.py           # YouTube thumbnail
 assemble_video.py               # Final video assembly
+upload_captions.py              # Upload subtitles to YouTube (optional)
 prepare_podcast.py              # Enhanced podcast MP3 + RSS
+generate_podcast_cover.py       # Show-level podcast cover art
 ```
 
 
