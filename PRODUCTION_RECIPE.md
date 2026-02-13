@@ -15,7 +15,8 @@ A complete pipeline for producing hour-long audiobook videos that teach rare Eng
 9. [Step 6 — Character Sheet Generation](#9-step-6--character-sheet-generation)
 10. [Step 7 — Illustration Generation](#10-step-7--illustration-generation)
 11. [Step 8 — Animation](#11-step-8--animation)
-12. [Step 9 — Video Assembly](#12-step-9--video-assembly)
+12. [Step 7.5 — Quiz Card Generation](#115-step-75--quiz-card-generation)
+13. [Step 9 — Video Assembly](#12-step-9--video-assembly)
 13. [Step 10 — Thumbnail & YouTube Metadata](#13-step-10--thumbnail--youtube-metadata)
 14. [Step 11 — Upload & Publish](#14-step-11--upload--publish)
 15. [Step 12 — Podcast Publication](#15-step-12--podcast-publication)
@@ -35,8 +36,13 @@ Topic Selection ────────────── Match a setting to vo
 Research ───────────────────── stories/{story}/reference.md
       │
       ▼
-Writing ────────────────────── stories/{story}/{story}.txt (annotated source)
-      │                          (prose + inline voice directives + SSML pauses)
+Writing (5-phase process)
+      │  Phase 1 — Nucleation ─── stories/{story}/outline.md (dramatic outline)
+      │  Phase 2 — Creative Draft  (pure storytelling, no vocab list)
+      │  Phase 3 — Integration ─── stories/{story}/{story}.txt (annotated source)
+      │  Phase 4 — Review ──────── 6 parallel reviewer agents
+      │  Phase 5 — Revision ────── iterate until exit criteria met
+      │
       ├── extract_clean.py ──── stories/{story}/clean.txt (derived, for audit)
       │
       ▼
@@ -56,6 +62,9 @@ Illustration ───────────────── generate_visual
       │
       ▼
 Animation ──────────────────── generate_animations.py → visuals/*.mp4
+      │
+      ▼
+Quiz Cards ─────────────────── generate_quiz_cards.py → visuals/quiz/*.png
       │
       ▼
 Video Assembly ─────────────── assemble_video.py → visuals/final.mp4
@@ -91,6 +100,7 @@ stories/{story}/
 ├── clean.txt                   # Derived clean text (no annotations)
 ├── config.json                 # Story metadata (title, voice, video, podcast)
 ├── reference.md                # Research document
+├── outline.md                  # Dramatic outline with chapter arcs (Phase 1)
 ├── references.json             # Reference image URLs for download
 ├── visuals.json                # Image specs + style config
 ├── animations.json             # Animation specs (tier, motion prompts)
@@ -114,6 +124,9 @@ stories/{story}/
 ├── visuals/                    # Illustrations + animations (Steps 7–9)
 │   ├── NN_scene_name.png       # Illustrations
 │   ├── NN_scene_name.mp4       # Animations (subset)
+│   ├── quiz/                   # Quiz card overlays (Step 7.5)
+│   │   ├── q_NN_word.png       # Question cards
+│   │   └── a_NN_word.png       # Answer cards
 │   ├── segments/               # Intermediate video segments
 │   ├── thumbnail.png
 │   ├── manifest.json           # Image metadata index
@@ -158,6 +171,7 @@ download_references.py          # Download reference images
 generate_character_sheets.py    # Character reference sheets
 generate_visuals.py             # Scene illustrations
 generate_animations.py          # Veo 3 animations
+generate_quiz_cards.py          # Vocabulary quiz overlay images
 generate_thumbnail.py           # YouTube thumbnail
 assemble_video.py               # Final video assembly
 upload_captions.py              # Upload subtitles to YouTube (optional)
@@ -213,11 +227,79 @@ Build a factual foundation detailed enough that the narrative will be accurate d
 ### Goal
 A 10,000–12,000 word story that embeds hundreds of rare vocabulary words in prose clear enough that their meaning is evident from context. The story file is the **single source of truth** — it contains both the prose and all narration directives (voice settings, dramatic pauses, chapter markers).
 
+### Why a multi-phase process?
+
+Writing the story in a single pass forces simultaneous juggling of vocabulary targets, storytelling craft, factual accuracy, TTS markup, and emotional arc. This produces competent prose but leaves quality on the table. Decomposing into distinct phases — each with a clean separation of concerns — lets each aspect receive full attention. Fresh agent contexts prevent creative storytelling from being polluted by vocabulary checklists, and vocabulary integration from being constrained by first-draft word choices.
+
 ### Input
 - `vocabulary.md` — target word list
 - `stories/{story}/reference.md` — factual foundation
+- Story concept from Step 0
 
-### Annotation format
+---
+
+### Phase 1 — Nucleation (Dramatic Architecture)
+
+**Agent role:** Story Architect
+**Input:** `vocabulary.md`, `reference.md`, story concept
+**Output:** `stories/{story}/outline.md`
+
+Design the dramatic structure of the story — the characters, conflicts, emotional arcs, and set pieces that will make someone want to listen for an hour. This is a dramaturgical exercise: figuring out what the story *is* before anyone writes a sentence of it.
+
+The vocabulary list is a background constraint, not the driving force. The architect reads it to internalize the kinds of scenes that will later accommodate rare words — sensory description, intellectual debate, emotional crisis, physical action — and lets that awareness shape the story's texture. But the outline itself is built around dramatic questions, not word lists.
+
+The outline contains:
+- **Chapter-by-chapter synopsis** (1–2 paragraphs each) — what happens, what's at stake, what changes
+- **Emotional arc per chapter** (e.g., "sensory wonder → intellectual excitement → tragic loss")
+- **Character trajectories** — how each major character enters, develops, and exits the story
+- **Key dramatic scenes** — the moments the story is built around; the scenes the listener will remember
+- **Tonal variety** — which chapters are contemplative, which are tense, which are sensory-rich, which are dialogue-driven (this variety naturally creates diverse contexts for vocabulary later)
+- **Estimated word count** per chapter
+
+**Key principle:** Build the best story the material can support. The vocabulary will find its way into a story with genuine emotional range and sensory texture — it won't find its way into a story designed as a vocabulary delivery vehicle.
+
+---
+
+### Phase 2 — Creative Draft (Pure Storytelling)
+
+**Agent role:** Storyteller (fresh context — no access to vocabulary list)
+**Input:** `outline.md`, `reference.md`, emotional arc notes — but NOT `vocabulary.md`
+**Output:** A clean prose draft focused purely on narrative quality
+
+A fresh agent receives the outline and research but deliberately does NOT receive the vocabulary word list. This prevents "checkbox writing" — the tendency to build sentences around target words rather than around meaning.
+
+The instruction to this agent is purely creative:
+- Make the reader care about these people
+- Every chapter must have a reason to exist emotionally, not just informationally
+- Dialogue must sound like speech, not like a vocabulary exercise
+- Physical detail must be specific and sensory, not generic
+- The ending must earn its emotion — no shortcuts
+
+The draft comes back as clean prose — no markup, no vocabulary annotations. It represents the best storytelling the model can produce when unburdened by technical constraints.
+
+---
+
+### Phase 3 — Integration Draft (Vocabulary + Markup)
+
+**Agent role:** Vocabulary Integrator
+**Input:** Creative draft from Phase 2, `vocabulary.md`, `reference.md`, `outline.md` vocabulary map
+**Output:** `stories/{story}/{story}.txt` — full annotated story file
+
+Now vocabulary and markup are woven in. The integrator:
+1. Replaces everyday words with rare equivalents where context teaches the meaning (e.g., "dark and misty" → "caliginous")
+2. Adds new sentences or clauses where vocabulary needs more context to be learnable
+3. Inserts `%% VOICE:` directives with chapter-appropriate voice tuning
+4. Inserts `%% NOTE:` chapter markers
+5. Places `<break>` tags at emotional beats
+6. Writes the `%% QUIZ:` vocabulary review chapter
+7. Runs `audit_vocab.py` mentally — identifies under-represented categories and finds natural insertion points
+
+**Constraints carried from Phase 2:**
+- Do not break sentences that work. If a passage is already powerful, do not weaken it to insert a vocabulary word.
+- Maximum 3–4 rare words per paragraph.
+- Every rare word must be inferable from its sentence context.
+
+#### Annotation format
 
 The story file `stories/{story}/{story}.txt` uses inline directives that coexist with the prose:
 
@@ -244,11 +326,61 @@ to a wider boulevard...
 |-----------|---------|-------|
 | `%% VOICE: key=value ...` | Set ElevenLabs voice parameters for the following section | Until next `%% VOICE:` |
 | `%% NOTE: text` | Chapter label (becomes M4B chapter marker and SRT header) | Single line |
+| `%% QUIZ: word=X image=N` | Tag a quiz question with its vocabulary word and source image index | Single line |
 | `<break time="Ns" />` | SSML dramatic pause | Inline |
 
-Lines starting with `%%` are stripped by `extract_clean.py`. `<break>` tags are stripped from the clean text and consumed by the TTS engine.
+Lines starting with `%%` are stripped by `extract_clean.py` and ignored by `narrate.py`. `<break>` tags are stripped from the clean text and consumed by the TTS engine.
 
-### Deriving the clean text
+#### Vocabulary quiz chapter
+
+After the final chapter of the story, add a "Vocabulary Review" chapter that reinforces the most impactful words. The quiz uses `%% QUIZ:` directives to tag each question with metadata for video assembly.
+
+**Structure:**
+
+```
+%% VOICE: stability=0.55 similarity=0.75 style=0.20 speed=0.90
+%% NOTE: Vocabulary Review
+
+[Introduction explaining the quiz format]
+
+<break time="3.0s" />
+
+%% QUIZ: word=caliginous image=2
+[Context sentence reusing the word as it appeared in the story.]
+<break time="1.0s" /> What does caliginous mean?
+
+<break time="5.0s" />
+
+[Memorable explanation — defines the word, then paints a new vivid
+picture using it in a fresh context.]
+
+<break time="3.0s" />
+```
+
+**Quiz design guidelines:**
+
+- **Word selection:** Pick 15–20 words that benefit most from reinforcement — unusual, beautiful, or easily confused words. Skip words whose meaning is obvious from common roots.
+- **`word=X`:** The vocabulary term being tested.
+- **`image=N`:** The index of the scene image where the word originally appeared. Used by `generate_quiz_cards.py` to create overlay images with that scene as background.
+- **5-second pause** between question and answer gives the listener time to recall.
+- **3-second pause** between questions provides clear separation.
+- **Memorable answers:** Don't just define — paint a new vivid picture using the word. The listener should associate the word with two images: the story context and the explanation image.
+- The prose between `%% QUIZ:` directives is narrated normally — no special TTS handling needed.
+
+**Config.json:** Each quiz question also needs an entry in `config.json["video"]["quiz"]` for video overlay generation:
+
+```json
+"quiz": [
+  {
+    "word": "caliginous",
+    "image": 2,
+    "question": "What does caliginous mean?",
+    "definition": "Dark, misty, and murky"
+  }
+]
+```
+
+#### Deriving the clean text
 
 ```bash
 uv run extract_clean.py stories/salon
@@ -256,7 +388,7 @@ uv run extract_clean.py stories/salon
 
 Reads `stories/salon/salon.txt`, strips all `%%` lines and `<break>` tags, writes `stories/salon/clean.txt`. The clean text is used for vocabulary audit, podcast transcript embedding, and as a reading reference. It is a derived artifact — never edited directly.
 
-### Voice profiles
+#### Voice profiles
 
 Each story part gets a distinct voice tuning via `%% VOICE:` directives. The four ElevenLabs parameters:
 
@@ -267,7 +399,7 @@ Each story part gets a distinct voice tuning via `%% VOICE:` directives. The fou
 
 Each part's mood — sensory warmth, intellectual energy, tragedy, urgency, reflection — should map to a specific combination of these parameters.
 
-### Dramatic pauses
+#### Dramatic pauses
 
 Insert `<break>` SSML tags at key moments — before important dialogue, after revelations, at emotional peaks. Typical durations:
 
@@ -279,20 +411,98 @@ Insert `<break>` SSML tags at key moments — before important dialogue, after r
 <break time="3.0s" />   — between major parts
 ```
 
-### Vocabulary integration rules
+#### Vocabulary integration rules
 1. **Context must teach.** Every rare word appears in a sentence where its meaning is inferable.
 2. **Density must not overwhelm.** No more than 3–4 rare words per paragraph.
 3. **Cluster by theme.** Sensory vocabulary in descriptive passages, intellectual vocabulary in analytical scenes, emotional vocabulary in personal moments.
 4. **Repeat sparingly.** A word used more than twice across the entire story loses its impact.
 5. **Factual accuracy is non-negotiable.** Every factual claim must be verifiable from the reference document.
 
-### Structural guidelines
+#### Structural guidelines
 - **Protagonist:** For historical settings, typically a fictional observer who witnesses events without distorting them — this preserves accuracy while allowing sensory and emotional access. For fictional settings, the protagonist can and should be an active participant who shapes events, forms relationships, and drives the narrative forward. An engaged protagonist produces stronger emotional resonance and more natural opportunities for rare vocabulary.
 - **Parts/chapters:** ~10 parts of 1,000–1,200 words each, each with a distinct emotional register.
 - **Arc:** Each story needs a trajectory — not just chronology but emotional and thematic development.
 
+---
+
+### Phase 4 — Multi-Perspective Review
+
+**Agent roles:** 6 independent reviewer agents, each with a distinct persona
+**Input:** The annotated draft from Phase 3 (clean text version)
+**Output:** Structured feedback from each reviewer
+
+Launch reviewers in parallel. Each reads the full story and produces feedback from their specific perspective:
+
+#### 1. The Language Learner (B2/C1 English)
+- Can I understand each rare word from context alone?
+- Where am I lost? Where does the vocabulary density overwhelm?
+- Which words need more contextual scaffolding?
+
+#### 2. The Literary Critic
+- Is this genuinely good writing or competent pastiche?
+- Where are the clichés, the dead passages, the lazy transitions?
+- Does the emotional arc earn its conclusion?
+- Are there passages where vocabulary showing-off undermines the prose?
+
+#### 3. The Domain Expert (historian, scientist, etc. — matching the story's subject)
+- Are the facts accurate? Dates, names, events, material culture?
+- Does anything feel anachronistic or misattributed?
+- Would a specialist find this credible or cringeworthy?
+
+#### 4. The Impatient Listener (hostile skeptic, easily bored)
+- Where do I tune out? What's too slow, too dense, too self-indulgent?
+- Which passages feel like filler?
+- Is the opening hook strong enough? Does the first minute grab me?
+- Where would I reach for the skip button?
+
+#### 5. The Audio Production Ear
+- Read this aloud mentally. Where does the prose stumble?
+- Are there tongue-twisters, awkward consonant clusters, ambiguous pronunciations?
+- Do the voice settings match the emotional tone of each chapter?
+- Are the dramatic pauses placed at genuine emotional beats, not arbitrary intervals?
+
+#### 6. The Vocabulary Optimizer
+- Run against `vocabulary.md` — which high-value words are missing?
+- Where could a rare word replace an ordinary one without straining?
+- Are any words used more than twice? Which repetitions should be cut?
+- Is the quiz chapter selecting the right 15–20 words for reinforcement?
+
+Each reviewer produces:
+- **3–5 critical issues** (must fix — factual errors, incomprehensible passages, broken emotional arc)
+- **5–10 improvement opportunities** (should fix — weak passages, missed vocabulary, pacing)
+- **Specific line-level notes** (could fix — word choices, awkward phrases, missing pauses)
+
+---
+
+### Phase 5 — Revision Rounds
+
+**Agent role:** Revision Editor
+**Input:** The Phase 3 draft + distilled feedback from all Phase 4 reviewers
+**Output:** Revised `stories/{story}/{story}.txt`
+
+The editor synthesizes all reviewer feedback, prioritizes by severity, and revises.
+
+**Priority order:**
+1. Factual errors (non-negotiable)
+2. Incomprehensible vocabulary (context doesn't teach the word)
+3. Narrative weaknesses (dead passages, broken arc, unconvincing emotion)
+4. Audio issues (tongue-twisters, bad pause placement, voice setting mismatches)
+5. Vocabulary gaps (missing high-value words, excessive repetition)
+6. Stylistic polish (word choice refinements, rhythm)
+
+**Iteration:** After revision, re-run a targeted subset of reviewers (typically the Language Learner and the Impatient Listener) on changed passages to verify fixes didn't introduce new problems. Two rounds is typical; three if major structural changes were needed.
+
+**Exit criteria:**
+- No critical issues from any reviewer
+- Vocabulary audit shows ≥ target coverage
+- All voice settings match chapter emotional tone
+- The editor would personally listen to this for an hour
+
+---
+
 ### Output
 `stories/{story}/{story}.txt` — the annotated story (single source of truth).
+`stories/{story}/outline.md` — dramatic outline (intermediate artifact, retained for reference).
 
 
 ## 6. Step 3 — Vocabulary Audit
@@ -636,6 +846,53 @@ Review each animation before including it. Exclude animations with unnatural mot
 `stories/{story}/visuals/NN_scene_name.mp4` — alongside the source PNG.
 
 
+## 11.5. Step 7.5 — Quiz Card Generation
+
+### Goal
+Generate quiz overlay images — question cards and answer cards — for the vocabulary review chapter. Each card composites text over a darkened version of the scene image where the word originally appeared.
+
+### Script
+`generate_quiz_cards.py`
+
+**Dependencies:** `Pillow`
+
+```bash
+uv run generate_quiz_cards.py stories/salon              # dry-run
+uv run generate_quiz_cards.py stories/salon --confirm     # generate all
+```
+
+### Input
+- `config.json["video"]["quiz"]` — word, image index, question text, short definition
+- `visuals/manifest.json` — maps image indices to filenames
+- `visuals/*.png` — scene illustrations (used as card backgrounds)
+
+### For each quiz question, generates two images:
+
+1. **Question card** (`visuals/quiz/q_NN_word.png`):
+   - Background: the referenced scene image, darkened with semi-transparent overlay
+   - Top: the vocabulary word in large gold/amber serif text
+   - Center: the question text in white
+   - Bottom: "Take a moment to think..." in smaller italic grey
+
+2. **Answer card** (`visuals/quiz/a_NN_word.png`):
+   - Background: same scene image with a lighter overlay
+   - Top: the vocabulary word in large gold/amber serif text
+   - Center: the short definition in white
+
+### Image specs
+| Parameter | Value |
+|-----------|-------|
+| Resolution | 1376 × 768 (16:9, matches illustrations) |
+| Word text | 72pt bold serif, gold (218, 175, 72) |
+| Body text | 38–42pt regular serif, white |
+| Question overlay | RGBA (0, 0, 0, 180) — heavy darken |
+| Answer overlay | RGBA (0, 0, 0, 140) — moderate darken |
+| Font | System serif (Times New Roman, Georgia, DejaVu Serif) |
+
+### Output
+`stories/{story}/visuals/quiz/` — question and answer card PNGs. Resumable: skips existing files > 1 KB.
+
+
 ## 12. Step 9 — Video Assembly
 
 ### Goal
@@ -664,6 +921,8 @@ uv run assemble_video.py stories/salon --confirm     # build
 
 Chapter boundaries come from the M4B audiobook's embedded chapter markers. Images are assigned to chapters, then divided equally by duration within each chapter.
 
+**Quiz chapter:** The Vocabulary Review chapter gets its own entry in `chapter_images`. Quiz card indices (30+) alternate question/answer pairs — each pair displays during the narration of that question. The quiz card images are loaded from `visuals/quiz/` and assembled with gentle Ken Burns motion (5% zoom) to keep text readable. No animations are used in the quiz chapter.
+
 ### Ken Burns effects
 
 Four presets cycle for visual variety:
@@ -673,6 +932,8 @@ Four presets cycle for visual variety:
 4. **pan_left** — slow drift leftward
 
 Source images are upscaled to **5120px** before the zoompan filter, then cropped/panned at 1280×720. The 15% zoom range provides gentle motion without disorientation.
+
+**Quiz card presets:** Quiz cards contain text that must remain legible, so they use a reduced set of presets (`zoom_in`, `zoom_out` only) with a gentler 5% zoom range instead of 15%. No panning — only centered zoom to keep text readable throughout.
 
 **Why 5120px:** At 2560px source with 24fps over long segments, pixel travel is only ~0.4 px/frame — causing visible stepping/stutter. At 5120px, pixel travel is ~1.2 px/frame, well above the threshold for smooth subpixel motion. The centering formula uses ffmpeg's `ow`/`oh` output variables: `(iw-ow/zoom)/2` — not `iw/2-(iw/zoom/2)`, which only centers correctly when input width equals output width.
 
@@ -915,6 +1176,7 @@ All output goes to `stories/{story}/podcast/`:
 | **ElevenLabs** | Text-to-speech + timestamps + SRT | `eleven_multilingual_v2`; per-chapter stability/style/speed; `convert_with_timestamps` |
 | **Google Gemini** | Illustration + character sheet generation | `gemini-3-pro-image-preview`; 1376×768, 16:9, style anchors |
 | **Google Veo 3** | Image-to-video animation | `veo-3.0-generate-001`; 8s clips, 16:9 |
+| **Pillow** | Quiz card generation, image processing | 1376×768 overlays, serif text, RGBA compositing |
 | **ffmpeg** | Audio/video assembly | libx264 CRF 18, 24fps; zoompan, xfade, concat, chapters |
 | **youtubeuploader** | YouTube publishing | metaJSON, thumbnail, caption |
 | **mutagen** | MP3 ID3 tag embedding | ID3v2.4 CHAP, CTOC, APIC, USLT |
