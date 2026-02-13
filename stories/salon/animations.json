@@ -1,0 +1,62 @@
+[
+  {
+    "image_file": "00_title_empty_salon.png",
+    "tier": 1,
+    "motion_prompt": "Very slow gentle push-in toward the fireplace. Firelight flickers warmly, casting dancing shadows on the walls and ceiling. The chandelier candles glow with subtle flicker. Faint dust motes drift through the golden light. The room breathes with warm, living firelight. Atmosphere is still and expectant. No people, no sudden movement.",
+    "loopable": true
+  },
+  {
+    "image_file": "25_bastille_storming.png",
+    "tier": 1,
+    "motion_prompt": "The crowd surges forward toward the fortress in a slow, relentless wave. Thick cannon smoke drifts and billows across the scene from left to right. Pikes and weapons sway above the crowd. A flash of cannon fire illuminates the smoke. The golden sunset light behind the fortress intensifies. Dramatic, chaotic, revolutionary energy.",
+    "loopable": false
+  },
+  {
+    "image_file": "28_empty_salon_end.png",
+    "tier": 1,
+    "motion_prompt": "Extremely slow push-in. Dust motes drift lazily through shafts of pale light from the shuttered windows. The single candle on the table gutters and flickers, threatening to go out \u2014 its flame leans and recovers. Faint light shifts through the shutters as if clouds pass outside. Deep stillness. Melancholy. The room is haunted by absence.",
+    "loopable": true
+  },
+  {
+    "image_file": "01_pont_neuf_arrival.png",
+    "tier": 2,
+    "motion_prompt": "Wind blows through the scene \u2014 the woman's hair and dress flutter, clouds move across the sky, the Seine flows beneath the bridge. Pedestrians and carriages move slowly across the bridge. The golden atmospheric haze shifts gently. A blustery March day \u2014 everything is alive with wind and motion.",
+    "loopable": false
+  },
+  {
+    "image_file": "20_voltaire_funeral.png",
+    "tier": 2,
+    "motion_prompt": "The funeral procession moves slowly from right to left \u2014 the carriage and horses advance at a walking pace. Torch flames flicker and gutter, smoke drifting upward into the twilight sky. Onlookers shift and bow their heads as the cort\u00e8ge passes. The sky deepens from purple to dark blue. Solemn, stately, mournful.",
+    "loopable": false
+  },
+  {
+    "image_file": "17_julie_deathbed.png",
+    "tier": 2,
+    "motion_prompt": "Almost completely still. The single candle flame flickers gently, making shadows shift slowly across the walls and faces. The man at the bedside breathes \u2014 the faintest rise and fall of his shoulders. The woman in bed is motionless. No camera movement. Profound stillness is the point. Only the candle lives.",
+    "loopable": true
+  },
+  {
+    "image_file": "26_marguerite_at_window.png",
+    "tier": 2,
+    "motion_prompt": "Slow, almost imperceptible push-in toward the window. Outside, distant smoke from the Bastille rises and drifts across the sky. Light shifts through the window as smoke passes \u2014 rays of light appear and fade. The woman is still, a silhouette. Curtain edges sway faintly. Contemplative.",
+    "loopable": true
+  },
+  {
+    "image_file": "23_frozen_seine.png",
+    "tier": 3,
+    "motion_prompt": "Bank fires flicker and crackle, sending sparks upward. Smoke from the fires drifts across the ice. People on the frozen river shift their weight and warm their hands. Breath mist rises from the figures. Grey clouds drift slowly behind Notre-Dame. Bitter cold atmosphere \u2014 everything is sluggish and muted except the fire.",
+    "loopable": true
+  },
+  {
+    "image_file": "04_diderot_holding_forth.png",
+    "tier": 3,
+    "motion_prompt": "Diderot gestures expressively as he speaks \u2014 his hands move with rhetorical emphasis. Golden light rays through the window shift subtly as dust motes drift through them. Listeners react \u2014 a head tilts, someone leans forward, a smile forms. The candles in the room flicker softly. Intellectual energy and warmth.",
+    "loopable": false
+  },
+  {
+    "image_file": "22_bread_crisis.png",
+    "tier": 3,
+    "motion_prompt": "The queue shifts forward slowly \u2014 people shuffle their feet on frosty cobblestones. Breath mist rises from the gaunt figures. A soldier adjusts his grip on his weapon. Grey sky darkens slightly. Wind catches threadbare clothing. Tension and desperation in every small movement.",
+    "loopable": true
+  }
+]

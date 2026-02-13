@@ -1,0 +1,213 @@
+{
+  "style_prefix": "Museum-quality painting of 18th-century France with vivid narrative storytelling. Rendered in the luminist style of Albert Bierstadt's Mount Corcoran: dramatic golden light breaking through atmosphere, luminous haze, breathtaking depth, smooth radiant gradients from brilliant highlights to rich shadow. Warm palette of amber, gold, honey, deep umber, and soft blue-grey. Interior scenes glow with candlelight and firelight diffused through hazy air \u2014 light itself is a character. Exterior scenes have epic atmospheric perspective with golden-hour luminosity. Period-authentic 1750s\u20131790s French costume and architecture in exquisite detail. Every face tells a story \u2014 expressive, psychologically rich, full of life. Clean edges between subjects with clear foreground/background depth separation. 16:9 cinematic widescreen composition. No canvas texture, no craquelure, no grain \u2014 clean high-resolution luminous render.",
+  "style_anchors": [
+    "10_salon_geoffrin_lemonnier.jpg",
+    "18_experiment_airpump_wright.jpg"
+  ],
+  "ref_files": {
+    "01_geoffrin": "01_geoffrin_loir.jpg",
+    "02_diderot": "02_diderot_vanloo.jpg",
+    "03_dalembert": "03_dalembert_latour.jpg",
+    "05_rousseau_ramsay": "05_rousseau_ramsay.jpg",
+    "06_dudeffand": "06_dudeffand_carmontelle.jpg",
+    "07_voltaire_houdon": "07_voltaire_houdon.jpg",
+    "08_franklin": "08_franklin_duplessis.jpg",
+    "09_condorcet": "09_condorcet.png",
+    "10_salon_geoffrin": "10_salon_geoffrin_lemonnier.jpg",
+    "11_bastille_houel": "11_bastille_houel.jpg",
+    "12_pont_neuf": "12_pont_neuf_raguenet.jpg",
+    "14_encyclopedie": "14_encyclopedie_frontispiece.jpg",
+    "15_bastille_lallemand": "15_bastille_lallemand.jpg",
+    "16_sansculotte_boilly": "16_sansculotte_boilly.jpg",
+    "17_marie_antoinette": "17_marie_antoinette_chemise.jpg",
+    "18_wright": "18_experiment_airpump_wright.jpg",
+    "19_voltaire_largilliere": "19_voltaire_largilliere.jpg",
+    "23_dholbach": "23_dholbach.jpg",
+    "24_lespinasse": "24_lespinasse.jpg",
+    "25_hameau_reine": "25_hameau_reine.jpg",
+    "26_david_tennis_court": "26_david_tennis_court.jpg"
+  },
+  "images": [
+    {
+      "index": 0, "name": "title_empty_salon", "timestamp": "00:00",
+      "chapter": "Title Card",
+      "prompt": "Empty salon interior: fauteuils arranged in a circle around a marble fireplace. Crystal chandelier overhead. A Boucher painting on the wall. Golden candlelight fills the room. The composition leaves open space in the center for title text overlay. No people present.",
+      "refs": ["10_salon_geoffrin", "18_wright"]
+    },
+    {
+      "index": 1, "name": "pont_neuf_arrival", "timestamp": "00:05",
+      "chapter": "Part I",
+      "prompt": "A young woman in modest provincial clothing walking across the Pont Neuf toward the viewer on a blustery March day. Behind her, the Paris skyline \u2014 spires, rooftops, the Seine far below. The bridge is busy: pedestrians on foot, a horse-drawn carriage heading away from us with the horse at the front pulling it forward (horses only at the front of the carriage, NOT behind it). Grey overcast sky with dramatic hints of golden light breaking through clouds. She clutches a letter in one hand, her hair and dress blowing in the wind.",
+      "refs": ["12_pont_neuf"]
+    },
+    {
+      "index": 2, "name": "paris_street_chaos", "timestamp": "02:30",
+      "chapter": "Part I",
+      "prompt": "A bustling Paris street scene along the Seine: street criers hawking their wares, coachmen navigating narrow lanes, flower sellers with baskets, ragged urchins darting between legs, porters carrying loads, bouquinistes at their stalls along the river wall. Vivid street life, crowded composition, earthy tones.",
+      "refs": ["12_pont_neuf"]
+    },
+    {
+      "index": 3, "name": "geoffrin_greeting", "timestamp": "05:00",
+      "chapter": "Part I",
+      "prompt": "Interior of Madame Geoffrin's salon: a stout older woman in dove-grey silk (Geoffrin) warmly greets a younger woman at the doorway. Behind them the candlelit room glows \u2014 fauteuils arranged in conversation groups, a marble fireplace, paintings on panelled walls, crystal chandelier. Intimate and welcoming atmosphere.",
+      "refs": ["10_salon_geoffrin", "01_geoffrin"]
+    },
+    {
+      "index": 4, "name": "diderot_holding_forth", "timestamp": "07:30",
+      "chapter": "Part II",
+      "prompt": "Diderot holding forth in the salon: a large animated man in a blue-grey robe gesturing passionately with both hands as he speaks. Rapt listeners sit around him in fauteuils \u2014 some leaning forward, others with knowing smiles. Candlelight catches his expressive face. Books and papers scattered nearby.",
+      "refs": ["02_diderot", "10_salon_geoffrin"]
+    },
+    {
+      "index": 5, "name": "dalembert_at_desk", "timestamp": "09:30",
+      "chapter": "Part II",
+      "prompt": "D'Alembert alone in his modest study: a slight, wry-looking man seated at a cluttered desk with quill in hand. A terrestrial globe, scattered mathematical papers covered in equations, an inkwell. A single candle illuminates his face and work. Quiet scholarly concentration. Spare, unadorned room.",
+      "refs": ["03_dalembert"]
+    },
+    {
+      "index": 6, "name": "encyclopedie_folio", "timestamp": "12:00",
+      "chapter": "Part II",
+      "prompt": "Close view of an open Encyclop\u00e9die folio on a reading stand: beautifully engraved plates visible on the pages \u2014 technical diagrams of machinery and crafts. Warm candlelight falls across the pages. A quill and inkwell sit beside the volume. The leather binding and gilt edges catch the light. Still-life composition.",
+      "refs": ["14_encyclopedie"]
+    },
+    {
+      "index": 7, "name": "julie_and_marguerite", "timestamp": "14:00",
+      "chapter": "Part III",
+      "prompt": "Two women on a settee by the fireplace in intimate conversation: one younger woman (Julie) confiding earnestly, leaning forward; the other (Marguerite) listening intently with an expression of deep concern. Firelight flickers across their faces. The rest of the salon is dimly visible behind them. Close, warm composition.",
+      "refs": ["24_lespinasse"]
+    },
+    {
+      "index": 8, "name": "rousseau_outsider", "timestamp": "16:00",
+      "chapter": "Part III",
+      "prompt": "Rousseau standing apart from a salon gathering: a brooding man in an exotic Armenian caftan and fur cap, positioned at the edge of the room while elegantly dressed guests converse in groups behind him. His expression is wary and intense. He is visibly an outsider \u2014 different clothing, different bearing. Dramatic side-lighting.",
+      "refs": ["05_rousseau_ramsay", "10_salon_geoffrin"]
+    },
+    {
+      "index": 9, "name": "rupture_diderot_rousseau", "timestamp": "18:00",
+      "chapter": "Part III",
+      "prompt": "Two men turning away from each other in the center of a salon: one (Rousseau) passionate and agitated in Armenian dress, the other (Diderot) controlled but pained in his blue-grey robe. Salon guests watch in uncomfortable silence from the periphery. The space between the two men is charged and empty. Dramatic tension.",
+      "refs": ["05_rousseau_ramsay", "02_diderot"]
+    },
+    {
+      "index": 10, "name": "grand_dinner_holbach", "timestamp": "20:00",
+      "chapter": "Part IV",
+      "prompt": "A grand dinner party at d'Holbach's table: a long table seating a dozen guests with lavish food, wine bottles, silver candelabra. Animated philosophical debate \u2014 men gesturing, laughing, arguing. One woman visible among the men. Rich warm light from multiple candelabra. Abundance and intellectual energy.",
+      "refs": ["23_dholbach", "10_salon_geoffrin"]
+    },
+    {
+      "index": 11, "name": "hume_atheists", "timestamp": "22:30",
+      "chapter": "Part IV",
+      "prompt": "David Hume with a look of startled surprise at a dinner table as d'Holbach (the host) counts on his fingers, explaining something provocative. Other diners around them are laughing heartily. Wine glasses raised. Candlelit dinner scene, convivial but shocking. Hume's round face registers genuine amazement.",
+      "refs": ["23_dholbach"]
+    },
+    {
+      "index": 12, "name": "voltaire_ferney", "timestamp": "25:00",
+      "chapter": "Part V",
+      "prompt": "Voltaire at his desk in Ferney: a skeletal old man with piercing, mischievous eyes, writing furiously with a quill. He wears a dressing gown and nightcap. Through the window behind him, the Swiss mountains are visible. Papers, books, and pamphlets pile around him. A sardonic half-smile. Sharp, hawk-like features.",
+      "refs": ["07_voltaire_houdon", "19_voltaire_largilliere"]
+    },
+    {
+      "index": 13, "name": "salon_at_louvre", "timestamp": "27:00",
+      "chapter": "Part V",
+      "prompt": "The Salon exhibition at the Louvre: paintings hung floor to ceiling on crowded walls. In the foreground center, a large man in a blue-grey robe (Diderot) stands with his back partly to us, scribbling notes in a small book while studying a large canvas at eye level. He is the clear focal point \u2014 larger and closer than the other well-dressed visitors who mill about behind him. Natural light from tall windows illuminates the gallery receding into depth.",
+      "refs": ["02_diderot"]
+    },
+    {
+      "index": 14, "name": "opera_war", "timestamp": "29:00",
+      "chapter": "Part V",
+      "prompt": "Two factions of Parisian society arguing passionately in an opera theater box: powdered wigs askew, fans waving, fingers pointing, faces flushed with indignation. The opera stage is blurred in the background. Red velvet, gold ornament, candlelit theater. Comic intensity \u2014 a battle of taste.",
+      "refs": ["10_salon_geoffrin"]
+    },
+    {
+      "index": 15, "name": "dudeffand_blind", "timestamp": "31:00",
+      "chapter": "Part VI",
+      "prompt": "Madame du Deffand in her darkened chamber: a blind elderly woman gripping the armrests of her chair, her sightless face turned toward a sound \u2014 an expression of sharp intelligence mixed with betrayal and bitterness. The room is almost completely dark, lit only by a single candle far away. Claustrophobic intimacy.",
+      "refs": ["06_dudeffand"]
+    },
+    {
+      "index": 16, "name": "julie_new_salon", "timestamp": "33:30",
+      "chapter": "Part VI",
+      "prompt": "Julie de Lespinasse's new salon: a modest but warm room with simple furnishings. An animated young woman (Julie) draws out a shy, serious young man (Condorcet) in conversation, her hand gesturing encouragingly. Other guests arranged informally \u2014 some on cushions, some standing. Intimate, egalitarian atmosphere. Warm firelight.",
+      "refs": ["24_lespinasse", "09_condorcet"]
+    },
+    {
+      "index": 17, "name": "julie_deathbed", "timestamp": "36:00",
+      "chapter": "Part VI",
+      "prompt": "A deathbed scene: a wasting young woman (Julie) lies in a narrow bed, her face pale and drawn. D'Alembert sits at the bedside, holding her hand, his face creased with grief. A single candle casts deep shadows. The room is dim, spare. Profound sorrow. Rembrandt-like intimacy in the shadows.",
+      "refs": ["03_dalembert", "24_lespinasse"]
+    },
+    {
+      "index": 18, "name": "franklin_paris", "timestamp": "38:00",
+      "chapter": "Part VII",
+      "prompt": "Benjamin Franklin in a Parisian salon: a stout older man, completely bald on top with long grey hair at the sides, wearing small round spectacles, a plain dark-brown wool coat, and a simple fur cap. No wig, no powder, no lace. He stands calmly surrounded by French aristocrats in elaborate powdered wigs, embroidered silk coats, and lace cravats \u2014 the visual contrast is extreme. He is the simplest figure in the most ornate room. Warm golden salon interior.",
+      "refs": ["08_franklin"]
+    },
+    {
+      "index": 19, "name": "franklin_voltaire_embrace", "timestamp": "40:00",
+      "chapter": "Part VII",
+      "prompt": "Franklin and Voltaire embracing at the Academy of Sciences: two old men \u2014 one stout and plain (Franklin), one skeletal and sharp (Voltaire) \u2014 clasping each other while a crowd of academicians watches with emotion. Light streams through tall windows. A historic, iconic moment. Crowd surrounds them.",
+      "refs": ["08_franklin", "07_voltaire_houdon"]
+    },
+    {
+      "index": 20, "name": "voltaire_funeral", "timestamp": "42:00",
+      "chapter": "Part VII",
+      "prompt": "Voltaire's funeral cort\u00e8ge through Paris at twilight: a solemn procession with torches and a draped carriage moving through narrow streets. Crowds line the route and watch from windows. Torch smoke drifts upward. Purple-grey twilight sky above rooftops. Both mourning and celebration in the faces.",
+      "refs": ["19_voltaire_largilliere", "12_pont_neuf"]
+    },
+    {
+      "index": 21, "name": "hameau_de_la_reine", "timestamp": "44:00",
+      "chapter": "Part VIII",
+      "prompt": "The Hameau de la Reine at Versailles: thatched-roof cottages with absurdly manicured gardens and ornamental farm buildings. Marie Antoinette in a simple white muslin dress playing at pastoral life. Picturesque but artificial \u2014 luxury pretending to be rustic. Bright daylight, green gardens, ironic beauty.",
+      "refs": ["25_hameau_reine", "17_marie_antoinette"]
+    },
+    {
+      "index": 22, "name": "bread_crisis", "timestamp": "46:00",
+      "chapter": "Part VIII",
+      "prompt": "A long queue of gaunt, ragged people waiting outside a Parisian boulangerie in winter: hollow cheeks, threadbare clothing, desperate eyes. Armed soldiers stand guard nearby. Dark overcast sky. The shop window shows nearly empty shelves. Frost on cobblestones. Desperation and simmering anger in the crowd. All text and signage must be in French. No English words.",
+      "refs": ["12_pont_neuf"]
+    },
+    {
+      "index": 23, "name": "frozen_seine", "timestamp": "48:00",
+      "chapter": "Part VIII",
+      "prompt": "The frozen Seine in winter 1788\u201389: people walking and gathering on the thick ice. Fires burning on the riverbanks for warmth. Notre-Dame cathedral looms in the background through grey mist. A bleak, extraordinary scene \u2014 the river itself has stopped. Cold blue-grey tones with orange firelight.",
+      "refs": ["12_pont_neuf"]
+    },
+    {
+      "index": 24, "name": "tennis_court_oath", "timestamp": "49:30",
+      "chapter": "Part IX",
+      "prompt": "The Tennis Court Oath: deputies packed into a bare indoor tennis court, arms raised in solemn oath. Wind blows through open windows, billowing curtains. One man stands on a table leading the oath. Intense faces, dramatic gestures. Raw, improvised dignity in a plain space.",
+      "refs": ["26_david_tennis_court"]
+    },
+    {
+      "index": 25, "name": "bastille_storming", "timestamp": "51:30",
+      "chapter": "Part IX",
+      "prompt": "The storming of the Bastille: smoke and cannon fire, a surging crowd with pikes, muskets, and improvised weapons pressing toward the medieval fortress. The drawbridge is down. Chaos, smoke, determination. The fortress towers loom above. A moment of violent transformation.",
+      "refs": ["11_bastille_houel", "15_bastille_lallemand"]
+    },
+    {
+      "index": 26, "name": "marguerite_at_window", "timestamp": "53:00",
+      "chapter": "Part IX",
+      "prompt": "An elderly woman (Marguerite) silhouetted at a tall window, looking out over eastern Paris. Smoke rises from the direction of the Bastille in the distance. Her posture is still, contemplative \u2014 she has seen the world she knew being unmade. Interior shadow against the bright, smoke-hazed sky outside.",
+      "refs": ["11_bastille_houel"]
+    },
+    {
+      "index": 27, "name": "the_terror_tumbril", "timestamp": "55:30",
+      "chapter": "Part X",
+      "prompt": "A tumbril (open cart) rolling through a Paris street during the Terror: sans-culottes in red phrygian caps and tricolor cockades line the route. Grim faces. The cart carries condemned figures. Revolutionary banners and pikes visible. Overcast sky. A city turned judge and executioner.",
+      "refs": ["16_sansculotte_boilly"]
+    },
+    {
+      "index": 28, "name": "empty_salon_end", "timestamp": "57:30",
+      "chapter": "Part X",
+      "prompt": "The same salon from the title card, now abandoned: dust covers the fauteuils, cobwebs on the chandelier, paintings askew on the walls. A single guttering candle is about to go out. Pale light through shuttered windows. The room remembers what it once held. Melancholy and silence. Dust motes in the air.",
+      "refs": ["10_salon_geoffrin", "18_wright"]
+    },
+    {
+      "index": 29, "name": "ideas_endured", "timestamp": "59:00",
+      "chapter": "Part X",
+      "prompt": "A modern university library or reading room bathed in warm golden sunlight streaming through tall windows. On a prominent table in the foreground, an old leather-bound volume of the Encyclop\u00e9die lies open beside modern books and a laptop. A framed copy of the D\u00e9claration des droits de l'homme hangs on the wall. Young students study in the background. The warm Bierstadt-like golden light connects past to present \u2014 these ideas survived. Contemporary setting, hopeful, luminous.",
+      "refs": [],
+      "skip_anchors": true
+    }
+  ]
+}

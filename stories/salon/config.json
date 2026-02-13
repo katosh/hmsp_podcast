@@ -1,0 +1,54 @@
+{
+  "title": "The Salon on the Rue Saint-Honore",
+  "artist": "Dominik J. Otto",
+  "album": "Rare Vocabulary in Context",
+  "year": "2026",
+  "voice_id": "lfBVYbXnblkOddWFfEIg",
+  "thumbnail": {
+    "prompt": "A YouTube thumbnail for a historical audiobook. The image is a grand 18th-century Parisian salon painting with elegant title text woven into the composition.\n\nSCENE: A large man in a rumpled blue-grey robe stands center-frame, one arm raised in passionate mid-gesture, face alight with conviction. Around him in a wide semicircle, men and women in silk and powdered wigs lean forward from gilded fauteuils. A crystal chandelier blazes overhead. The room is flooded with luminous golden atmospheric haze \u2014 light pours through tall windows, catching every surface in amber and gold. High contrast between golden light and rich shadow.\n\nTEXT \u2014 rendered in elegant cream/ivory serif lettering with subtle warm shadow, integrated naturally into the painting's composition:\n\u2022 Top of image, large and prominent: THE SALON\n\u2022 Below that, smaller elegant serif: on the Rue Saint-Honor\u00e9\n\u2022 Bottom of image, small refined caps: PARIS \u00b7 1753\u20131794\n\nThe text should look like it belongs in the painting \u2014 as if it were the title of a classic novel or museum exhibition poster. The letters must be perfectly spelled and legible even at small sizes. 16:9 cinematic widescreen. No canvas texture, no grain.",
+    "character_refs": ["02_diderot_vanloo.jpg"]
+  },
+  "video": {
+    "chapter_images": [
+      [0],
+      [1, 2, 3],
+      [4, 5, 6],
+      [7, 8, 9],
+      [10, 11],
+      [12, 13, 14],
+      [15, 16, 17],
+      [18, 19, 20],
+      [21, 22, 23],
+      [24, 25, 26],
+      [27, 28, 29]
+    ],
+    "animations": {
+      "0":  {"file": "00_title_empty_salon.mp4", "loopable": true},
+      "4":  {"file": "04_diderot_holding_forth.mp4", "loopable": false},
+      "17": {"file": "17_julie_deathbed.mp4", "loopable": true},
+      "20": {"file": "20_voltaire_funeral.mp4", "loopable": false},
+      "22": {"file": "22_bread_crisis.mp4", "loopable": true},
+      "23": {"file": "23_frozen_seine.mp4", "loopable": true},
+      "26": {"file": "26_marguerite_at_window.mp4", "loopable": true},
+      "28": {"file": "28_empty_salon_end.mp4", "loopable": true}
+    }
+  },
+  "podcast": {
+    "genre": "Podcast",
+    "language": "eng",
+    "description": "A one-hour audiobook that teaches rare English vocabulary through vivid historical fiction. Follow Marguerite Tessier into the intellectual world of 18th-century Parisian salons \u2014 from Madame Geoffrin's legendary gatherings to the fall of the Bastille.",
+    "chapter_art": {
+      "Title": 0,
+      "Part I": 1,
+      "Part II": 4,
+      "Part III": 7,
+      "Part IV": 10,
+      "Part V": 12,
+      "Part VI": 15,
+      "Part VII": 18,
+      "Part VIII": 21,
+      "Part IX": 24,
+      "Part X": 27
+    }
+  }
+}
