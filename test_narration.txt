@@ -1,0 +1,35 @@
+%% NOTE: TTS feature test v2 — wider parameter ranges for more variability
+%% NOTE: Model: eleven_multilingual_v2 | Voice: lfBVYbXnblkOddWFfEIg
+
+%% VOICE: stability=0.65, similarity_boost=0.75, style=0.10, speed=0.82
+%% NOTE: Title — very stable, slow, authoritative, minimal style
+
+The Salon on the Rue Saint-Honore.
+
+<break time="3.0s" />
+
+%% VOICE: stability=0.45, similarity_boost=0.75, style=0.35, speed=0.92
+%% NOTE: Narration — warm, moderate expressiveness
+
+Marguerite Tessier arrived in Paris on a blustery afternoon in March 1753, clutching a letter of introduction and the remnants of a provincial reputation. The city assaulted her senses before she had crossed the Pont Neuf — the olfactory assault was staggering; the cloying sweetness of a nearby patisserie mingled with the pungent stench rising from the Seine. Everywhere, movement: dapper gentlemen strutted along the quays; unkempt urchins gamboled between the legs of horses; elderly dowagers tottered toward vespertine devotions.
+
+<break time="1.5s" />
+
+%% VOICE: stability=0.25, similarity_boost=0.80, style=0.55, speed=0.88
+%% NOTE: Emotional dialogue — LOW stability, HIGH style for maximum expressiveness
+
+"You will find," Marmontel whispered, leaning close with a conspiratorial smile, "that our hostess is the lynchpin of Parisian intellectual life." He paused, his eyes twinkling. "She is affable to everyone... dependable in her commitments... and RUTHLESS in her hospitality. Disagree with her and she will forgive you. But bore her — and you will NEVER be invited again."
+
+<break time="1.0s" />
+
+%% VOICE: stability=0.20, similarity_boost=0.80, style=0.60, speed=0.98
+%% NOTE: Dramatic — LOWEST stability, HIGHEST style, fast — maximum variation
+
+On July 14, the Bastille fell! The news reached Marguerite not as a rumor but as a SOUND — a low, thunderous roar that rolled across the rooftops like cannon fire. She stood at her window, trembling, watching columns of smoke rise above the eastern skyline. The old world was ending. The new world — terrifying, exhilarating, drenched in blood and promise — was being born.
+
+<break time="2.0s" />
+
+%% VOICE: stability=0.60, similarity_boost=0.75, style=0.15, speed=0.85
+%% NOTE: Reflective — high stability, minimal style, very slow and measured
+
+The candlelight that had illuminated those salon conversations had long since guttered out. But the ideas it had revealed proved more enduring than the chandeliers that held it. They are with us still... in every courtroom that presumes innocence, in every classroom that teaches critical thinking, in every conversation where one person says to another: "I disagree — tell me more."

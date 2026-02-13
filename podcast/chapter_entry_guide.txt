@@ -1,0 +1,95 @@
+HMSP Episode 1 — Chapter Data for RSS.com
+============================================================
+
+Copy-paste each field into the chapter editor.
+Upload artwork from: podcast/art/
+
+------------------------------------------------------------
+CHAPTER 1
+------------------------------------------------------------
+Time:       00:00
+Title:      Part I - A Letter of Introduction
+Image:      01_pont_neuf_arrival.jpg
+Summary:    Marguerite arrives in Paris and enters Geoffrin's salon
+Link:       https://en.wikipedia.org/wiki/Salon_(gathering)
+
+------------------------------------------------------------
+CHAPTER 2
+------------------------------------------------------------
+Time:       07:10
+Title:      Part II - The Great Work
+Image:      04_diderot_holding_forth.jpg
+Summary:    Diderot, d'Alembert, and the Encyclopédie
+Link:       https://en.wikipedia.org/wiki/Encyclop%C3%A9die
+
+------------------------------------------------------------
+CHAPTER 3
+------------------------------------------------------------
+Time:       13:46
+Title:      Part III - The Rupture
+Image:      07_julie_and_marguerite.jpg
+Summary:    Julie confides; Rousseau and Diderot rupture
+Link:       https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau
+
+------------------------------------------------------------
+CHAPTER 4
+------------------------------------------------------------
+Time:       19:21
+Title:      Part IV - The Cafe de l'Europe
+Image:      10_grand_dinner_holbach.jpg
+Summary:    Baron d'Holbach's legendary dinners
+Link:       https://en.wikipedia.org/wiki/Baron_d%27Holbach
+
+------------------------------------------------------------
+CHAPTER 5
+------------------------------------------------------------
+Time:       24:26
+Title:      Part V - Words as Weapons
+Image:      12_voltaire_ferney.jpg
+Summary:    Voltaire at Ferney, the Salon, the opera war
+Link:       https://en.wikipedia.org/wiki/Voltaire
+
+------------------------------------------------------------
+CHAPTER 6
+------------------------------------------------------------
+Time:       30:52
+Title:      Part VI - The Kingdom of the Blind
+Image:      15_dudeffand_blind.jpg
+Summary:    Du Deffand's blindness, Julie's salon and death
+Link:       https://en.wikipedia.org/wiki/Julie_de_Lespinasse
+
+------------------------------------------------------------
+CHAPTER 7
+------------------------------------------------------------
+Time:       37:21
+Title:      Part VII - The Old World Meets the New
+Image:      18_franklin_paris.jpg
+Summary:    Franklin in Paris, the Voltaire embrace
+Link:       https://en.wikipedia.org/wiki/Benjamin_Franklin
+
+------------------------------------------------------------
+CHAPTER 8
+------------------------------------------------------------
+Time:       43:21
+Title:      Part VIII - The Gathering Storm
+Image:      21_hameau_de_la_reine.jpg
+Summary:    Marie Antoinette's Hameau, bread crisis, frozen Seine
+Link:       https://en.wikipedia.org/wiki/Hameau_de_la_Reine
+
+------------------------------------------------------------
+CHAPTER 9
+------------------------------------------------------------
+Time:       49:02
+Title:      Part IX - The Fall of the Bastille
+Image:      24_tennis_court_oath.jpg
+Summary:    Tennis Court Oath, storming of the Bastille
+Link:       https://en.wikipedia.org/wiki/Storming_of_the_Bastille
+
+------------------------------------------------------------
+CHAPTER 10
+------------------------------------------------------------
+Time:       55:09
+Title:      Part X - What Endured
+Image:      27_the_terror_tumbril.jpg
+Summary:    The Terror, what endured
+Link:       https://en.wikipedia.org/wiki/Reign_of_Terror

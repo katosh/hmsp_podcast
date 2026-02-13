@@ -1,0 +1,157 @@
+{
+  "version": "1.2.0",
+  "title": "The Salon on the Rue Saint-Honoré",
+  "author": "Dominik J. Otto",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Title Card — Title Empty Salon",
+      "img": "https://example.com/podcast/art/00_title_empty_salon.jpg"
+    },
+    {
+      "startTime": 5,
+      "title": "Part I — Pont Neuf Arrival",
+      "img": "https://example.com/podcast/art/01_pont_neuf_arrival.jpg"
+    },
+    {
+      "startTime": 150,
+      "title": "Part I — Paris Street Chaos",
+      "img": "https://example.com/podcast/art/02_paris_street_chaos.jpg"
+    },
+    {
+      "startTime": 300,
+      "title": "Part I — Geoffrin Greeting",
+      "img": "https://example.com/podcast/art/03_geoffrin_greeting.jpg"
+    },
+    {
+      "startTime": 450,
+      "title": "Part II — Diderot Holding Forth",
+      "img": "https://example.com/podcast/art/04_diderot_holding_forth.jpg"
+    },
+    {
+      "startTime": 570,
+      "title": "Part II — Dalembert At Desk",
+      "img": "https://example.com/podcast/art/05_dalembert_at_desk.jpg"
+    },
+    {
+      "startTime": 720,
+      "title": "Part II — Encyclopedie Folio",
+      "img": "https://example.com/podcast/art/06_encyclopedie_folio.jpg"
+    },
+    {
+      "startTime": 840,
+      "title": "Part III — Julie And Marguerite",
+      "img": "https://example.com/podcast/art/07_julie_and_marguerite.jpg"
+    },
+    {
+      "startTime": 960,
+      "title": "Part III — Rousseau Outsider",
+      "img": "https://example.com/podcast/art/08_rousseau_outsider.jpg"
+    },
+    {
+      "startTime": 1080,
+      "title": "Part III — Rupture Diderot Rousseau",
+      "img": "https://example.com/podcast/art/09_rupture_diderot_rousseau.jpg"
+    },
+    {
+      "startTime": 1200,
+      "title": "Part IV — Grand Dinner Holbach",
+      "img": "https://example.com/podcast/art/10_grand_dinner_holbach.jpg"
+    },
+    {
+      "startTime": 1350,
+      "title": "Part IV — Hume Atheists",
+      "img": "https://example.com/podcast/art/11_hume_atheists.jpg"
+    },
+    {
+      "startTime": 1500,
+      "title": "Part V — Voltaire Ferney",
+      "img": "https://example.com/podcast/art/12_voltaire_ferney.jpg"
+    },
+    {
+      "startTime": 1620,
+      "title": "Part V — Salon At Louvre",
+      "img": "https://example.com/podcast/art/13_salon_at_louvre.jpg"
+    },
+    {
+      "startTime": 1740,
+      "title": "Part V — Opera War",
+      "img": "https://example.com/podcast/art/14_opera_war.jpg"
+    },
+    {
+      "startTime": 1860,
+      "title": "Part VI — Dudeffand Blind",
+      "img": "https://example.com/podcast/art/15_dudeffand_blind.jpg"
+    },
+    {
+      "startTime": 2010,
+      "title": "Part VI — Julie New Salon",
+      "img": "https://example.com/podcast/art/16_julie_new_salon.jpg"
+    },
+    {
+      "startTime": 2160,
+      "title": "Part VI — Julie Deathbed",
+      "img": "https://example.com/podcast/art/17_julie_deathbed.jpg"
+    },
+    {
+      "startTime": 2280,
+      "title": "Part VII — Franklin Paris",
+      "img": "https://example.com/podcast/art/18_franklin_paris.jpg"
+    },
+    {
+      "startTime": 2400,
+      "title": "Part VII — Franklin Voltaire Embrace",
+      "img": "https://example.com/podcast/art/19_franklin_voltaire_embrace.jpg"
+    },
+    {
+      "startTime": 2520,
+      "title": "Part VII — Voltaire Funeral",
+      "img": "https://example.com/podcast/art/20_voltaire_funeral.jpg"
+    },
+    {
+      "startTime": 2640,
+      "title": "Part VIII — Hameau De La Reine",
+      "img": "https://example.com/podcast/art/21_hameau_de_la_reine.jpg"
+    },
+    {
+      "startTime": 2760,
+      "title": "Part VIII — Bread Crisis",
+      "img": "https://example.com/podcast/art/22_bread_crisis.jpg"
+    },
+    {
+      "startTime": 2880,
+      "title": "Part VIII — Frozen Seine",
+      "img": "https://example.com/podcast/art/23_frozen_seine.jpg"
+    },
+    {
+      "startTime": 2970,
+      "title": "Part IX — Tennis Court Oath",
+      "img": "https://example.com/podcast/art/24_tennis_court_oath.jpg"
+    },
+    {
+      "startTime": 3090,
+      "title": "Part IX — Bastille Storming",
+      "img": "https://example.com/podcast/art/25_bastille_storming.jpg"
+    },
+    {
+      "startTime": 3180,
+      "title": "Part IX — Marguerite At Window",
+      "img": "https://example.com/podcast/art/26_marguerite_at_window.jpg"
+    },
+    {
+      "startTime": 3330,
+      "title": "Part X — The Terror Tumbril",
+      "img": "https://example.com/podcast/art/27_the_terror_tumbril.jpg"
+    },
+    {
+      "startTime": 3450,
+      "title": "Part X — Empty Salon End",
+      "img": "https://example.com/podcast/art/28_empty_salon_end.jpg"
+    },
+    {
+      "startTime": 3540,
+      "title": "Part X — Ideas Endured",
+      "img": "https://example.com/podcast/art/29_ideas_endured.jpg"
+    }
+  ]
+}

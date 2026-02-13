@@ -1,0 +1,40 @@
+# Secrets
+*.token
+
+# Audio files
+*.mp3
+*.m4b
+*.wav
+
+# Video files
+*.mp4
+
+# Image files (generated art & references)
+*.png
+*.jpg
+*.jpeg
+
+# Narration chunks
+narration_chunks/
+narration_chunks_s3/
+narration_chunks_test/
+
+# Video segments
+visuals/segments/
+
+# Word documents
+*.docx
+
+# STT output
+*_stt.json
+
+# YouTube upload results
+youtube_upload_result.json
+youtube_upload.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:ns0="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ns1="https://podcastindex.org/namespace/1.0" version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Rare Vocabulary in Context</title>
+    <description>Audiobooks that teach rare English vocabulary through vivid historical fiction. No definitions, no flashcards — just stories that make listening a natural act of learning.</description>
+    <language>en</language>
+    <ns0:author>Dominik J. Otto</ns0:author>
+    <ns0:category text="Education">
+      <ns0:category text="Language Learning" />
+    </ns0:category>
+    <ns0:image href="https://example.com/podcast/art/cover.jpg" />
+    <ns1:locked>no</ns1:locked>
+    <item>
+      <title>The Salon on the Rue Saint-Honoré</title>
+      <description>A one-hour audiobook that teaches rare English vocabulary through vivid historical fiction. Follow Marguerite Tessier into the intellectual world of 18th-century Parisian salons — from Madame Geoffrin's legendary gatherings to the fall of the Bastille.</description>
+      <enclosure url="https://example.com/podcast/story3_podcast.mp3" length="67288781" type="audio/mpeg" />
+      <ns0:duration>3624</ns0:duration>
+      <ns0:episode>1</ns0:episode>
+      <ns0:episodeType>full</ns0:episodeType>
+      <ns1:chapters url="https://example.com/podcast/chapters.json" type="application/json+chapters" />
+      <ns1:transcript url="https://example.com/podcast/transcript.srt" type="application/srt" />
+    </item>
+  </channel>
+</rss>
