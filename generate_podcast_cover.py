@@ -28,7 +28,9 @@ from PIL import Image
 API_KEY = os.environ.get("GOOGLE_API_KEY", "")
 MODEL = "gemini-3-pro-image-preview"
 SCRIPT_DIR = Path(__file__).resolve().parent
-OUTPUT = SCRIPT_DIR / "podcast" / "cover_hmsp.png"
+OUTPUT_PNG = SCRIPT_DIR / "podcast" / "cover_hmsp.png"
+OUTPUT_JPG = SCRIPT_DIR / "podcast" / "cover_hmsp.jpg"
+JPEG_QUALITY = 92
 
 PROMPT = """Design a square podcast cover art for a show called "HMSP" (which stands for Hippopotomonstrosesquippedaliophobia \u2014 the fear of long words).
 
@@ -51,12 +53,12 @@ def main():
         print("Error: GOOGLE_API_KEY not set")
         sys.exit(1)
 
-    if OUTPUT.exists():
-        print(f"Cover already exists: {OUTPUT}")
+    if OUTPUT_JPG.exists():
+        print(f"Cover already exists: {OUTPUT_JPG}")
         print("Delete to regenerate.")
         sys.exit(0)
 
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_JPG.parent.mkdir(parents=True, exist_ok=True)
     client = genai.Client(api_key=API_KEY)
 
     print("Generating HMSP podcast cover art...")
@@ -97,9 +99,18 @@ def main():
             img = img.crop((left, top, left + side, top + side))
             img = img.resize((3000, 3000), Image.LANCZOS)
 
-            img.save(OUTPUT, "PNG")
-            size_kb = OUTPUT.stat().st_size / 1024
-            print(f"\n\u2713 {OUTPUT.name} ({img.size[0]}x{img.size[1]}, {size_kb:.0f} KB)")
+            # Save lossless PNG archive
+            img.save(OUTPUT_PNG, "PNG")
+            png_kb = OUTPUT_PNG.stat().st_size / 1024
+
+            # Save compressed JPEG for upload (podcast hosts have size limits)
+            if img.mode != "RGB":
+                img = img.convert("RGB")
+            img.save(OUTPUT_JPG, "JPEG", quality=JPEG_QUALITY)
+            jpg_kb = OUTPUT_JPG.stat().st_size / 1024
+
+            print(f"\n\u2713 {OUTPUT_PNG.name} ({img.size[0]}x{img.size[1]}, {png_kb:.0f} KB)")
+            print(f"\u2713 {OUTPUT_JPG.name} ({jpg_kb:.0f} KB) \u2190 use for upload")
             return
 
     print("Error: no image in response")

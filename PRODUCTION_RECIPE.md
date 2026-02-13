@@ -143,8 +143,8 @@ vocabulary_story.md             # Story concepts
 vocab_audit.md                  # Cumulative coverage report
 elevenlabs_reference.md         # TTS API reference
 podcast/                        # Show-level podcast assets
-    cover_hmsp.heic             # Show cover art (original)
-    cover_hmsp.png              # Show cover art (generated)
+    cover_hmsp.png              # Show cover art (lossless archive)
+    cover_hmsp.jpg              # Show cover art (compressed, for upload)
 ```
 
 **Scripts** also live at the project root and operate on any story directory:
