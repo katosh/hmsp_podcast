@@ -17,6 +17,7 @@ Requires: ffmpeg, ffprobe in PATH
 """
 
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -198,17 +199,109 @@ def create_segment(img_idx, image_path, duration, preset, anim_info,
     return segment_path
 
 
-def calculate_timeline(chapters, chapter_images):
+def parse_manifest_timestamps(manifest: list[dict]) -> dict[int, float]:
+    """Extract {image_index: start_seconds} from manifest timestamp fields."""
+    timestamps = {}
+    for entry in manifest:
+        ts = entry.get("timestamp")
+        if ts:
+            parts = ts.split(":")
+            timestamps[entry["index"]] = int(parts[0]) * 60 + int(parts[1])
+    return timestamps
+
+
+def parse_srt(srt_path: Path) -> list[tuple[float, str]]:
+    """Parse SRT file into list of (start_seconds, text) cues."""
+    text = srt_path.read_text()
+    cues = []
+    for block in re.split(r'\n\n+', text.strip()):
+        lines = block.strip().split('\n')
+        if len(lines) < 3:
+            continue
+        ts_match = re.match(r'(\d+):(\d+):(\d+),(\d+)\s*-->', lines[1])
+        if not ts_match:
+            continue
+        h, m, s, ms = ts_match.groups()
+        start = int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000
+        content = ' '.join(lines[2:]).lower()
+        cues.append((start, content))
+    return cues
+
+
+def parse_srt_quiz_timestamps(srt_path: Path, quiz_cfg: list[dict],
+                               quiz_start_idx: int, qa_start_idx: int,
+                               chapter_start: float,
+                               chapter_end: float) -> dict[int, float]:
+    """Find quiz word timestamps from SRT, return {img_index: start_seconds}."""
+    cues = parse_srt(srt_path)
+    timestamps = {}
+
+    # Cover card starts at chapter start
+    if qa_start_idx > quiz_start_idx:
+        timestamps[quiz_start_idx] = chapter_start
+
+    # Find each word's first mention after chapter_start
+    word_starts: list[float | None] = []
+    for q in quiz_cfg:
+        word = q["word"].lower()
+        found = None
+        for cue_start, text in cues:
+            if cue_start >= chapter_start and word in text:
+                found = cue_start
+                break
+        word_starts.append(found)
+
+    # Build Q/A timestamps
+    for i, ws in enumerate(word_starts):
+        if ws is None:
+            continue
+        q_idx = qa_start_idx + 2 * i
+        a_idx = qa_start_idx + 2 * i + 1
+
+        # Q card starts at word timestamp
+        timestamps[q_idx] = ws
+
+        # A card starts at midpoint to next word (or chapter end)
+        if i + 1 < len(word_starts) and word_starts[i + 1] is not None:
+            next_start = word_starts[i + 1]
+        else:
+            next_start = chapter_end
+        timestamps[a_idx] = (ws + next_start) / 2
+
+    return timestamps
+
+
+def calculate_timeline(chapters, chapter_images,
+                       image_timestamps: dict[int, float] | None = None):
     timeline = []
     for ch_idx, chapter in enumerate(chapters):
         ch_start = float(chapter["start_time"])
         ch_end = float(chapter["end_time"])
-        ch_dur = ch_end - ch_start
         images = chapter_images[ch_idx]
-        per_image = ch_dur / len(images)
-        for i, img_idx in enumerate(images):
-            start = ch_start + i * per_image
-            timeline.append((img_idx, start, per_image))
+
+        # Check how many images in this chapter have timestamps
+        stamped = ([i for i in images if i in image_timestamps]
+                   if image_timestamps else [])
+
+        if len(stamped) >= 2:
+            # Use timestamp-based timing
+            for j, img_idx in enumerate(images):
+                start = (ch_start if j == 0
+                         else image_timestamps.get(img_idx, ch_start))
+                if j < len(images) - 1:
+                    next_idx = images[j + 1]
+                    next_start = image_timestamps.get(next_idx, ch_end)
+                    duration = next_start - start
+                else:
+                    duration = ch_end - start
+                timeline.append((img_idx, start, duration))
+        else:
+            # Fall back to equal division
+            ch_dur = ch_end - ch_start
+            per_image = ch_dur / len(images)
+            for j, img_idx in enumerate(images):
+                start = ch_start + j * per_image
+                timeline.append((img_idx, start, per_image))
     return timeline
 
 
@@ -240,26 +333,49 @@ def main():
     image_files = {m["index"]: m["file"] or f"{m['index']:02d}_{m['name']}.png"
                    for m in manifest}
 
-    # Build quiz card image paths (indices 30+)
+    # Build quiz card image paths (indices after manifest)
     quiz_cfg = video_cfg.get("quiz", [])
     quiz_indices: set[int] = set()
     quiz_dir = visuals_dir / "quiz"
     manifest_max = max(image_files.keys()) if image_files else -1
     quiz_start = manifest_max + 1
 
+    # Reserve first quiz index for cover card if it exists
+    if (quiz_dir / "cover.png").exists():
+        image_files[quiz_start] = "quiz/cover.png"
+        quiz_indices.add(quiz_start)
+        qa_start = quiz_start + 1
+    else:
+        qa_start = quiz_start
+
     for i, q in enumerate(quiz_cfg):
-        q_idx = quiz_start + 2 * i
-        a_idx = quiz_start + 2 * i + 1
-        image_files[q_idx] = str(
-            quiz_dir / f"q_{i:02d}_{q['word']}.png")
-        image_files[a_idx] = str(
-            quiz_dir / f"a_{i:02d}_{q['word']}.png")
+        q_idx = qa_start + 2 * i
+        a_idx = qa_start + 2 * i + 1
+        image_files[q_idx] = f"quiz/q_{i:02d}_{q['word']}.png"
+        image_files[a_idx] = f"quiz/a_{i:02d}_{q['word']}.png"
         quiz_indices.add(q_idx)
         quiz_indices.add(a_idx)
 
     chapters = ffprobe_chapters(audio_file)
     audio_dur = ffprobe_duration(audio_file)
-    timeline = calculate_timeline(chapters, chapter_images)
+
+    # Build timestamp map: manifest timestamps + SRT quiz timestamps
+    image_timestamps = parse_manifest_timestamps(manifest)
+    srt_path = story_dir / "narration" / "subtitles.srt"
+    if quiz_cfg and srt_path.exists():
+        quiz_ch_idx = None
+        for ch_idx, images in enumerate(chapter_images):
+            if any(i in quiz_indices for i in images):
+                quiz_ch_idx = ch_idx
+                break
+        if quiz_ch_idx is not None:
+            ch = chapters[quiz_ch_idx]
+            quiz_ts = parse_srt_quiz_timestamps(
+                srt_path, quiz_cfg, quiz_start, qa_start,
+                float(ch["start_time"]), float(ch["end_time"]))
+            image_timestamps.update(quiz_ts)
+
+    timeline = calculate_timeline(chapters, chapter_images, image_timestamps)
     title = config.get("title", story_dir.name)
     max_idx = max(idx for idx, _, _ in timeline)
 
@@ -343,8 +459,7 @@ def main():
     filelist = segments_dir / "filelist.txt"
     lines = []
     for img_idx, _, _ in timeline:
-        seg = segments_dir / f"segment_{img_idx:02d}.mp4"
-        lines.append(f"file '{seg}'\n")
+        lines.append(f"file 'segment_{img_idx:02d}.mp4'\n")
     filelist.write_text("".join(lines))
 
     concat_tmp = segments_dir / "concat_tmp.mp4"

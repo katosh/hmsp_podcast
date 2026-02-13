@@ -183,6 +183,54 @@ def generate_question_card(scene: Image.Image, word: str,
     return card
 
 
+def generate_cover_card(scene: Image.Image) -> Image.Image:
+    """Generate a cover card for the quiz intro narration."""
+    card = scene.copy()
+
+    # Apply dark overlay (same as question cards)
+    overlay = Image.new("RGBA", (CARD_W, CARD_H), OVERLAY_DARK)
+    card = Image.alpha_composite(card, overlay)
+    card = card.convert("RGB")
+
+    draw = ImageDraw.Draw(card)
+    center_x = CARD_W // 2
+    margin = 160
+
+    # Title in large gold text
+    title_font = find_font(64)
+    title = "Vocabulary Review"
+    title_bbox = title_font.getbbox(title)
+    title_w = title_bbox[2] - title_bbox[0]
+    draw.text((center_x - title_w // 2, 160), title,
+              fill=GOLD, font=title_font)
+
+    # Bullet points describing the quiz format
+    body_font = find_regular_font(32)
+    bullets = [
+        "Listen for each word in context",
+        "Think about its meaning",
+        "Hear the definition revealed",
+    ]
+    y = 340
+    for bullet in bullets:
+        text = f"\u2022  {bullet}"
+        bbox = body_font.getbbox(text)
+        w = bbox[2] - bbox[0]
+        x = center_x - w // 2
+        draw.text((x, y), text, fill=WHITE, font=body_font)
+        y += bbox[3] - bbox[1] + 20
+
+    # Subtitle at bottom
+    hint_font = find_font(28, italic=True)
+    hint = "18 words from the story"
+    hint_bbox = hint_font.getbbox(hint)
+    hint_w = hint_bbox[2] - hint_bbox[0]
+    draw.text((center_x - hint_w // 2, 600), hint,
+              fill=LIGHT_GREY, font=hint_font)
+
+    return card
+
+
 def generate_answer_card(scene: Image.Image, word: str,
                          definition: str) -> Image.Image:
     """Generate an answer card with moderately darkened scene background."""
@@ -246,9 +294,16 @@ def main():
 
     manifest = json.loads(manifest_path.read_text())
 
+    # Check cover card status
+    cover_path = quiz_dir / "cover.png"
+    cover_done = cover_path.exists() and cover_path.stat().st_size > 1000
+
     # Plan output
-    print(f"Quiz cards: {len(quiz)} questions \u00d7 2 = "
-          f"{len(quiz) * 2} images \u2192 {quiz_dir}/\n")
+    print(f"Quiz cards: 1 cover + {len(quiz)} questions \u00d7 2 = "
+          f"{1 + len(quiz) * 2} images \u2192 {quiz_dir}/\n")
+
+    cover_status = "DONE" if cover_done else "pending"
+    print(f"  cover [{cover_status:>7s}]  Vocabulary Review intro card")
 
     pending = []
     existing = []
@@ -264,10 +319,11 @@ def main():
         print(f"  {i:2d}. [{status:>7s}]  {q['word']:<20s}  "
               f"image={q['image']:2d}  {q['question']}")
 
-    print(f"\n  Total: {len(quiz)} | Done: {len(existing)} | "
-          f"Pending: {len(pending)}")
+    print(f"\n  Total: 1 cover + {len(quiz)} pairs | "
+          f"Done: {int(cover_done)} + {len(existing)} | "
+          f"Pending: {int(not cover_done)} + {len(pending)}")
 
-    if not pending:
+    if not pending and cover_done:
         print("\nAll quiz cards already generated.")
         sys.exit(0)
 
@@ -277,7 +333,16 @@ def main():
 
     # Generate
     quiz_dir.mkdir(parents=True, exist_ok=True)
-    print(f"\nGenerating {len(pending) * 2} quiz card images...\n")
+    gen_count = len(pending) * 2 + (0 if cover_done else 1)
+    print(f"\nGenerating {gen_count} quiz card images...\n")
+
+    # Generate cover card
+    if not cover_done:
+        cover_scene = load_scene_image(visuals_dir, manifest, 0)
+        cover_card = generate_cover_card(cover_scene)
+        cover_card.save(cover_path, "PNG")
+        cover_kb = cover_path.stat().st_size / 1024
+        print(f"  [cover] Vocabulary Review  {cover_kb:.0f}KB  \u2713")
 
     # Cache loaded scene images to avoid reloading
     scene_cache: dict[int, Image.Image] = {}

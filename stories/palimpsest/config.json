@@ -5,44 +5,71 @@
   "year": "2026",
   "voice_id": "e5WNhrdI30aXpS2RSGm1",
   "video": {
-    "chapter_images": [],
+    "chapter_images": [
+      [0],
+      [1, 2, 3],
+      [4, 5, 6, 7],
+      [8, 9, 10],
+      [11, 12],
+      [13, 14, 15],
+      [16, 17, 18],
+      [19, 20, 21],
+      [22, 23, 24],
+      [25, 26],
+      [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+    ],
     "quiz": [
       {"word": "tenebrous", "image": 1, "question": "What does tenebrous mean?", "definition": "Dark and gloomy, shrouded in deep shadow"},
-      {"word": "palimpsest", "image": 1, "question": "What does palimpsest mean?", "definition": "A manuscript with traces of earlier, erased writing"},
-      {"word": "chicanery", "image": 2, "question": "What does chicanery mean?", "definition": "Trickery or deception through manipulation"},
-      {"word": "perspicacious", "image": 3, "question": "What does perspicacious mean?", "definition": "Having keen insight and understanding"},
+      {"word": "palimpsest", "image": 3, "question": "What does palimpsest mean?", "definition": "A manuscript with traces of earlier, erased writing"},
+      {"word": "chicanery", "image": 3, "question": "What does chicanery mean?", "definition": "Trickery or deception through manipulation"},
+      {"word": "perspicacious", "image": 2, "question": "What does perspicacious mean?", "definition": "Having keen insight and understanding"},
       {"word": "meretricious", "image": 4, "question": "What does meretricious mean?", "definition": "Superficially attractive but lacking real value"},
       {"word": "sesquipedalian", "image": 5, "question": "What does sesquipedalian mean?", "definition": "Using excessively long words"},
       {"word": "stentorian", "image": 4, "question": "What does stentorian mean?", "definition": "Extremely loud and powerful"},
       {"word": "iconoclast", "image": 5, "question": "What does iconoclast mean?", "definition": "One who attacks cherished beliefs and institutions"},
-      {"word": "pusillanimous", "image": 8, "question": "What does pusillanimous mean?", "definition": "Lacking courage or determination; cowardly"},
-      {"word": "toska", "image": 6, "question": "What does toska mean?", "definition": "Deep spiritual anguish without specific cause"},
-      {"word": "fugacious", "image": 8, "question": "What does fugacious mean?", "definition": "Fleeting and transient, lasting only an instant"},
-      {"word": "stygian", "image": 10, "question": "What does stygian mean?", "definition": "Extremely dark, like the River Styx"},
-      {"word": "mephitic", "image": 10, "question": "What does mephitic mean?", "definition": "Foul-smelling and poisonous"},
-      {"word": "casuistry", "image": 12, "question": "What does casuistry mean?", "definition": "Clever but unsound moral reasoning"},
-      {"word": "ignominy", "image": 14, "question": "What does ignominy mean?", "definition": "Public shame or disgrace"},
-      {"word": "mendacity", "image": 16, "question": "What does mendacity mean?", "definition": "Habitual untruthfulness and deception"},
-      {"word": "crepuscular", "image": 17, "question": "What does crepuscular mean?", "definition": "Relating to twilight, dim and uncertain"},
-      {"word": "indefatigable", "image": 17, "question": "What does indefatigable mean?", "definition": "Persisting tirelessly, never flagging"}
+      {"word": "pusillanimous", "image": 12, "question": "What does pusillanimous mean?", "definition": "Lacking courage or determination; cowardly"},
+      {"word": "toska", "image": 9, "question": "What does toska mean?", "definition": "Deep spiritual anguish without specific cause"},
+      {"word": "fugacious", "image": 7, "question": "What does fugacious mean?", "definition": "Fleeting and transient, lasting only an instant"},
+      {"word": "stygian", "image": 16, "question": "What does stygian mean?", "definition": "Extremely dark, like the River Styx"},
+      {"word": "mephitic", "image": 16, "question": "What does mephitic mean?", "definition": "Foul-smelling and poisonous"},
+      {"word": "casuistry", "image": 20, "question": "What does casuistry mean?", "definition": "Clever but unsound moral reasoning"},
+      {"word": "ignominy", "image": 21, "question": "What does ignominy mean?", "definition": "Public shame or disgrace"},
+      {"word": "mendacity", "image": 24, "question": "What does mendacity mean?", "definition": "Habitual untruthfulness and deception"},
+      {"word": "crepuscular", "image": 9, "question": "What does crepuscular mean?", "definition": "Relating to twilight, dim and uncertain"},
+      {"word": "indefatigable", "image": 26, "question": "What does indefatigable mean?", "definition": "Persisting tirelessly, never flagging"}
     ],
-    "animations": {}
+    "animations": {
+      "0": {"file": "00_title_ashworth_hall.mp4", "loopable": true},
+      "3": {"file": "03_uv_palimpsest_discovery.mp4", "loopable": false},
+      "9": {"file": "09_eleanor_toska_window.mp4", "loopable": true},
+      "16": {"file": "16_subbasement_descent.mp4", "loopable": false},
+      "20": {"file": "20_confrontation_across_desk.mp4", "loopable": false},
+      "23": {"file": "23_east_wing_restored.mp4", "loopable": true},
+      "24": {"file": "24_portrait_ceremony.mp4", "loopable": false},
+      "26": {"file": "26_eleanor_final_smile.mp4", "loopable": false}
+    }
+  },
+  "thumbnail": {
+    "prompt": "A dramatic close-up of a young woman with angular bone structure, olive skin, and wavy dark brown hair holding a glowing UV lamp over an ancient parchment document. The UV light reveals hidden ghost text shimmering beneath the surface writing. She wears tortoiseshell reading glasses pushed up on her head and a charcoal wool cardigan. The setting is a dark Gothic university archive with warm amber light from a desk lamp. Cinematic lighting, photorealistic, 16:9 composition. The title 'THE PALIMPSEST OF ASHWORTH HALL' appears in elegant gold serif lettering across the top.",
+    "character_refs": ["../character_sheets/eleanor_vance.png"]
   },
   "podcast": {
     "genre": "Podcast",
     "language": "eng",
     "description": "A thirty-minute audiobook that teaches rare English vocabulary through vivid fiction. Follow archivist Eleanor Vance as she uncovers decades of corruption hidden in the palimpsest pages of a university's founding documents.",
+    "cover_prompt": "Square 1:1 podcast cover image. A young woman with angular bone structure, olive skin, wavy dark brown hair, and tortoiseshell reading glasses holds a glowing UV lamp over an ancient parchment. Hidden ghost text shimmers beneath the surface writing in cool blue-violet light. She wears a charcoal cardigan. The setting is a dark Gothic university archive with warm amber desk lamp light. Vertical portrait composition centred on her face and the UV-lit document. Photorealistic, dramatic lighting. The title 'THE PALIMPSEST OF ASHWORTH HALL' in elegant gold serif lettering at the top. 'Rare Vocabulary in Context' in smaller text below.",
     "chapter_art": {
       "Title": 0,
       "Part I": 1,
       "Part II": 4,
-      "Part III": 6,
-      "Part IV": 8,
-      "Part V": 9,
-      "Part VI": 10,
-      "Part VII": 12,
-      "Part VIII": 14,
-      "Part IX": 16
+      "Part III": 8,
+      "Part IV": 11,
+      "Part V": 13,
+      "Part VI": 16,
+      "Part VII": 19,
+      "Part VIII": 22,
+      "Part IX": 25,
+      "Vocabulary": 0
     }
   }
 }
