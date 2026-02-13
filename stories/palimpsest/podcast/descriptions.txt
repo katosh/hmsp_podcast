@@ -1,0 +1,24 @@
+HMSP — Rare Vocabulary in Context
+A podcast by Dominik J. Otto
+
+================================================================================
+SHOW DESCRIPTION
+================================================================================
+
+Each episode immerses you in a different world — historical, scientific, philosophical — where rare English words appear not as vocabulary lessons but as the natural language of the story. You absorb words like caliginous, tergiversate, and susurrant the way you would in life: from context, without interruption.
+
+Every episode is produced with AI tools: the writing, narration, illustrations, and music are AI-generated under close human direction. We commission extensive research to ensure factual accuracy, but the nature of AI-assisted production means we cannot guarantee that every historical or scientific detail is correct. When in doubt, verify independently.
+
+Created by Dominik J. Otto.
+
+================================================================================
+EPISODE — The Palimpsest of Ashworth Hall
+================================================================================
+
+A thirty-minute audiobook that teaches rare English vocabulary through vivid fiction. Follow archivist Eleanor Vance as she uncovers decades of corruption hidden in the palimpsest pages of a university's founding documents.
+
+Full transcript and chapter illustrations included.
+
+Watch with illustrated visuals and time-synced subtitles on YouTube: https://youtu.be/E7j9Q_cZ2kU
+
+Produced with ElevenLabs (narration), Gemini (illustrations), and Claude (writing and orchestration).

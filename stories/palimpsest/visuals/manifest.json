@@ -1,0 +1,384 @@
+[
+  {
+    "index": 0,
+    "name": "title_ashworth_hall",
+    "file": "00_title_ashworth_hall.png",
+    "timestamp": "00:00",
+    "chapter": "Title Card",
+    "prompt": "Gothic university quadrangle at dusk. Warm amber light glows from tall arched windows on the left — the archive. The stone facade is honey-coloured, darkening to slate-grey in the fading light. A single small distant figure walks across the empty quad. Overcast English sky with the last traces of golden light at the horizon. Wide establishing shot. The upper-right quadrant is clear for title text overlay. Atmospheric, cinematic, moody.",
+    "refs": [],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1655901
+  },
+  {
+    "index": 1,
+    "name": "corridors_stained_glass",
+    "file": "01_corridors_stained_glass.png",
+    "timestamp": "00:10",
+    "chapter": "Part 1",
+    "prompt": "A young woman walks through a long Gothic stone corridor in a university. Stained glass windows on the left cast lambent coloured light — deep reds, ambers, blues — across the worn flagstone floor. The corridor stretches into shadow ahead. She is seen from behind in three-quarter view, walking toward the light. She wears a charcoal cardigan, dark trousers, canvas messenger bag. Her dark wavy hair catches the coloured light. The atmosphere is tenebrous — beautiful but shadowy, the light selective and dramatic.",
+    "refs": [
+      "cs_eleanor",
+      "03_durham_cloisters"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1475811
+  },
+  {
+    "index": 2,
+    "name": "eleanor_archive_desk",
+    "file": "02_eleanor_archive_desk.png",
+    "timestamp": "00:55",
+    "chapter": "Part 1",
+    "prompt": "A young woman sits at a wooden desk in the moribund section of a university library — not the grand reading room but the older, neglected wing where the air hangs thick with the musty scent of senescent paper. Antiquated shelves creak around her. A green glass desk lamp casts warm amber light on her face and the leather-bound journal dated 1887 open before her — the private papers of the university's founder. She is absorbed, reading glasses on, one hand tracing a line of text. The rest of the room falls into dusty shadow. Shallow depth of field. Intimate, scholarly, the moment before discovery.",
+    "refs": [
+      "cs_eleanor",
+      "04_chethams"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1408792
+  },
+  {
+    "index": 3,
+    "name": "uv_palimpsest_discovery",
+    "file": "03_uv_palimpsest_discovery.png",
+    "timestamp": "01:45",
+    "chapter": "Part 1",
+    "prompt": "Close-up of a woman's hands holding an old leather-bound page under ultraviolet light. The UV lamp casts a cool blue-violet glow that reveals hidden handwriting beneath the surface text — ghostly lines in a different hand emerging from beneath official script. Her face is visible at the top of frame, lit from below by the blue-violet UV glow, expression shifting from curiosity to shock. Her dark eyes are wide. The background is dark. The contrast between cool UV and a distant warm yellow desk lamp creates striking colour tension.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1446156
+  },
+  {
+    "index": 4,
+    "name": "dean_convocation_quad",
+    "file": "04_dean_convocation_quad.png",
+    "timestamp": "02:55",
+    "chapter": "Part 2",
+    "prompt": "A tall silver-haired woman in a dark tailored suit stands at a stone podium in a Gothic university quadrangle, addressing an audience below. She commands the space — chin slightly raised, one hand gesturing with controlled authority. Pearl earrings catch the light. Stone buildings rise behind her, overcast sky above. Students and faculty in the foreground are slightly out of focus, looking up. Cool institutional light. She is the most precisely composed element in the frame.",
+    "refs": [
+      "cs_dean"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1328958
+  },
+  {
+    "index": 5,
+    "name": "blackwood_lecture",
+    "file": "05_blackwood_lecture.png",
+    "timestamp": "03:45",
+    "chapter": "Part 2",
+    "prompt": "A stocky, wild-haired professor in a rumpled tweed jacket gestures passionately at the front of a university lecture hall. His enormous grey eyebrows are raised, crooked glasses catching the light, mouth open mid-argument. One hand stabs the air. Behind him, a chalkboard covered in half-erased philosophical diagrams. Students in the foreground are a mix of bewildered and entertained. Warm institutional lighting from overhead. His chaotic energy contrasts with the formal setting.",
+    "refs": [
+      "cs_blackwood"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1501810
+  },
+  {
+    "index": 6,
+    "name": "chen_faculty_lounge",
+    "file": "06_chen_faculty_lounge.png",
+    "timestamp": "04:35",
+    "chapter": "Part 2",
+    "prompt": "A young East Asian woman in a dark blazer sits alone at a table in a university faculty lounge, a leather portfolio close against her body. She looks down at a cup of tea, expression carefully neutral. Her chin-length black bob is perfectly maintained. The lounge is tasteful but institutional — upholstered chairs, academic journals, tall windows with grey daylight. She takes up remarkably little space. The composition emphasises her isolation — a small precise figure in an indifferent room.",
+    "refs": [
+      "cs_chen"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1318753
+  },
+  {
+    "index": 7,
+    "name": "mercer_east_wing",
+    "file": "07_mercer_east_wing.png",
+    "timestamp": "05:35",
+    "chapter": "Part 2",
+    "prompt": "A tall stooped older man in a blue work shirt and waxed green jacket stands in a dilapidated Gothic corridor. Peeling plaster reveals brick beneath. A rusted scaffold stands forgotten against one wall. Water stains trace patterns down the stonework. He holds a heavy ring of keys at his belt, a torch in his breast pocket. His weathered face is caught in a shaft of grey light from a broken window above. His expression is guarded, watchful. The contrast between his solid presence and the crumbling architecture tells the story.",
+    "refs": [
+      "cs_mercer"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1450118
+  },
+  {
+    "index": 8,
+    "name": "eleanor_night_investigation",
+    "file": "08_eleanor_night_investigation.png",
+    "timestamp": "06:20",
+    "chapter": "Part 3",
+    "prompt": "A woman works alone at a desk late at night, documents and photocopied financial records spread across every surface. A desk lamp provides the only warm amber light, casting sharp shadows. She has a pen in one hand, connecting lines between entries on a handwritten timeline pinned to a corkboard behind her. Glasses pushed up on her head, hair falling loose. Empty tea cup. Archive shelves in darkness behind. The atmosphere is obsessive, focused, solitary.",
+    "refs": [
+      "cs_eleanor",
+      "01_duke_humfreys"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1421476
+  },
+  {
+    "index": 9,
+    "name": "eleanor_toska_window",
+    "file": "09_eleanor_toska_window.png",
+    "timestamp": "07:35",
+    "chapter": "Part 3",
+    "prompt": "A woman stands at a tall mullioned window in a Gothic corridor, silhouetted against the crepuscular sky. The light is the blue-grey of English twilight — neither day nor night. Her reflection is faintly visible in the old glass. She holds one arm across her body, the other hand at her temple. Her posture communicates deep weariness. The corridor stretches away behind her into darkness. A single warm light glows from a distant doorway. The mood is spiritual anguish — toska.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1295295
+  },
+  {
+    "index": 10,
+    "name": "chen_eleanor_conversation",
+    "file": "10_chen_eleanor_conversation.png",
+    "timestamp": "08:25",
+    "chapter": "Part 3",
+    "prompt": "Two women lean toward each other across a table in a quiet corner of a faculty lounge. The conversation is clearly private — hushed, intense. The younger East Asian woman's usual composure has cracked; her dark eyes blaze with suppressed emotion. The other woman — dark wavy hair, cardigan — listens intently, eyes wide. Between them, two untouched cups of tea. The background is blurred. Warm indoor lighting from a table lamp. The intimacy of shared secrets.",
+    "refs": [
+      "cs_chen",
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1334433
+  },
+  {
+    "index": 11,
+    "name": "blackwood_archive_warning",
+    "file": "11_blackwood_archive_warning.png",
+    "timestamp": "09:40",
+    "chapter": "Part 4",
+    "prompt": "In a narrow aisle between tall library shelves, a stocky man in a rumpled tweed jacket faces a young woman. He leans in, one hand braced against the shelving, his usually bombastic manner replaced by genuine concern. Wild eyebrows drawn together, bright eyes serious. She stands with arms slightly crossed, listening. The shelves tower above them on both sides, creating a narrow vertical composition. Warm amber library light from above. Conspiratorial, urgent.",
+    "refs": [
+      "cs_blackwood",
+      "cs_eleanor",
+      "01_duke_humfreys"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1538668
+  },
+  {
+    "index": 12,
+    "name": "eleanor_gothic_archway",
+    "file": "12_eleanor_gothic_archway.png",
+    "timestamp": "10:45",
+    "chapter": "Part 4",
+    "prompt": "A woman stands alone in a Gothic stone archway, caught between two worlds. On one side, warm amber light from the archive interior. On the other, cool grey daylight from a rain-slicked quadrangle. She is in the threshold, facing away from camera, her silhouette sharp against the lighter exterior. Messenger bag on one shoulder. The composition is about choice — warm safety behind, uncertain exterior ahead.",
+    "refs": [
+      "cs_eleanor",
+      "03_durham_cloisters"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1491640
+  },
+  {
+    "index": 13,
+    "name": "eleanor_building_case",
+    "file": "13_eleanor_building_case.png",
+    "timestamp": "11:40",
+    "chapter": "Part 5",
+    "prompt": "A woman photographs documents with her phone, holding each page flat under a desk lamp. Around her, evidence of weeks of work: a timeline covering an entire wall connected with red thread. Colour-coded sticky notes. Stacks of photocopied ledgers. Financial records in labelled folders. Her messenger bag overflows with documents. The desk lamp casts warm amber light on her work. The rest of the room is in shadow. Methodical, determined.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1502179
+  },
+  {
+    "index": 14,
+    "name": "mercer_penumbral_corridor",
+    "file": "14_mercer_penumbral_corridor.png",
+    "timestamp": "12:35",
+    "chapter": "Part 5",
+    "prompt": "An older man stands in a dilapidated east wing corridor at evening. The light is penumbral — half-lit, the last grey daylight filtering through grimy windows. His stooped silhouette is framed by a Gothic archway. Large rough hands hang at his sides, keys catching a glint of light. His weathered face is partially illuminated, the other half in shadow. The corridor stretches into darkness behind him. He looks like he has been standing here for forty years.",
+    "refs": [
+      "cs_mercer"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1362918
+  },
+  {
+    "index": 15,
+    "name": "key_handover",
+    "file": "15_key_handover.png",
+    "timestamp": "13:35",
+    "chapter": "Part 5",
+    "prompt": "Close-up of two hands. One large, rough, oil-stained hand with cracked knuckles — a working man's hand — pressing a single ornate brass key into a smaller, ink-stained feminine hand. The key is old, heavy, important. The background is dark and blurred — an east wing corridor at evening. A sliver of warm light catches the key's metal. Tight composition — just the hands, the key, and the weight of what it represents. Shallow depth of field.",
+    "refs": [
+      "cs_mercer",
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1245259
+  },
+  {
+    "index": 16,
+    "name": "subbasement_descent",
+    "file": "16_subbasement_descent.png",
+    "timestamp": "14:20",
+    "chapter": "Part 6",
+    "prompt": "A woman descends a narrow stone staircase into darkness, her flashlight beam cutting through the stygian black. The beam reveals rusted pipes, brick walls slick with moisture, cobwebs hanging in diaphanous curtains. Dust motes swirl in the light. She holds the flashlight high, the other hand braced against the damp wall. Her expression is tense but determined. The composition is steep — she is near the top of frame, the darkness yawning below. Gothic horror crossed with investigation thriller.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1484053
+  },
+  {
+    "index": 17,
+    "name": "filing_cabinet_room",
+    "file": "17_filing_cabinet_room.png",
+    "timestamp": "15:05",
+    "chapter": "Part 6",
+    "prompt": "A hidden room in a sub-basement, behind a rusted door. Rows of olive-green filing cabinets line the walls, their contents preserved by the constant temperature and low humidity. Some drawers are pulled open, revealing yellowed documents, incriminating photographs, even deteriorating magnetic tape reels. Dust covers every surface. A single bare bulb hangs from the ceiling (unlit). The flashlight beam sweeps across labels — decades of dates visible. In the foreground, a woman's hand reaches for a drawer. The atmosphere is archaeological — uncovering a century of systematic theft.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1312879
+  },
+  {
+    "index": 18,
+    "name": "eleanor_grandmothers_file",
+    "file": "18_eleanor_grandmothers_file.png",
+    "timestamp": "16:05",
+    "chapter": "Part 6",
+    "prompt": "A woman sits on the concrete floor of a dim underground room surrounded by filing cabinets, clutching an open folder to her chest. Her flashlight lies on the ground beside her, casting long harsh shadows upward. Tears track down her face, lit by the stark upward angle of the flashlight. The folder is visible — a typed label reads 'VANCE, M. — NEUTRALIZATION' in faded typewriter font. Her expression is raw — grief, rage, cathartic recognition. Low intimate composition, filing cabinets looming above. The emotional centre of the story.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1345084
+  },
+  {
+    "index": 19,
+    "name": "deans_office",
+    "file": "19_deans_office.png",
+    "timestamp": "16:55",
+    "chapter": "Part 7",
+    "prompt": "Wide establishing shot of a university Dean's opulent office. Renaissance paintings in burnished frames on dark wood-panelled walls. A massive mahogany desk dominates the centre. Supple leather chairs. Crystal decanters catch light from tall mullioned windows. Plush carpets in deep reds and golds. Through the windows, a view of the Gothic quad below. The room is warm-toned but the warmth feels performative — wealth displayed as authority. No people — just the space and its power.",
+    "refs": [],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1670651
+  },
+  {
+    "index": 20,
+    "name": "confrontation_across_desk",
+    "file": "20_confrontation_across_desk.png",
+    "timestamp": "18:35",
+    "chapter": "Part 7",
+    "prompt": "Two women face each other across a massive mahogany desk. The younger — dark wavy hair, cardigan — has placed a folder on the immaculate surface. She stands; the older — silver chignon, dark suit — sits behind the desk, hands clasped. The power dynamic is visible: the Dean is framed by her office's grandeur, but the standing woman commands moral authority. Renaissance paintings on walls. Warm light but cold tension. Eye contact is locked.",
+    "refs": [
+      "cs_eleanor",
+      "cs_dean"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1431709
+  },
+  {
+    "index": 21,
+    "name": "dean_mask_drops",
+    "file": "21_dean_mask_drops.png",
+    "timestamp": "20:35",
+    "chapter": "Part 7",
+    "prompt": "Close-up portrait of an older woman with silver-white hair and pale blue eyes. Her composure has cracked — the gracious public mask has fallen away to reveal something harder, colder, more authentic. Jaw set, eyes narrowed, the practised warmth gone. Fine lines of fury around her mouth. Rembrandt lighting — one side of her face in warm window light, the other in shadow. Behind her, a Renaissance painting slightly out of focus. This is the Dean as she truly is.",
+    "refs": [
+      "cs_dean"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1307689
+  },
+  {
+    "index": 22,
+    "name": "scandal_breaks",
+    "file": "22_scandal_breaks.png",
+    "timestamp": "22:05",
+    "chapter": "Part 8",
+    "prompt": "The stone facade of a Gothic university with media vehicles parked outside. Television cameras and reporters cluster near the main entrance. Grey English sky overhead. Police vehicles visible. Students watch from a distance, some holding phones. The university's name is carved in stone near the entrance. Ancient stone dignity contrasts with modern media chaos. Wide shot, documentary feel, cool overcast light.",
+    "refs": [],
+    "width": 1408,
+    "height": 768,
+    "size_bytes": 1902080
+  },
+  {
+    "index": 23,
+    "name": "east_wing_restored",
+    "file": "23_east_wing_restored.png",
+    "timestamp": "24:05",
+    "chapter": "Part 8",
+    "prompt": "A newly restored Gothic reading room flooded with golden morning light through tall stained glass windows. The stonework is clean, plaster fresh, wooden shelving gleaming. Scholars sit at desks, working quietly. The light is refulgent — amber and gold streaming through the restored glass, casting coloured patterns on the stone floor. The contrast with the dilapidated east wing seen earlier is dramatic. This is what the building was always meant to be.",
+    "refs": [
+      "01_duke_humfreys"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1570845
+  },
+  {
+    "index": 24,
+    "name": "portrait_ceremony",
+    "file": "24_portrait_ceremony.png",
+    "timestamp": "25:35",
+    "chapter": "Part 8",
+    "prompt": "A woman stands before a newly unveiled oil portrait in a restored Gothic gallery. The portrait shows an older woman with a vivacious expression and determined gaze — her grandmother. The living woman looks up at it, her angular face caught between pride and grief. Behind her, a small audience including a wild-haired man in an unusually clean jacket. The gallery is warmly lit, amber light on stone walls. The composition frames both the portrait and the granddaughter, connecting past and present.",
+    "refs": [
+      "cs_eleanor",
+      "cs_blackwood"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1381853
+  },
+  {
+    "index": 25,
+    "name": "vienna_keynote",
+    "file": "25_vienna_keynote.png",
+    "timestamp": "26:50",
+    "chapter": "Part 9",
+    "prompt": "A woman stands at a modern glass podium in a large conference auditorium. Dramatic stage lighting illuminates her — warm and focused. The audience is visible in soft darkness beyond, a packed house. She is mid-speech, one hand gesturing with measured intensity. Behind her, a large screen. She wears professional attire — no longer the archivist's cardigan but something sharper, more confident. The contrast between the modern Vienna setting and the Gothic English world of the story is intentional.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1392,
+    "height": 768,
+    "size_bytes": 1431204
+  },
+  {
+    "index": 26,
+    "name": "eleanor_final_smile",
+    "file": "26_eleanor_final_smile.png",
+    "timestamp": "29:05",
+    "chapter": "Part 9",
+    "prompt": "Close-up portrait of a woman in warm golden light. She is smiling — a rare, genuine, transformative smile that lights up her angular features. Her large dark eyes are bright with emotion — the shimmer of memory and hope. Her wavy dark hair catches the light. The background is a warm amber blur. The composition is intimate and tender. This is the final image — a face transformed by the journey from quiet archivist to champion of truth. Warm, hopeful, resolute.",
+    "refs": [
+      "cs_eleanor"
+    ],
+    "width": 1376,
+    "height": 768,
+    "size_bytes": 1485266
+  }
+]

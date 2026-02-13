@@ -1,0 +1,142 @@
+{
+  "version": "1.2.0",
+  "title": "The Palimpsest of Ashworth Hall",
+  "author": "Dominik J. Otto",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Title Card — Title Ashworth Hall",
+      "img": "https://example.com/podcast/art/00_title_ashworth_hall.jpg"
+    },
+    {
+      "startTime": 10,
+      "title": "Part 1 — Corridors Stained Glass",
+      "img": "https://example.com/podcast/art/01_corridors_stained_glass.jpg"
+    },
+    {
+      "startTime": 55,
+      "title": "Part 1 — Eleanor Archive Desk",
+      "img": "https://example.com/podcast/art/02_eleanor_archive_desk.jpg"
+    },
+    {
+      "startTime": 105,
+      "title": "Part 1 — Uv Palimpsest Discovery",
+      "img": "https://example.com/podcast/art/03_uv_palimpsest_discovery.jpg"
+    },
+    {
+      "startTime": 175,
+      "title": "Part 2 — Dean Convocation Quad",
+      "img": "https://example.com/podcast/art/04_dean_convocation_quad.jpg"
+    },
+    {
+      "startTime": 225,
+      "title": "Part 2 — Blackwood Lecture",
+      "img": "https://example.com/podcast/art/05_blackwood_lecture.jpg"
+    },
+    {
+      "startTime": 275,
+      "title": "Part 2 — Chen Faculty Lounge",
+      "img": "https://example.com/podcast/art/06_chen_faculty_lounge.jpg"
+    },
+    {
+      "startTime": 335,
+      "title": "Part 2 — Mercer East Wing",
+      "img": "https://example.com/podcast/art/07_mercer_east_wing.jpg"
+    },
+    {
+      "startTime": 380,
+      "title": "Part 3 — Eleanor Night Investigation",
+      "img": "https://example.com/podcast/art/08_eleanor_night_investigation.jpg"
+    },
+    {
+      "startTime": 455,
+      "title": "Part 3 — Eleanor Toska Window",
+      "img": "https://example.com/podcast/art/09_eleanor_toska_window.jpg"
+    },
+    {
+      "startTime": 505,
+      "title": "Part 3 — Chen Eleanor Conversation",
+      "img": "https://example.com/podcast/art/10_chen_eleanor_conversation.jpg"
+    },
+    {
+      "startTime": 580,
+      "title": "Part 4 — Blackwood Archive Warning",
+      "img": "https://example.com/podcast/art/11_blackwood_archive_warning.jpg"
+    },
+    {
+      "startTime": 645,
+      "title": "Part 4 — Eleanor Gothic Archway",
+      "img": "https://example.com/podcast/art/12_eleanor_gothic_archway.jpg"
+    },
+    {
+      "startTime": 700,
+      "title": "Part 5 — Eleanor Building Case",
+      "img": "https://example.com/podcast/art/13_eleanor_building_case.jpg"
+    },
+    {
+      "startTime": 755,
+      "title": "Part 5 — Mercer Penumbral Corridor",
+      "img": "https://example.com/podcast/art/14_mercer_penumbral_corridor.jpg"
+    },
+    {
+      "startTime": 815,
+      "title": "Part 5 — Key Handover",
+      "img": "https://example.com/podcast/art/15_key_handover.jpg"
+    },
+    {
+      "startTime": 860,
+      "title": "Part 6 — Subbasement Descent",
+      "img": "https://example.com/podcast/art/16_subbasement_descent.jpg"
+    },
+    {
+      "startTime": 905,
+      "title": "Part 6 — Filing Cabinet Room",
+      "img": "https://example.com/podcast/art/17_filing_cabinet_room.jpg"
+    },
+    {
+      "startTime": 965,
+      "title": "Part 6 — Eleanor Grandmothers File",
+      "img": "https://example.com/podcast/art/18_eleanor_grandmothers_file.jpg"
+    },
+    {
+      "startTime": 1015,
+      "title": "Part 7 — Deans Office",
+      "img": "https://example.com/podcast/art/19_deans_office.jpg"
+    },
+    {
+      "startTime": 1115,
+      "title": "Part 7 — Confrontation Across Desk",
+      "img": "https://example.com/podcast/art/20_confrontation_across_desk.jpg"
+    },
+    {
+      "startTime": 1235,
+      "title": "Part 7 — Dean Mask Drops",
+      "img": "https://example.com/podcast/art/21_dean_mask_drops.jpg"
+    },
+    {
+      "startTime": 1325,
+      "title": "Part 8 — Scandal Breaks",
+      "img": "https://example.com/podcast/art/22_scandal_breaks.jpg"
+    },
+    {
+      "startTime": 1445,
+      "title": "Part 8 — East Wing Restored",
+      "img": "https://example.com/podcast/art/23_east_wing_restored.jpg"
+    },
+    {
+      "startTime": 1535,
+      "title": "Part 8 — Portrait Ceremony",
+      "img": "https://example.com/podcast/art/24_portrait_ceremony.jpg"
+    },
+    {
+      "startTime": 1610,
+      "title": "Part 9 — Vienna Keynote",
+      "img": "https://example.com/podcast/art/25_vienna_keynote.jpg"
+    },
+    {
+      "startTime": 1745,
+      "title": "Part 9 — Eleanor Final Smile",
+      "img": "https://example.com/podcast/art/26_eleanor_final_smile.jpg"
+    }
+  ]
+}

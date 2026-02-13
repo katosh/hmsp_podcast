@@ -1,0 +1,93 @@
+HMSP — Rare Vocabulary in Context
+============================================================
+
+Copy-paste each field into the chapter editor.
+Upload artwork from: podcast/art/
+
+------------------------------------------------------------
+CHAPTER 1
+------------------------------------------------------------
+Time:       00:00
+Title:      Title
+Image:      00_title_ashworth_hall.jpg
+Summary:    Title
+
+------------------------------------------------------------
+CHAPTER 2
+------------------------------------------------------------
+Time:       00:06
+Title:      Part I: The Nascent Discovery
+Image:      01_corridors_stained_glass.jpg
+Summary:    Part I: The Nascent Discovery
+
+------------------------------------------------------------
+CHAPTER 3
+------------------------------------------------------------
+Time:       02:45
+Title:      Part II: The Characters Emerge
+Image:      04_dean_convocation_quad.jpg
+Summary:    Part II: The Characters Emerge
+
+------------------------------------------------------------
+CHAPTER 4
+------------------------------------------------------------
+Time:       06:09
+Title:      Part III: The Conspiracy Deepens
+Image:      08_eleanor_night_investigation.jpg
+Summary:    Part III: The Conspiracy Deepens
+
+------------------------------------------------------------
+CHAPTER 5
+------------------------------------------------------------
+Time:       09:29
+Title:      Part IV: The Iconoclast's Warning
+Image:      11_blackwood_archive_warning.jpg
+Summary:    Part IV: The Iconoclast's Warning
+
+------------------------------------------------------------
+CHAPTER 6
+------------------------------------------------------------
+Time:       11:32
+Title:      Part V: The Gathering Storm
+Image:      13_eleanor_building_case.jpg
+Summary:    Part V: The Gathering Storm
+
+------------------------------------------------------------
+CHAPTER 7
+------------------------------------------------------------
+Time:       14:08
+Title:      Part VI: The Revelation
+Image:      16_subbasement_descent.jpg
+Summary:    Part VI: The Revelation
+
+------------------------------------------------------------
+CHAPTER 8
+------------------------------------------------------------
+Time:       16:43
+Title:      Part VII: The Confrontation
+Image:      19_deans_office.jpg
+Summary:    Part VII: The Confrontation
+
+------------------------------------------------------------
+CHAPTER 9
+------------------------------------------------------------
+Time:       21:53
+Title:      Part VIII: The Aftermath
+Image:      22_scandal_breaks.jpg
+Summary:    Part VIII: The Aftermath
+
+------------------------------------------------------------
+CHAPTER 10
+------------------------------------------------------------
+Time:       26:39
+Title:      Part IX: Epilogue — Five Years Later
+Image:      25_vienna_keynote.jpg
+Summary:    Part IX: Epilogue — Five Years Later
+
+------------------------------------------------------------
+CHAPTER 11
+------------------------------------------------------------
+Time:       30:18
+Title:      Vocabulary Review
+Image:      00_title_ashworth_hall.jpg
+Summary:    Vocabulary Review

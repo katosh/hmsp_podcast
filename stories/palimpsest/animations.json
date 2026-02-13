@@ -1,0 +1,56 @@
+[
+  {
+    "image_file": "00_title_ashworth_hall.png",
+    "tier": 1,
+    "loopable": true,
+    "motion_prompt": "Very slow push-in toward the glowing archive windows. Warm amber light flickers gently inside the windows — oil lamps or desk lamps visible through the glass. Faint wisps of cloud drift across the overcast sky. A distant figure walks slowly across the quad. The overall motion is glacial and atmospheric — establishing mood, not action."
+  },
+  {
+    "image_file": "03_uv_palimpsest_discovery.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "The UV light flickers slightly, causing the hidden ghost text beneath the surface writing to shimmer and pulse — appearing and disappearing as the light shifts. The woman's eyes widen almost imperceptibly. Dust motes drift through the UV beam. Minimal camera motion — a very slow push-in on the revealed text. The warm desk lamp in the background flickers once."
+  },
+  {
+    "image_file": "09_eleanor_toska_window.png",
+    "tier": 2,
+    "loopable": true,
+    "motion_prompt": "Crepuscular light slowly shifts outside the mullioned window — the sky transitioning through shades of blue-grey twilight. Rain begins to streak gently down the old glass, distorting her faint reflection. She does not move — only the light changes around her. The warm glow from the distant doorway behind her flickers faintly. Atmospheric stillness."
+  },
+  {
+    "image_file": "16_subbasement_descent.png",
+    "tier": 1,
+    "loopable": false,
+    "motion_prompt": "The flashlight beam sweeps slowly as she descends, casting moving shadows across the rusted pipes and brick walls. Dust particles drift and swirl through the beam like gossamer phantoms. A cobweb sways gently as she passes. Water drips from a pipe — a single droplet catching the light. The camera slowly follows her descent. Tension builds through the movement of light in darkness."
+  },
+  {
+    "image_file": "18_eleanor_grandmothers_file.png",
+    "tier": 1,
+    "loopable": false,
+    "motion_prompt": "Extremely subtle — the flashlight on the ground trembles slightly as if she bumped it. The harsh upward shadows shift minutely. A tear tracks slowly down her cheek, catching the light. She clutches the folder tighter against her chest. Her breathing is visible — the slightest rise and fall of her shoulders. The filing cabinets are utterly still around her. This is about human emotion in an inhuman space."
+  },
+  {
+    "image_file": "20_confrontation_across_desk.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "Near-stillness. The two women are locked in eye contact across the desk. The only motion: light shifting subtly through the mullioned windows as a cloud passes, crystal decanters catching and releasing glints of light. The standing woman's hand rests on the folder — her fingers press down almost imperceptibly. The seated woman's jaw tightens. Tension expressed through the absence of movement."
+  },
+  {
+    "image_file": "23_east_wing_restored.png",
+    "tier": 3,
+    "loopable": true,
+    "motion_prompt": "Golden morning light streams through the restored stained glass windows, casting slowly shifting coloured patterns across the stone floor as the sun moves. Dust motes float in the beams of light. A scholar turns a page. The warm colours slowly intensify as the morning light strengthens. A celebration of restoration — light reclaiming a space that was dark for decades."
+  },
+  {
+    "image_file": "24_portrait_ceremony.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "Very slow push-in on the granddaughter's face as she looks up at her grandmother's portrait. The warm gallery light catches the moisture in her eyes. Behind her, the audience is softly out of focus — the wild-haired man in the clean jacket shifts his weight. The oil portrait seems to glow in the warm light. The camera movement is gentle, reverent — closing the distance between past and present."
+  },
+  {
+    "image_file": "26_eleanor_final_smile.png",
+    "tier": 1,
+    "loopable": false,
+    "motion_prompt": "The smile spreads slowly — beginning at the corners of her mouth, then reaching her eyes. Warm golden light intensifies gradually, as if the sun is breaking through. Her dark hair moves very slightly in a breeze. The warm amber background softens further. This is the final moment — unhurried, genuine, luminous. Slow push-in ending tight on her eyes."
+  }
+]
