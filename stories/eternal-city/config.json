@@ -6,24 +6,24 @@
   "voice_id": "lfBVYbXnblkOddWFfEIg",
   "video": {
     "quiz": [
-      {"word": "apotheosis", "image": 1, "question": "What does apotheosis mean?", "definition": "The highest point of development; deification"},
+      {"word": "apotheosis", "image": 2, "question": "What does apotheosis mean?", "definition": "The highest point of development; deification"},
       {"word": "sempiternal", "image": 2, "question": "What does sempiternal mean?", "definition": "Eternal, everlasting, enduring without end"},
       {"word": "pellucid", "image": 5, "question": "What does pellucid mean?", "definition": "Translucently clear; easily understood"},
       {"word": "flagitious", "image": 8, "question": "What does flagitious mean?", "definition": "Shamefully wicked; scandalously criminal"},
       {"word": "crapulence", "image": 9, "question": "What does crapulence mean?", "definition": "Sickness from overindulgence"},
-      {"word": "skulduggery", "image": 7, "question": "What does skulduggery mean?", "definition": "Underhanded, dishonest dealings"},
-      {"word": "vicissitude", "image": 10, "question": "What does vicissitude mean?", "definition": "An unwelcome change of circumstances"},
+      {"word": "skulduggery", "image": 10, "question": "What does skulduggery mean?", "definition": "Underhanded, dishonest dealings"},
+      {"word": "vicissitude", "image": 12, "question": "What does vicissitude mean?", "definition": "An unwelcome change of circumstances"},
       {"word": "ignominious", "image": 11, "question": "What does ignominious mean?", "definition": "Deserving or causing public disgrace"},
-      {"word": "contumely", "image": 14, "question": "What does contumely mean?", "definition": "Insolent or insulting treatment"},
-      {"word": "sangfroid", "image": 15, "question": "What does sangfroid mean?", "definition": "Composure under pressure; cool-headedness"},
+      {"word": "contumely", "image": 15, "question": "What does contumely mean?", "definition": "Insolent or insulting treatment"},
+      {"word": "sangfroid", "image": 16, "question": "What does sangfroid mean?", "definition": "Composure under pressure; cool-headedness"},
       {"word": "metanoia", "image": 17, "question": "What does metanoia mean?", "definition": "A transformative change of heart"},
-      {"word": "numinous", "image": 18, "question": "What does numinous mean?", "definition": "Having a strong spiritual or sacred quality"},
-      {"word": "puissant", "image": 21, "question": "What does puissant mean?", "definition": "Powerful, mighty, influential"},
-      {"word": "fuliginous", "image": 22, "question": "What does fuliginous mean?", "definition": "Sooty, murky, dark as smoke"},
-      {"word": "hiraeth", "image": 23, "question": "What does hiraeth mean?", "definition": "Deep longing for a lost homeland"},
-      {"word": "malneirophrenia", "image": 24, "question": "What does malneirophrenia mean?", "definition": "Lingering unease from waking from a nightmare"},
-      {"word": "crepuscule", "image": 24, "question": "What does crepuscule mean?", "definition": "Twilight; the dim light between day and night"},
-      {"word": "palimpsest", "image": 26, "question": "What does palimpsest mean?", "definition": "A manuscript with traces of earlier, erased writing"}
+      {"word": "numinous", "image": 19, "question": "What does numinous mean?", "definition": "Having a strong spiritual or sacred quality"},
+      {"word": "puissant", "image": 23, "question": "What does puissant mean?", "definition": "Powerful, mighty, influential"},
+      {"word": "fuliginous", "image": 25, "question": "What does fuliginous mean?", "definition": "Sooty, murky, dark as smoke"},
+      {"word": "hiraeth", "image": 25, "question": "What does hiraeth mean?", "definition": "Deep longing for a lost homeland"},
+      {"word": "malneirophrenia", "image": 26, "question": "What does malneirophrenia mean?", "definition": "Lingering unease from waking from a nightmare"},
+      {"word": "crepuscule", "image": 26, "question": "What does crepuscule mean?", "definition": "Twilight; the dim light between day and night"},
+      {"word": "palimpsest", "image": 32, "question": "What does palimpsest mean?", "definition": "A manuscript with traces of earlier, erased writing"}
     ]
   }
 }

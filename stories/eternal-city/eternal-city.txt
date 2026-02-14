@@ -245,7 +245,7 @@ Now let us revisit some of the remarkable words you encountered in this story. Y
 
 <break time="3.0s" />
 
-%% QUIZ: word=apotheosis image=1
+%% QUIZ: word=apotheosis image=2
 We described the city of Rome as the apotheosis of human ambition — a metropolis of marble and ambrosial gardens at the peak of its glory. <break time="1.0s" /> What does apotheosis mean?
 
 <break time="5.0s" />
@@ -290,7 +290,7 @@ Crapulence is the sickness that follows overindulgence — the queasy, head-spin
 
 <break time="3.0s" />
 
-%% QUIZ: word=skulduggery image=7
+%% QUIZ: word=skulduggery image=10
 The court of Commodus became a pit of skulduggery and legerdemain — a place where advancement depended on one's willingness to participate in delusion. <break time="1.0s" /> What does skulduggery mean?
 
 <break time="5.0s" />
@@ -299,7 +299,7 @@ Skulduggery means underhanded, dishonest dealing — secret scheming and tricker
 
 <break time="3.0s" />
 
-%% QUIZ: word=vicissitude image=10
+%% QUIZ: word=vicissitude image=12
 The Third Century was described as a maelstrom of vicissitude — a century of flux and fracture that nearly destroyed the Roman state. <break time="1.0s" /> What does vicissitude mean?
 
 <break time="5.0s" />
@@ -317,7 +317,7 @@ Ignominious means deserving or causing public disgrace — a shame so deep and s
 
 <break time="3.0s" />
 
-%% QUIZ: word=contumely image=14
+%% QUIZ: word=contumely image=15
 Christians under Diocletian were subjected to contumely and torture — insolent abuse heaped upon those whose only crime was their faith. <break time="1.0s" /> What does contumely mean?
 
 <break time="5.0s" />
@@ -326,7 +326,7 @@ Contumely means insolent or insulting language or treatment — contempt express
 
 <break time="3.0s" />
 
-%% QUIZ: word=sangfroid image=15
+%% QUIZ: word=sangfroid image=16
 Diocletian declined to return to power with sangfroid, observing that his cabbages were temptation enough. <break time="1.0s" /> What does sangfroid mean?
 
 <break time="5.0s" />
@@ -344,7 +344,7 @@ Metanoia means a transformative change of heart — a profound, inner revolution
 
 <break time="3.0s" />
 
-%% QUIZ: word=numinous image=18
+%% QUIZ: word=numinous image=19
 Constantinople possessed an almost numinous quality — as though its founder had been gifted with prescience denied to ordinary mortals. <break time="1.0s" /> What does numinous mean?
 
 <break time="5.0s" />
@@ -353,7 +353,7 @@ Numinous means having a strong religious or spiritual quality — an aura of the
 
 <break time="3.0s" />
 
-%% QUIZ: word=puissant image=21
+%% QUIZ: word=puissant image=23
 The old martial confidence of Rome was described as once so puissant that it seemed a sempiternal feature of the world. <break time="1.0s" /> What does puissant mean?
 
 <break time="5.0s" />
@@ -362,7 +362,7 @@ Puissant means powerful, mighty, influential — having great force or authority
 
 <break time="3.0s" />
 
-%% QUIZ: word=fuliginous image=22
+%% QUIZ: word=fuliginous image=25
 The smoke from burning Rome hung over the city in a fuliginous pall, dimming the summer sun to a murky copper disc. <break time="1.0s" /> What does fuliginous mean?
 
 <break time="5.0s" />
@@ -371,7 +371,7 @@ Fuliginous means sooty, murky, dark as smoke — the color and quality of a sky 
 
 <break time="3.0s" />
 
-%% QUIZ: word=hiraeth image=23
+%% QUIZ: word=hiraeth image=25
 Jerome gave voice to the world's hiraeth — that untranslatable Welsh longing for a homeland that exists now only in memory. <break time="1.0s" /> What does hiraeth mean?
 
 <break time="5.0s" />
@@ -380,7 +380,7 @@ Hiraeth is a Welsh word for a deep, inconsolable longing for a home you can neve
 
 <break time="3.0s" />
 
-%% QUIZ: word=malneirophrenia image=24
+%% QUIZ: word=malneirophrenia image=26
 What settled over the Roman world was a collective malneirophrenia — the numb disorientation of a civilization waking into a nightmare. <break time="1.0s" /> What does malneirophrenia mean?
 
 <break time="5.0s" />
@@ -389,7 +389,7 @@ Malneirophrenia is the lingering unease that follows waking from a nightmare —
 
 <break time="3.0s" />
 
-%% QUIZ: word=crepuscule image=24
+%% QUIZ: word=crepuscule image=26
 The Roman world had entered its crepuscule — not yet dark, but dimming, the old certainties dissolving like the last light before nightfall. <break time="1.0s" /> What does crepuscule mean?
 
 <break time="5.0s" />
@@ -398,7 +398,7 @@ Crepuscule means twilight — that liminal hour between day and night when the w
 
 <break time="3.0s" />
 
-%% QUIZ: word=palimpsest image=26
+%% QUIZ: word=palimpsest image=32
 The Eastern Empire was described as a living palimpsest — Greek, Roman, and Christian elements overlaying one another in endlessly fascinating permutations. <break time="1.0s" /> What does palimpsest mean?
 
 <break time="5.0s" />
