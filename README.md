@@ -69,7 +69,7 @@ The creative partner and production orchestrator. In conversational collaboratio
 
 ### [ElevenLabs](https://elevenlabs.io/) — Narration
 
-Model [`eleven_multilingual_v2`](https://elevenlabs.io/docs/guides/text-to-speech/models#eleven-multilingual-v2). Text is split into overlapping chunks with prosody context (`previous_text`/`next_text`) for seamless cross-chunk intonation. Character-level alignment timestamps drive SRT subtitle generation. Voice parameters (stability, similarity, style, speed) are tuned per chapter to match the narrative mood. Output includes M4B with chapter markers.
+Model [`eleven_v3`](https://elevenlabs.io/docs/overview/models). Text is split into overlapping chunks with prosody context (`previous_text`/`next_text`) for seamless cross-chunk intonation. Character-level alignment timestamps drive SRT subtitle generation. Voice parameters (stability, similarity, style, speed) are tuned per chapter to match the narrative mood. Output includes M4B with chapter markers.
 
 ### [Google Gemini](https://ai.google.dev/) — Illustrations & character sheets
 

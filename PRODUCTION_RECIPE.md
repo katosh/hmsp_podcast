@@ -550,7 +550,7 @@ uv run narrate.py stories/salon --confirm
 ### Configuration
 | Parameter | Value |
 |-----------|-------|
-| Model | `eleven_multilingual_v2` |
+| Model | `eleven_v3` (earlier episodes used `eleven_multilingual_v2`) |
 | Output format | MP3, 44.1 kHz, 128 kbps |
 | Max chunk size | 4,500 characters |
 | Prosody context | 500 characters before/after each chunk |
@@ -1191,7 +1191,7 @@ All output goes to `stories/{story}/podcast/`:
 | Tool | Role | Key Settings |
 |------|------|--------------|
 | **Claude Code** | Orchestrator, writer, prompt engineer | — |
-| **ElevenLabs** | Text-to-speech + timestamps + SRT | `eleven_multilingual_v2`; per-chapter stability/style/speed; `convert_with_timestamps` |
+| **ElevenLabs** | Text-to-speech + timestamps + SRT | `eleven_v3` (default); per-chapter stability/style/speed; `convert_with_timestamps` |
 | **Google Gemini** | Illustration + character sheet generation | `gemini-3-pro-image-preview`; 1376×768, 16:9, style anchors |
 | **Google Veo 3** | Image-to-video animation | `veo-3.0-generate-001`; 8s clips, 16:9 |
 | **Pillow** | Quiz card generation, image processing | 1376×768 overlays, serif text, RGBA compositing |

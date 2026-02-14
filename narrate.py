@@ -41,7 +41,7 @@ from elevenlabs.types import VoiceSettings as ELVoiceSettings
 # ─── Configuration ───────────────────────────────────────────────────────────
 
 API_KEY = os.environ.get("ELEVEN_LABS_API_KEY", "")
-MODEL_ID = "eleven_multilingual_v2"
+MODEL_ID = "eleven_v3"
 OUTPUT_FORMAT = "mp3_44100_128"
 
 MAX_CHARS = 4500
