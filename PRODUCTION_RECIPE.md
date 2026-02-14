@@ -566,6 +566,19 @@ The script parses `stories/{story}/{story}.txt` directly:
 
 No separate "narration preparation" step is needed — the story file already contains everything.
 
+### Language and expression
+
+`eleven_v3` auto-detects the language from the input text — no markup or language tags required. Foreign words embedded in English prose (e.g., French names, Latin phrases) are pronounced correctly without annotation.
+
+Expressive audio tags can be inserted inline to control delivery:
+
+```
+He paused, then [whispers]said it so quietly she almost missed it.[/whispers]
+The crowd erupted. [applause]
+```
+
+Available tags include `[laughs]`, `[whispers]`, `[sarcastic]`, `[sighs]`, `[excited]`, and sound effects like `[applause]`, `[gasps]`. These are optional — the model infers emotion from context and punctuation by default.
+
 ### Chunk strategy
 The model supports up to 10,000 characters per call, but 4,500 is more reliable. Text is split at paragraph boundaries (double newlines) to preserve sentence-level prosody.
 
