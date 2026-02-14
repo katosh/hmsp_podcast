@@ -43,10 +43,19 @@ class ImageSpec:
     skip_anchors: bool = False
 
 
-def load_visuals_config(story_dir: Path) -> tuple[str, list[str], dict[str, str], list[ImageSpec]]:
-    """Load visuals.json and return (style_prefix, style_anchors, ref_files, images)."""
+DEFAULT_ANCHOR_LABEL = (
+    "STYLE REFERENCE \u2014 use the period setting and warm golden "
+    "lighting of these paintings, but render with the luminous "
+    "atmospheric glow and smooth radiant gradients of Albert "
+    "Bierstadt's Mount Corcoran. Light should feel epic and alive:"
+)
+
+
+def load_visuals_config(story_dir: Path) -> tuple[str, str, list[str], dict[str, str], list[ImageSpec]]:
+    """Load visuals.json and return (style_prefix, anchor_label, style_anchors, ref_files, images)."""
     vj = json.loads((story_dir / "visuals.json").read_text())
     style_prefix = vj["style_prefix"]
+    anchor_label = vj.get("style_anchor_label", DEFAULT_ANCHOR_LABEL)
     style_anchors = vj["style_anchors"]
     ref_files = vj["ref_files"]
     images = []
@@ -60,7 +69,7 @@ def load_visuals_config(story_dir: Path) -> tuple[str, list[str], dict[str, str]
             refs=img.get("refs", []),
             skip_anchors=img.get("skip_anchors", False),
         ))
-    return style_prefix, style_anchors, ref_files, images
+    return style_prefix, anchor_label, style_anchors, ref_files, images
 
 
 def load_reference(refs_dir: Path, filename: str, max_edge: int = 1024) -> Image.Image:
@@ -79,17 +88,13 @@ def output_path(visuals_dir: Path, spec: ImageSpec) -> Path:
 
 
 def build_contents(spec: ImageSpec, anchor_images: list[Image.Image],
-                   style_prefix: str, style_anchors: list[str],
+                   style_prefix: str, anchor_label: str,
+                   style_anchors: list[str],
                    ref_files: dict[str, str], refs_dir: Path) -> list:
     parts: list = []
 
     if not spec.skip_anchors and anchor_images:
-        parts.append(
-            "STYLE REFERENCE \u2014 use the period setting and warm golden "
-            "lighting of these paintings, but render with the luminous "
-            "atmospheric glow and smooth radiant gradients of Albert "
-            "Bierstadt's Mount Corcoran. Light should feel epic and alive:"
-        )
+        parts.append(anchor_label)
         for img in anchor_images:
             parts.append(img)
 
@@ -184,7 +189,7 @@ def main():
     test_mode = "--test" in flags
     confirmed = "--confirm" in flags
 
-    style_prefix, style_anchors, ref_files, images = load_visuals_config(story_dir)
+    style_prefix, anchor_label, style_anchors, ref_files, images = load_visuals_config(story_dir)
     refs_dir = story_dir / "references"
     visuals_dir = story_dir / "visuals"
     visuals_dir.mkdir(exist_ok=True)
@@ -227,7 +232,8 @@ def main():
         print(f"\n\u2500\u2500 TEST MODE: generating image #{test_idx} only \u2500\u2500\n")
 
         contents = build_contents(spec, anchor_images, style_prefix,
-                                  style_anchors, ref_files, refs_dir)
+                                  anchor_label, style_anchors,
+                                  ref_files, refs_dir)
         img = generate_with_retry(client, contents, config)
         out = output_path(visuals_dir, spec)
 
@@ -263,7 +269,8 @@ def main():
                   f"({spec.chapter})...", flush=True)
 
             contents = build_contents(spec, anchor_images, style_prefix,
-                                      style_anchors, ref_files, refs_dir)
+                                      anchor_label, style_anchors,
+                                      ref_files, refs_dir)
             img = generate_with_retry(client, contents, config)
 
             if img is not None:
