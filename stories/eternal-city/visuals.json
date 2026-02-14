@@ -1,0 +1,349 @@
+{
+  "style_prefix": "Epic historical illustration in the tradition of Lawrence Alma-Tadema and Jean-Léon Gérôme, with the luminous atmospheric glow of Albert Bierstadt. Photorealistic faces and hands with naturalistic skin texture. Period-accurate costumes, armor, and architecture rendered with archaeological precision. Rich colour palette shifting across the narrative arc: warm amber-gold for zenith scenes, progressively cooler slate-blue and fuliginous brown as the empire declines. Lighting is naturalistic but dramatic — Caravaggio-style directional light in intimate scenes, epic golden-hour light in panoramas. 16:9 cinematic widescreen composition. Clean photographic clarity with rich shadow detail. No modern elements, no anachronisms. Ancient Rome was POLYCHROME — painted marble, gilded bronze, vibrant frescoes. Never depict it as all-white.",
+  "style_anchor_label": "STYLE REFERENCE — use the archaeological realism, luminous golden light, and rich period detail of these 19th-century academic paintings. Render with the warm atmospheric glow and epic scale of Albert Bierstadt. Faces and skin should be photorealistic with natural subsurface scattering. Architecture and costumes must be historically precise:",
+  "style_anchors": ["rome_alma_tadema_spring.jpg", "colosseum_gerome_pollice_verso.jpg"],
+  "ref_files": {
+    "basilica_aemilia_ruins": "basilica_aemilia_ruins.jpg",
+    "basilica_aemilia_coin": "basilica_aemilia_coin.png",
+    "forum_sorrell": "forum_sorrell_reconstruction.avif",
+    "forum_becchetti": "forum_becchetti_reconstruction.gif",
+    "forum_today_sunset": "forum_today_sunset.jpg",
+    "colosseum_exterior": "colosseum_exterior.jpg",
+    "colosseum_gerome_pollice": "colosseum_gerome_pollice_verso.jpg",
+    "colosseum_gerome_ave": "colosseum_gerome_ave_caesar.jpg",
+    "pantheon_interior": "pantheon_interior.jpg",
+    "pantheon_exterior": "pantheon_exterior.jpg",
+    "pantheon_reconstruction": "pantheon_reconstruction_elevation.jpg",
+    "trajans_column": "trajans_column.jpg",
+    "gismondi_overview": "rome_model_gismondi_overview.jpg",
+    "gismondi_colosseum": "rome_model_gismondi_colosseum_area.jpg",
+    "alma_tadema_spring": "rome_alma_tadema_spring.jpg",
+    "marcus_equestrian": "marcus_equestrian.jpg",
+    "marcus_equestrian_side": "marcus_equestrian_side.jpg",
+    "column_marcus_aurelius": "column_marcus_aurelius.jpg",
+    "column_rain_miracle": "column_rain_miracle.jpg",
+    "commodus_hercules": "commodus_hercules.jpg",
+    "naqsh_e_rostam": "naqsh_e_rostam.jpg",
+    "naqsh_e_rostam_detail": "naqsh_e_rostam_detail.jpg",
+    "coin_debasement_chart": "coin_debasement_chart.png",
+    "roman_denarii_series": "roman_denarii_series.png",
+    "aurelian_walls": "aurelian_walls.jpg",
+    "porphyry_tetrarchs": "porphyry_tetrarchs.jpg",
+    "split_palace": "split_palace.jpg",
+    "split_peristyle": "split_peristyle_hires.jpg",
+    "deurne_ridge_helmet": "deurne_ridge_helmet.jpg",
+    "milvian_bridge": "milvian_bridge_hires.jpg",
+    "constantine_colossus": "constantine_colossus.jpg",
+    "constantine_colossus_3q": "constantine_colossus_3q.jpg",
+    "constantinople_reconstruction": "constantinople_reconstruction.webp",
+    "hippodrome": "hippodrome_constantinople.png",
+    "constantinople_birds_eye": "constantinople_1600_birds_eye.jpg",
+    "composite_bow": "composite_bow.jpg",
+    "gothic_eagle_fibula": "gothic_eagle_fibula.jpg",
+    "gothic_domagnano_fibula": "gothic_domagnano_fibula.jpg",
+    "arch_titus_menorah": "arch_titus_menorah.jpg",
+    "hagia_sophia_interior": "hagia_sophia_interior.jpg",
+    "theodosian_walls": "theodosian_walls.jpg",
+    "campo_vaccino_lorrain": "campo_vaccino_lorrain.jpg",
+    "panini_forum": "panini_forum.jpg",
+    "syriac_sinaiticus": "syriac_sinaiticus.jpg",
+    "palimpsest_archimedes": "palimpsest_archimedes.jpg",
+    "palimpsest_multispectral": "palimpsest_multispectral.jpg",
+    "cs_marcus_aurelius": "../character_sheets/marcus_aurelius.png",
+    "cs_commodus": "../character_sheets/commodus.png",
+    "cs_diocletian": "../character_sheets/diocletian.png",
+    "cs_constantine": "../character_sheets/constantine.png",
+    "cs_alaric": "../character_sheets/alaric.png",
+    "cs_fritigern": "../character_sheets/fritigern.png"
+  },
+  "characters": [
+    {
+      "name": "marcus_aurelius",
+      "display_name": "Marcus Aurelius",
+      "inspiration_refs": [
+        "references/marcus_equestrian.jpg",
+        "references/marcus_equestrian_side.jpg"
+      ],
+      "inspiration_label": "CHARACTER REFERENCE — this is the gilded bronze equestrian statue of Marcus Aurelius (Capitoline Museums, Rome). Use the face as the primary reference: full curly Antonine-style beard, deep-set weary eyes, prominent brow, heavily careworn features. He should look like a philosopher who has spent years on campaign — aged, exhausted, wise. He is in his mid-50s.",
+      "prompt": "Character: MARCUS AURELIUS, mid-50s. Roman emperor and Stoic philosopher, on campaign at the Danube frontier.\n\nFACE: Full, curly philosopher's beard in the Antonine style — thick, wiry, greying. Deep-set eyes with heavy bags beneath them, the eyes of a man who has not slept well in years. Prominent forehead with deep furrow lines. Broad nose. The face from the equestrian statue reference — careworn, solemn, philosophical gravitas. He looks older than his years.\n\nHAIR: Curly, thick, greying — matching the beard. Receding slightly at the temples. Matted from campaign life.\n\nBUILD: Medium height, once strong but now gaunt from years of war and plague. Slightly stooped posture — the weight of empire visible in his bearing. Scholar's hands, not a warrior's.\n\nOUTFIT (campaign): A rough Greek philosopher's cloak — the pallium or tribon — worn as an outer garment over a plain military tunic. This is a coarse, undyed wool garment, NOT fur, NOT silk, NOT a fine cloak. It is the ascetic's garment he adopted at age 12. Beneath: a belted tunic, military boots (caligae or calcei). A laurel wreath (NOT a jeweled diadem — those come later). No ostentatious jewelry. A simple oil lamp nearby.\n\nOUTFIT (imperial): Muscled cuirass (lorica musculata) of gilded bronze with pteruges at shoulders and waist. Red military cloak (paludamentum) fastened at the right shoulder. Laurel wreath.\n\nVIBE: A philosopher forced to be a soldier. Every line of his face says he would rather be reading. The last good emperor."
+    },
+    {
+      "name": "commodus",
+      "display_name": "Commodus",
+      "inspiration_refs": [
+        "references/commodus_hercules.jpg"
+      ],
+      "inspiration_label": "CHARACTER REFERENCE — this is the famous marble bust of Commodus as Hercules (Capitoline Museums, Rome, discovered 1874). Use the face: idealized features, curly hair, clean-shaven under the lion skin. Commodus was handsome, athletic, blonde-haired. He was a LEFT-HANDED fighter.",
+      "prompt": "Character: COMMODUS, late 20s. Roman emperor, gladiator, megalomaniac.\n\nFACE: Idealized, handsome features matching the Hercules bust — smooth skin, full lips, straight nose, strong chin. Curly blonde hair. In arena scenes, splattered with blood, grinning with manic intensity. The beauty is unsettling — a golden boy gone wrong.\n\nHAIR: Thick, curly, blonde — his most distinctive feature. In arena scenes it is damp with sweat and flecked with blood.\n\nBUILD: Athletic, muscular, well-proportioned — he trained seriously as a gladiator. Broad shoulders, powerful arms. 5'10\". He moves like a fighter, not an emperor.\n\nOUTFIT (arena — secutor): Nearly naked. Subligaculum (loincloth) and wide leather belt (balteus). LEFT-arm manica (segmented metal arm guard) — reversed from normal because he is LEFT-HANDED. RIGHT-leg greave (ocrea). Smooth egg-shaped secutor helmet with tiny circular eye-grilles (~3cm), no plume, no crest. Rectangular curved scutum shield. Gladius (short sword) carried in LEFT hand. IMPORTANT: all equipment is mirror-reversed from standard because he fights left-handed.\n\nOUTFIT (Hercules): Lion skin (Nemean lion) draped over head and shoulders. Nude or semi-nude beneath. Club in RIGHT hand, golden apples of the Hesperides in LEFT hand. Clean-shaven under the lion skin.\n\nVIBE: Golden, beautiful, and deeply wrong. A predator wearing the mask of a god."
+    },
+    {
+      "name": "diocletian",
+      "display_name": "Diocletian",
+      "inspiration_refs": [
+        "references/porphyry_tetrarchs.jpg",
+        "references/deurne_ridge_helmet.jpg"
+      ],
+      "inspiration_label": "CHARACTER REFERENCE — Left image: the Porphyry Tetrarchs sculpture (St. Mark's, Venice) showing the four co-emperors in pilleus pannonicus caps, cuirasses, and eagle-headed sword hilts. Stylized but captures the Tetrarchic aesthetic: identical, interchangeable, military, austere. Right image: a late Roman ridge helmet (Deurne) — the helmet type appropriate for this era (284 AD), made of iron/gold plates riveted together with a central ridge.",
+      "prompt": "Character: DIOCLETIAN, 40s-60s. Roman emperor, reformer, retired cabbage farmer.\n\nFACE: Hard, weathered, uncompromising. A career soldier's face — broad, square-jawed, with small shrewd eyes. Short-cropped beard, greying. Deep lines from decades of command. The face of a man who rose from nothing (son of a scribe or freedman) through sheer force of will. Not handsome but formidable.\n\nHAIR: Close-cropped, military-short, greying to white in retirement.\n\nBUILD: Stocky, powerful, compact — a soldier's body maintained through discipline. Ramrod-straight military posture. Broad hands, thick neck.\n\nOUTFIT (accession, 284 AD): Late 3rd-century transitional military equipment. Mail shirt (lorica hamata) to mid-thigh. Purple paludamentum (military cloak) — dark reddish-purple (Tyrian murex dye), NOT bright violet or magenta. Ridge helmet (Intercisa type) or older Gallic type nearby. Spatha on left hip. Military belt with elaborate strap-end fittings. Bracae (trousers) with leg wrappings.\n\nOUTFIT (mature reign): Full Dominate ceremonial — jeweled diadem (NOT laurel wreath), purple silk robes, gem-encrusted shoes (campagi). Persian-influenced court dress with layered robes. Heavy gold jewelry.\n\nOUTFIT (retirement at Split): Plain tunic and dalmatic. A gentleman farmer on the Adriatic coast. Simple, comfortable, the armor put away forever.\n\nVIBE: Iron discipline personified. Three distinct phases — hungry soldier, absolute autocrat, contented gardener."
+    },
+    {
+      "name": "constantine",
+      "display_name": "Constantine",
+      "inspiration_refs": [
+        "references/constantine_colossus.jpg",
+        "references/constantine_colossus_3q.jpg"
+      ],
+      "inspiration_label": "CHARACTER REFERENCE — these are fragments of the colossal statue of Constantine (Capitoline Museums, Rome). Note the idealized but distinctive features: strong jaw, large nose, prominent chin, large commanding eyes. IMPORTANT: Constantine was CLEAN-SHAVEN, breaking with the Antonine beard tradition.",
+      "prompt": "Character: CONSTANTINE, 30s-40s. Roman emperor, Christian convert, founder of Constantinople.\n\nFACE: Strong, commanding features matching the colossal statue fragments. Large penetrating eyes, strong jaw, prominent chin, large aquiline nose. CLEAN-SHAVEN — he broke with the bearded tradition of the previous two centuries. Intense, calculating expression — the face of a man who believes God has chosen him.\n\nHAIR: Thick, dark, worn in the bowl-cut style typical of the late Roman period. No beard.\n\nBUILD: Tall, powerful, imposing. Military bearing. He was a proven cavalry commander.\n\nOUTFIT (Milvian Bridge, 312 AD): Late Roman officer armor — mail or scale cuirass, purple paludamentum. Ridge helmet with crest. CHI-RHO monogram (XP) painted on his shield — NOT a Latin cross. The radiate crown (Sol Invictus association) may still be in use. Spatha at his side.\n\nOUTFIT (Council of Nicaea, 325 AD): Full imperial ceremonial — jeweled diadem, purple silk robes over layered tunics, gem-encrusted campagi. Gold accessories. Seated on a low golden seat (sella curulis type), deliberately LOWER than the bishops' chairs — a calculated display of deference that radiates control.\n\nOUTFIT (Constantinople founding, 330 AD): Imperial ceremonial. The statue atop the porphyry column showed him as Apollo/Sol with a radiate crown — this is pagan/syncretic imagery, NOT Christian.\n\nVIBE: Absolute conviction. Whether faith or calculation, he acts as though history bends to his will — and it does."
+    },
+    {
+      "name": "alaric",
+      "display_name": "Alaric",
+      "inspiration_refs": [
+        "references/gothic_eagle_fibula.jpg",
+        "references/gothic_domagnano_fibula.jpg",
+        "references/deurne_ridge_helmet.jpg"
+      ],
+      "inspiration_label": "CULTURAL REFERENCE — these are Gothic eagle-shaped fibulae (brooches) and a late Roman ridge helmet. Alaric was a Visigothic king who had served as a Roman military commander (magister militum). His appearance blends late Roman military equipment with Germanic royal insignia. He was NOT a stereotypical fur-clad barbarian — the Visigoths of 410 had lived inside the Roman Empire for 34 years and were substantially Romanized. He was also an Arian Christian.",
+      "prompt": "Character: ALARIC, early 40s. Visigothic warrior-king and former Roman military commander.\n\nFACE: Weathered, battle-scarred, commanding. Northern European features — light skin, possibly reddish-brown or dark blonde hair. Strong nose, sharp eyes. A face that has led men in both Roman service and Gothic rebellion. A thin scar across one cheekbone. Short beard or heavy stubble, not elaborately groomed.\n\nHAIR: Longer than Roman fashion but NOT in braids or elaborate plaits (those are Norse, centuries later). Shoulder-length, sometimes tied back. Dark blonde or light brown.\n\nBUILD: Tall, broad-shouldered, powerful. A warrior's physique maintained through decades of campaigning. The bearing of a man who has commanded both Roman legions and Gothic warbands.\n\nOUTFIT: The key tension is Roman military meets Germanic royal. Late Roman mail shirt (lorica hamata, to mid-thigh). A fine military cloak fastened with a large Germanic eagle-shaped fibula (as in the reference images). Gold arm rings and a torque — Germanic royal markers. A Spangenhelm (conical frame helmet) or late Roman ridge helmet nearby. Spatha (long sword) at his left hip. Round or oval shield with unit insignia. A subtle chi-rho pendant or small cross — he was Arian Christian, and this matters to the story.\n\nVIBE: A man between worlds — too Roman to be a barbarian, too Gothic to be Roman. His Christianity defines his restraint during the sack of Rome."
+    },
+    {
+      "name": "fritigern",
+      "display_name": "Fritigern",
+      "inspiration_refs": [
+        "references/gothic_eagle_fibula.jpg",
+        "references/codex_argenteus_open.png"
+      ],
+      "inspiration_label": "CULTURAL REFERENCE — Left: a Gothic eagle-shaped fibula showing the sophistication of Gothic metalwork. Right: the Codex Argenteus (Uppsala), the Gothic Bible translated by Ulfilas — silver and gold ink on purple vellum. The Goths were Arian Christians, literate in their own language, culturally sophisticated. Fritigern was a diplomatic leader, not a barbarian stereotype.",
+      "prompt": "Character: FRITIGERN, late 40s. Gothic chieftain, diplomat, and Arian Christian.\n\nFACE: Intelligent, weathered, dignified. Northern European features — fair or light brown complexion. A face that is more diplomat than warrior, though it has seen battle. Alert, watchful eyes. Medium beard, well-groomed by Gothic standards.\n\nHAIR: Light brown or dark blonde, longer than Roman fashion. Sometimes tied back. Not elaborately styled.\n\nBUILD: Strong, broad-shouldered but not hulking. Middle-aged and carrying himself with the bearing of a political leader — straight-backed, deliberate movements.\n\nOUTFIT: Roman-influenced clothing reflecting his diplomatic experience with the Empire. A good-quality wool tunic, possibly dyed, with decorative borders. Leather trousers and boots. A fine cloak fastened with a Gothic-style paired fibula (eagle or disc brooch). Gold arm rings and a torque as marks of status. Carries a spatha (Roman-style long sword). He would NOT look like a \"barbarian\" stereotype — he looks like a well-dressed provincial leader.\n\nVIBE: The sharp mind, not the strong arm. He talks his way out of ambushes and stalls for time with fake peace envoys. A political survivor — until Adrianople makes him something more."
+    },
+    {
+      "name": "valens",
+      "display_name": "Emperor Valens",
+      "inspiration_refs": [],
+      "inspiration_label": "",
+      "prompt": "Character: EMPEROR VALENS, about 50. Eastern Roman emperor at the Battle of Adrianople.\n\nFACE: Broad, anxious, aging poorly. Short-cropped beard. Prominent nose. The face of a man consumed by jealousy of his nephew Gratian's military glory. Coin portraits show a broad face and stolid features.\n\nBUILD: Thickening with age but still military in bearing. Not physically impressive.\n\nOUTFIT: Imperial military dress — gilded mail or scale cuirass over a purple tunic. Purple paludamentum (military cloak). Jeweled diadem. Military boots. A man dressed for a triumph he will never have.\n\nVIBE: Impatient, jealous, doomed. He rushed to battle to claim glory before his nephew could arrive — and died in a peasant's burning hovel."
+    },
+    {
+      "name": "romulus_augustulus",
+      "display_name": "Romulus Augustulus",
+      "inspiration_refs": [],
+      "inspiration_label": "",
+      "prompt": "Character: ROMULUS AUGUSTULUS, about 15. The last Western Roman emperor.\n\nFACE: Young, slight, bewildered. A boy's face — soft features, wide uncertain eyes, no beard. Pannonian features (western European). He looks like someone's overlooked younger brother, not the ruler of an empire.\n\nBUILD: Slight, narrow-shouldered, not yet fully grown. 5'5\" perhaps. He seems to shrink inside the oversized imperial regalia.\n\nOUTFIT: Comically oversized imperial ceremonial dress — the purple paludamentum trails on the ground behind him, the jeweled diadem sits too large on his head, the campagi (gem-studded imperial shoes) seem to belong to someone else. Everything about the costume announces power; everything about the boy announces its absence.\n\nVIBE: Anticlimax incarnate. History's cruelest joke — naming the last emperor after the city's founder (Romulus) and the empire's first ruler (Augustus), then diminishing both with the contemptuous suffix 'little Augustus.' He is the visual punchline to three centuries of decline."
+    },
+    {
+      "name": "genseric",
+      "display_name": "Genseric",
+      "inspiration_refs": [],
+      "inspiration_label": "",
+      "prompt": "Character: GENSERIC, mid-60s. King of the Vandals.\n\nFACE: Old, cunning, weathered by decades of North African sun. Deeply lined. Sharp, calculating eyes. Thin-lipped. The face of a man who has planned every move ten steps ahead.\n\nBUILD: Average height, limping visibly (from a fall from his horse years ago). Once strong, now lean and old but radiating dangerous intelligence.\n\nOUTFIT: Romanized North African dress — after 26 years ruling from Carthage, the Vandals had absorbed Roman material culture. A richly decorated tunic with embroidered borders, a military cloak with Germanic-style fibula clasp, gold arm rings. NOT a stereotypical barbarian — he looks like a wealthy late Roman provincial magnate with Germanic royal markers.\n\nVIBE: Methodical, cold, systematic. Where Alaric's sack was restrained by Christian piety, Genseric's is ruthlessly organized: 14 days of systematic spoliation."
+    },
+    {
+      "name": "zenobia",
+      "display_name": "Zenobia of Palmyra",
+      "inspiration_refs": [],
+      "inspiration_label": "",
+      "prompt": "Character: ZENOBIA, late 20s to early 30s. Queen of Palmyra, conqueror of the Eastern Mediterranean.\n\nFACE: Dark-skinned, strikingly beautiful with piercing dark eyes. Palmyrene features — use Palmyrene funerary portrait busts as the style reference. High cheekbones, strong jaw, an expression of fierce intelligence and ambition. She claimed descent from Cleopatra.\n\nHAIR: Dark, thick, elaborately dressed in the Palmyrene style — possibly braided and ornamented with gold pins or a diadem.\n\nBUILD: Tall for a woman of the era, strong, athletic. She reportedly rode and hunted.\n\nOUTFIT: Palmyrene dress combining Graeco-Roman and Near Eastern elements. A long tunic with richly embroidered borders, a draped himation or mantle, a stephane or royal diadem. Heavy Palmyrene jewelry — architectural-style gold earrings, layered necklaces, bracelets. NOT Egyptian dress despite her Cleopatran claims.\n\nVIBE: Ferociously ambitious, multilingual, commanding. A woman who conquered a third of the Roman world before Rome conquered her."
+    }
+  ],
+  "images": [
+    {
+      "index": 0, "name": "title_twilight_forum", "timestamp": "00:00",
+      "chapter": "Title Card",
+      "prompt": "The Roman Forum at dusk. Long amber shadows stretch across polished marble pavement. The Forum is shown in its 2nd-century zenith: temples and basilicas intact, marble coloured and gilded, bronze ornaments catching the last sunlight. In the foreground, a patch of marble pavement with faint green copper stains visible — the forensic trace of coins that will one day melt here. The sky is crepuscular amber deepening to purple. The upper portion of the frame is clear for title text overlay. Wide establishing shot. The mood is magnificent but elegiac — twilight falling on something that does not yet know it will end.",
+      "refs": ["basilica_aemilia_ruins", "forum_sorrell"]
+    },
+    {
+      "index": 1, "name": "cold_open_melted_coins", "timestamp": "00:15",
+      "chapter": "Cold Open",
+      "prompt": "Extreme close-up: small, irregular, thin bronze coins fused into cracked marble pavement. The coins are late Roman bronzes — crude, poorly struck, only 15-20mm across (NOT large well-struck sestertii). Green copper patina and verdigris stain the surrounding white marble in organic patterns. 17 centuries of layered oxidation. The surface catches low raking light that emphasises the texture — melted metal bonded to stone. Archaeological, forensic, intimate. This is the visual thesis statement of the story: the evidence of catastrophe preserved in stone.",
+      "refs": ["basilica_aemilia_ruins", "basilica_aemilia_coin"]
+    },
+    {
+      "index": 2, "name": "rome_panoramic_zenith", "timestamp": "01:10",
+      "chapter": "Part I",
+      "prompt": "Panoramic view of Rome at its 2nd-century zenith, noon sunlight. The Colosseum stands complete and pristine — clean white travertine, four full stories, with the VELARIUM canvas awning rigged at the top (operated by a thousand sailors). The Pantheon's dome gleams with GILDED BRONZE TILES — gold in the sun, NOT bare grey concrete. Trajan's Column rises 38 metres in its forum. The city is POLYCHROME — painted marble facades, gilded bronze fittings on temples, coloured awnings over streets. Aqueducts in the distance are sheathed and clean. A million people fill teeming streets. The city radiates wealth, power, and the absolute confidence of a civilisation at its peak.",
+      "refs": ["colosseum_exterior", "pantheon_exterior", "trajans_column", "gismondi_overview", "gismondi_colosseum"]
+    },
+    {
+      "index": 3, "name": "pantheon_interior_light", "timestamp": "02:30",
+      "chapter": "Part I",
+      "prompt": "Interior of the Pantheon. A single shaft of light from the 9-metre oculus sweeps across the coffered ceiling like a sundial marking the hours of empire — NOT literal rain, but a solid beam of golden sunlight moving across the five rings of 28 coffers, each with a gilt-bronze rosette at its centre. The marble floor shows its geometric pattern: circles and squares in porphyry, granite, and giallo antico. The walls display their full marble veneer — Corinthian columns of giallo antico and Phrygian purple marble below, pilasters with coloured marble panels above. The space is luminous, mathematical, divine. The dome appears weightless despite being the largest unreinforced concrete dome ever built.",
+      "refs": ["pantheon_interior", "pantheon_reconstruction"]
+    },
+    {
+      "index": 4, "name": "trade_abundance", "timestamp": "04:00",
+      "chapter": "Part I",
+      "prompt": "The harbour at Portus — Trajan's hexagonal basin, a major engineering work. Roman merchant ships (corbita) crowd the docks: round-hulled, deep-drafted vessels with a single large SQUARE sail on the mainmast and a smaller artemon foresail on a forward-raking bowsprit. NO lateen (triangular) sails — those are medieval. Stevedores unload silk bolts, amphorae of spice, jars of pepper and cinnamon, strings of pearls, massive Egyptian granite monoliths on specialised obelisk ships. In the foreground, GLEAMING SILVER DENARII change hands between merchants — Roman, eastern, African. The coin-motif thread begins here: abundance in silver. The light is warm Mediterranean noon. Scale and bustle are immense.",
+      "refs": ["roman_denarii_series"]
+    },
+    {
+      "index": 5, "name": "marcus_meditations_tent", "timestamp": "06:00",
+      "chapter": "Part II",
+      "prompt": "Marcus Aurelius writing alone in his campaign tent on the Danube frontier, winter. The tent (praetorium) is a large leather structure made of goatskin panels — austere military equipment, NOT a silk pavilion. Interior: bare earth floor, folding camp chair (sella castrensis), camp bed, a bronze brazier for warmth. Marcus writes on a WAX TABLET with a metal stylus, an oil lamp (lucerna — terracotta, burning olive oil, NOT a candle) guttering beside him. He wears a ROUGH GREEK PHILOSOPHER'S CLOAK (pallium/tribon) — coarse undyed wool, the ascetic garment he adopted at age twelve. NOT fur. This is a defining character detail: the philosopher-emperor who rejected luxury. He is in his 50s, heavily bearded, gaunt with care. Outside the tent flap: Danubian winter darkness, snow on the ground.",
+      "refs": ["cs_marcus_aurelius", "marcus_equestrian"]
+    },
+    {
+      "index": 6, "name": "antonine_plague_danube", "timestamp": "08:00",
+      "chapter": "Part II",
+      "prompt": "A Roman legionary camp on the Danube in crisis. Sick soldiers lie on pallets under leather tent awnings. Wooden funeral pyres (rogus) burn in the middle distance — Roman cremation, utilitarian stacked timber, bodies in cloaks. Beyond the wide grey-brown river (300-500 metres across), Germanic warriors of the Marcomanni are visible — they wear tunics, trousers, and cloaks with round shields and spears; they are NOT near-naked painted savages. Marcus Aurelius stands alone, a solitary command figure — Lucius Verus is dead, the weight of empire now his alone. In an inset or dream-like overlay, the specific RAIN MIRACLE panel from the Column of Marcus Aurelius: the Twelfth Legion Fulminata saved by a sudden downpour. IMPORTANT: compose the Danube at the same angle and horizon line as image 22 (Gothic refugee crossing) to create a visual echo across 200 years.",
+      "refs": ["cs_marcus_aurelius", "column_rain_miracle"]
+    },
+    {
+      "index": 7, "name": "marcus_deathbed_vindobona", "timestamp": "10:30",
+      "chapter": "Part II",
+      "prompt": "Marcus Aurelius on his deathbed at Vindobona (a stone legionary fortress, not a civilian building). The praetorium room: stone walls, a military cot. Marcus is propped up, emaciated, barely able to speak. An oil lamp gutters. A centurion or attendant leans close to catch his final words. Through a narrow window behind the bed: the first light of dawn — a sunrise the philosopher will not see. 'Go to the rising sun; I am already setting.' The transfer of power to an unworthy heir is implicit in the sombre mood — this is the threshold between what Rome was and what it will become. Intimate, quiet, devastating.",
+      "refs": ["cs_marcus_aurelius"]
+    },
+    {
+      "index": 8, "name": "commodus_ostrich_threat", "timestamp": "12:00",
+      "chapter": "Part III",
+      "prompt": "The Colosseum interior: sand-covered arena floor, decorated podium wall, tiered seating, partial velarium overhead. NO exposed hypogeum — the underground machinery is hidden beneath the arena floor. FOCUS: Commodus approaching the senatorial seats. FOREGROUND: senators rigid with terror in their togas with broad purple stripe (latus clavus), seated in the front podium rows. One senator — Cassius Dio — has his hand at his mouth, chewing a laurel leaf to hide his nervous laughter. MIDDLE GROUND: Commodus, bloodied, grinning, wagging his head — the severed ostrich head held in his LEFT hand, his bloody sword raised in his RIGHT hand. He is left-handed. The implied threat is unmistakable. BACKGROUND: the Colosseum crowd, a blur. Dead ostriches on the sand. The composition should feel like a threat closing distance.",
+      "refs": ["cs_commodus", "colosseum_gerome_pollice", "colosseum_gerome_ave"]
+    },
+    {
+      "index": 9, "name": "commodus_hercules_bust", "timestamp": "14:00",
+      "chapter": "Part III",
+      "prompt": "A dramatic rendering of the actual Commodus-as-Hercules bust, faithful to the original sculpture. Lion skin (Nemean lion) draped over the head. Club in RIGHT hand, golden apples of the Hesperides in LEFT hand. Below: the base with kneeling Amazons flanking a celestial globe with zodiac signs, cornucopia, and pelta shields. Commodus is shown clean-shaven with idealised curly-haired features. The lighting evokes the underground discovery — found in 1874 in the subterranean chambers of the Horti Lamiani. A single dramatic light source from the upper left, as if a torch has just illuminated what has been buried for seventeen centuries. The sculptor's subversive smirk is visible — this monument to megalomania preserved for eternity.",
+      "refs": ["commodus_hercules"]
+    },
+    {
+      "index": 10, "name": "commodus_assassination", "timestamp": "16:00",
+      "chapter": "Part III",
+      "prompt": "New Year's Eve, 192 AD. An imperial chamber — either bath or bedchamber (sources disagree). Commodus slumps in a drunken, poison-weakened stupor. His curly blonde hair is damp, his beautiful face slack. A Roman glass cup or silver scyphus (NOT a medieval goblet) lies on its side, dregs of poisoned wine spilled. In the doorway: Narcissus the wrestler — a massive, muscular man in a tunic or bare-chested (a wrestler, NOT a gladiator). He looms. Multiple oil lamps cast warm, flickering pools of light. Wine vessels and festive elements ground the scene: it is a celebration night, the last night of the year, the last night of the worst emperor since Nero.",
+      "refs": ["cs_commodus"]
+    },
+    {
+      "index": 11, "name": "valerian_before_shapur", "timestamp": "18:00",
+      "chapter": "Part IV",
+      "prompt": "The rock relief at Naqsh-e Rostam rendered as a monumental carved scene in a cliff face. ABOVE the relief: the Achaemenid royal rock-cut tombs are visible — a deliberate act of dynastic appropriation by the Sassanids, carved directly beneath the tombs of Persia's ancient kings. The relief itself: Shapur I on a large horse facing left (viewer's right), wearing his distinctive crown — a crenellated mural crown with a large globe (korymbos) on top, trailing ribbons (diadems), hair billowing in a rounded mass. Emperor Valerian STANDS (not kneels), grasped by both wrists by Shapur's right hand, wearing Roman cuirass and radiate crown. Philip the Arab kneels before the horse in supplication, in Roman military dress. The horse is thick-bodied in the Sassanid convention with elaborate tack. Monumental scale: 11 metres wide, 5 metres high — include tiny human figures at the base for scale. Harsh desert light on bleached sandstone.",
+      "refs": ["naqsh_e_rostam", "naqsh_e_rostam_detail"]
+    },
+    {
+      "index": 12, "name": "crisis_collapse", "timestamp": "20:00",
+      "chapter": "Part IV",
+      "prompt": "A composite image of the Third Century Crisis. Centre: a Roman soldier in 3rd-century transitional equipment (mail shirt, oval shield, spatha) biting a coin to test it — the silver flakes away to reveal base metal beneath. The coins scattered around him are debased antoniniani: thin, poorly struck, copper-coloured with a thin wash of silver mostly worn off, the emperor's portrait barely visible beneath a radiate crown. The coin-motif thread beat 2: these are visibly degraded from the gleaming denarii of image 4. Background elements: empty wooden market stalls (tabernae, NOT medieval booths), agri deserti (abandoned farmland), distant funeral pyres. The palette is muted, ashen — the golden warmth of Part I has drained away.",
+      "refs": ["coin_debasement_chart", "roman_denarii_series"]
+    },
+    {
+      "index": 13, "name": "aurelian_walls_rising", "timestamp": "22:00",
+      "chapter": "Part IV",
+      "prompt": "The Aurelian Walls under construction. CIVILIANS — men, women, even children — haul bricks and mortar, because no soldiers can be spared. The walls are BRICK-FACED CONCRETE (opus testaceum), reddish-brown, NOT quarried stone blocks. They stand 6 metres tall so far, with square towers at regular intervals. The construction incorporates existing structures — an aqueduct absorbed into the circuit, a private building now part of the fortification. Through gaps in the unfinished wall, Rome is visible behind: still a great metropolis but showing signs of 3rd-century strain. That Rome should need walls after six centuries without them is itself the visual statement: the Pax Romana is over.",
+      "refs": ["aurelian_walls"]
+    },
+    {
+      "index": 14, "name": "diocletian_accession", "timestamp": "24:00",
+      "chapter": "Part V",
+      "prompt": "A dry, hilly slope outside Nicomedia (northwestern Anatolia: Mediterranean scrub, rocky terrain). Soldiers of the army of the East salute their new emperor. They wear LATE 3RD-CENTURY TRANSITIONAL EQUIPMENT: a mix of ridge helmets (Intercisa type — two iron halves joined by a central ridge) and older Gallic-type helmets, mail shirts to mid-thigh, oval shields with painted unit insignia, spathae on left hips, military belts with elaborate strap-end fittings, bracae (trousers) with leg wrappings. Diocles — soon to be Diocletian — stands above them, a purple paludamentum (military cloak) being draped over his shoulders. The purple is dark reddish-purple (Tyrian murex), NOT bright violet. His sword is drawn and bloodied. At his feet: the body of Aper, the Praetorian Prefect, in high-quality military dress.",
+      "refs": ["cs_diocletian", "deurne_ridge_helmet"]
+    },
+    {
+      "index": 15, "name": "tetrarchs_persecution", "timestamp": "26:00",
+      "chapter": "Part V",
+      "prompt": "A split composition. LEFT HALF: the Porphyry Tetrarchs sculpture as it actually appears — EMBEDDED IN THE CORNER OF A BUILDING (St. Mark's, Venice), NOT freestanding. Four figures in two embracing pairs, carved from deep purple-red porphyry stone. Round stylised identical faces, pilleus pannonicus (flat military caps), cuirasses, eagle-headed sword hilts. One figure is missing part of its foot. RIGHT HALF: the great church of Nicomedia being demolished — a substantial PRE-CONSTANTINIAN BASILICA (rectangular hall with tiled roof, NO dome, NO bell tower). Praetorian Guard soldiers with axes and tools systematically level it. The church is close enough to see from Diocletian's palace, visible in the background. In the foreground, Lactantius watches — a middle-aged civilian in a plain tunic and cloak, NOT in ecclesiastical vestments.",
+      "refs": ["cs_diocletian", "porphyry_tetrarchs"]
+    },
+    {
+      "index": 16, "name": "split_palace_cabbages", "timestamp": "28:30",
+      "chapter": "Part V",
+      "prompt": "Diocletian's Palace at Split on the Dalmatian coast, afternoon sunlight. The palace is WHITE LIMESTONE (NOT marble), built on a military-camp grid plan. The peristyle courtyard: the distinctive 'Syrian pediment' arch breaking into the triangular pediment above the mausoleum entrance, Corinthian columns, Egyptian granite sphinxes. Massive walls rise 20+ metres above the blue Adriatic visible beyond. The palace is PRISTINE — newly built (305-311 AD), not the modified medieval structure of today. In the peristyle, the retired emperor Diocletian tends a row of cabbages with wry contentment. He wears a plain tunic and dalmatic — the armour put away forever. The tone is the story's only moment of humour: 'If you could see the cabbages raised by our own hands at Salonae, you would never judge that a temptation.'",
+      "refs": ["cs_diocletian", "split_palace", "split_peristyle"]
+    },
+    {
+      "index": 17, "name": "milvian_bridge_battle", "timestamp": "30:00",
+      "chapter": "Part VI",
+      "prompt": "The Battle of the Milvian Bridge, October 312 AD. Autumnal golden light. TWO BRIDGES span the wide, muddy-brown Tiber: the permanent stone Pons Milvius (multi-arched, travertine-faced) in the background, and a TEMPORARY PONTOON/BOAT BRIDGE collapsing in the foreground — Maxentius's troops falling into the river, weighed down by armour. Constantine's soldiers bear the CHI-RHO MONOGRAM (the superimposed Greek letters X and P) PAINTED ON THEIR SHIELDS — NOT Latin crosses, NOT replacing existing unit patterns but ADDED to them. Each unit retains its own painted oval/round shield design. The soldiers wear LATE ROMAN equipment: ridge helmets, mail shirts, spathae. Constantine is visible on horseback, commanding. The stone bridge stands solidly behind the chaos — it will still be standing in 2026.",
+      "refs": ["cs_constantine", "milvian_bridge", "deurne_ridge_helmet"]
+    },
+    {
+      "index": 18, "name": "council_of_nicaea", "timestamp": "32:00",
+      "chapter": "Part VI",
+      "prompt": "A grand hall in the IMPERIAL PALACE at Nicaea — NOT a church, there is NO altar. Marble-clad walls, coffered or timber-beamed ceiling, mosaic and marble floor, large windows. Approximately 300 bishops fill the hall, the vast majority from eastern provinces. The bishops wear SIMPLE WHITE TUNICS (alba), some with a pallium (white woolen band draped over the shoulders). There are absolutely NO MITRES, NO CHASUBLES, NO COPES, NO CROZIERS, NO PASTORAL STAFFS — these all develop centuries later. The bishops are predominantly eastern in appearance. At the centre: Constantine on a LOW GOLDEN SEAT (sella curulis type), deliberately SET LOWER than the bishops' chairs — a calculated display of deference. He is magnificently dressed in purple, diadem, and jewels while surrounded by simply dressed churchmen. The bishops turn toward him. The power dynamic is the image: the fusion of church and state, not abstract theology.",
+      "refs": ["cs_constantine"]
+    },
+    {
+      "index": 19, "name": "constantinople_founding", "timestamp": "34:30",
+      "chapter": "Part VI",
+      "prompt": "Constantinople in 330 AD — a city under construction. Constantine's walls (a smaller circuit than the later Theodosian Walls, which do NOT exist yet) enclose a rapidly growing city. The porphyry column in the Forum of Constantine is topped with a statue of Constantine depicted as APOLLO/SOL INVICTUS — a radiate crown (sun rays from the head), holding a globe and a spear. This is PAGAN/SYNCRETIC imagery, NOT Christian. The Hippodrome (expanded from Septimius Severus's structure) is visible. The first Hagia Sophia is a simple TIMBER-ROOFED BASILICA, NOT the famous domed structure (that is Justinian's, 537 AD). Active construction cranes and scaffolding everywhere. The Golden Horn and Bosporus with the Asian shore across the water. Maritime silver-reflected light. PLUNDERED STATUARY from across the ancient world adorns the colonnades — an eclectic museum city being born.",
+      "refs": ["cs_constantine", "constantinople_reconstruction", "hippodrome"]
+    },
+    {
+      "index": 20, "name": "huns_steppe", "timestamp": "36:00",
+      "chapter": "Part VII",
+      "prompt": "Hunnic horsemen at full gallop across steppe grassland, a dust cloud billowing behind them. They are BEARDLESS — their cheeks bear deep linear scars from iron scoring in infancy (to prevent beard growth; NOT decorative scarification or tattoos). They are squat, powerful, with broad faces. Their COMPOSITE BOWS are asymmetric reflex bows approximately 55 inches long, with distinctive bone/antler siyah reinforcements at the tips (NOT simple longbows). Their horses are STEPPE PONIES: small (13-14 hands), stocky, shaggy-maned — NOT tall warhorses. Wooden saddles with raised pommel and cantle. NO STIRRUPS (debated for this period, safer to omit). Clothing: leather and fur, trousers, boots. The emphasis is speed, mobility, terrifying mounted archery. Avoid Mongol imagery or ethnic caricature — these are a distinct Central Asian people.",
+      "refs": ["composite_bow"]
+    },
+    {
+      "index": 21, "name": "lupicinus_banquet", "timestamp": "38:30",
+      "chapter": "Part VII",
+      "prompt": "Interior of a Roman banquet hall at Marcianople (a provincial city). The Roman commander Lupicinus reclines on a triclinium couch, flushed and drowsy with wine, amid noisy entertainments — musicians, servants carrying dishes. Roman dining furniture: triclinium couches arranged in a U, oil lamps in bronze candelabra, glass and silver wine cups. On the floor near the entrance: the bodies of Gothic bodyguards, killed on Lupicinus's orders. Standing alert amid the decadence: Fritigern, on his feet, hand on his sword hilt, eyes sharp. He wears Roman-influenced dress — good tunic, cloak with Gothic fibula — and radiates contained fury and calculation. The contrast between Roman drunken treachery and Gothic dangerous alertness in a single frame. This is the moment diplomacy dies and war becomes inevitable.",
+      "refs": ["cs_fritigern"]
+    },
+    {
+      "index": 22, "name": "danube_crossing_refugees", "timestamp": "41:00",
+      "chapter": "Part VII",
+      "prompt": "Gothic refugees crossing the Danube on Roman military pontoon bridges (boats or inflated animal skins supporting a timber roadway). The Goths are ARIAN CHRISTIANS, literate, with centuries of Roman contact. They wear TUNICS, TROUSERS, CLOAKS, AND LEATHER SHOES — NOT fur-clad primitives. Women in long dresses with Gothic-style paired-brooch fibulae. Children in smaller versions of adult clothing. Four-wheeled ox carts with wooden wheels (NOT covered Conestoga wagons). Small short-horned cattle. Pottery, textiles, bundled metalwork — people with material culture. On the Roman bank: sentries in 370s equipment (ridge helmets, mail, oval shields) weigh grain on steelyard balances with theatrical indifference. A hint of the horror: dog meat being offered, children being separated. IMPORTANT: compose the Danube at the SAME ANGLE AND HORIZON as image 6 (Marcus's plague camp) — summer refugees where winter soldiers once stood, the same river 200 years later.",
+      "refs": ["cs_fritigern", "gothic_eagle_fibula", "deurne_ridge_helmet"]
+    },
+    {
+      "index": 23, "name": "adrianople_rout", "timestamp": "43:30",
+      "chapter": "Part VII",
+      "prompt": "The Battle of Adrianople, August 9, 378 AD. Blazing summer sun in Thrace — harsh, merciless light, thick dust. The Roman comitatenses are shown with HISTORICALLY CORRECT late Roman equipment that the narration explicitly describes: SPATHAE (long slashing swords, NOT short gladii), ROUND OR OVAL SHIELDS with painted unit insignia (NOT rectangular scuta), RIDGE HELMETS riveted from iron plates (NOT Imperial Gallic, NOT segmentata helmets — those are 200+ years out of date). Shorter mail shirts. The key image: infantry compressed so tightly they CANNOT DRAW THEIR SWORDS — a suffocating mass of bodies, shields pressed together, arms pinned. Gothic, Alan, and Hunnic CAVALRY strike both flanks simultaneously: Gothic horsemen with spears, Alan steppe cavalry with composite bows, Hunnic allies. Dust blots out the sky. Valens is identifiable by his purple cloak and diadem but lost in the press — an emperor swallowed by catastrophe.",
+      "refs": ["cs_fritigern", "deurne_ridge_helmet"]
+    },
+    {
+      "index": 24, "name": "valens_burning_hovel", "timestamp": "46:00",
+      "chapter": "Part VII",
+      "prompt": "Night. A peasant farmhouse in Thrace — a simple one-room stone-and-timber structure — is fully engulfed in flames. Through the collapsing doorway, the silhouette of a man in imperial armour: a purple cloak, the glint of a jeweled diadem visible against the fire. Gothic warriors with torches stand outside, watching the blaze. The devastating visual irony is the entire point: the emperor of the eastern Roman world — master of half the civilised earth — dying in a peasant's hut, surrounded by enemies his own government created. The composition emphasises the pathetic scale: a tiny building, an immense historical consequence. 'An emperor, burning to death in a hovel.'",
+      "refs": []
+    },
+    {
+      "index": 25, "name": "porta_salaria_breach", "timestamp": "48:00",
+      "chapter": "Part VIII",
+      "prompt": "The Porta Salaria at night, August 24, 410 AD. The double-arched gate — flanked by semicircular towers, part of the Aurelian Walls (brick-faced concrete, 6-8 metres tall) — has been thrown open FROM THE INSIDE by 300 Gothic youths who entered Rome disguised as slaves and killed the guards at a prearranged signal. Through the open gate, Visigoths enter the city. They are SUBSTANTIALLY ROMANIZED after 34 years inside the Empire: late Roman military equipment (mail shirts, ridge helmets, spathae) with Germanic elements (longer hair, Germanic-style fibulae, gold torcs and arm rings for officers). They are NOT fur-clad barbarian stereotypes. Alaric is among them — a former Roman military commander, bearing of an officer. Behind the walls, the Gardens of Sallust burn furiously — fuliginous smoke rises against the August night sky. Hot, dry, fire spreads easily.",
+      "refs": ["cs_alaric", "aurelian_walls", "deurne_ridge_helmet", "gothic_eagle_fibula"]
+    },
+    {
+      "index": 26, "name": "forum_fire_melted_coins", "timestamp": "50:30",
+      "chapter": "Part VIII",
+      "prompt": "The Basilica Aemilia in the Roman Forum ablaze. A colonnaded Republican-era hall with its wooden roof timbers fully engulfed. The fire is catastrophically intense — hot enough to melt bronze (1,083°C). Bronze coins are melting into the marble pavement, liquid metal spreading into the cracks between stones. The marble itself glows and cracks from the heat. The coins are small late Roman bronzes (AE3/AE4, ~15-20mm, NOT large sestertii). Forum columns are silhouetted black against the orange-red conflagration. COIN-MOTIF THREAD BEAT 3: gleaming denarii in trade (image 4) → debased coins bitten by a soldier (image 12) → coins melting into stone (here). THE COLD-OPEN PAYOFF: the forensic evidence of image 1 is being created in this moment. We have come full circle.",
+      "refs": ["basilica_aemilia_ruins", "basilica_aemilia_coin"]
+    },
+    {
+      "index": 27, "name": "vandal_sack_menorah", "timestamp": "53:00",
+      "chapter": "Part VIII",
+      "prompt": "Vandals carrying the sacred treasures of Jerusalem to their ships at the mouth of the Tiber. Centre: the seven-branched golden menorah — matching the design on the Arch of Titus relief: approximately 1.5 metres tall with a TWO-TIERED OCTAGONAL BASE (NOT the tripod base of later depictions). The Table of the Showbread and silver trumpets are also visible being carried. In the background: gilded bronze tiles are being systematically stripped from the roof of the Temple of Jupiter Optimus Maximus on the Capitoline. The ships at dock are ROMAN-STYLE MERCHANTMEN with SQUARE sails (NOT lateen sails, NOT Viking longships). The Vandals look like WEALTHY NORTH AFRICAN ROMANS as much as Germanic warriors — after 26 years in Africa, they have absorbed Roman material culture. Genseric oversees: old, limping, richly dressed, coldly methodical. Fourteen days of systematic spoliation.",
+      "refs": ["arch_titus_menorah"]
+    },
+    {
+      "index": 28, "name": "romulus_augustulus_abdication", "timestamp": "56:00",
+      "chapter": "Part IX",
+      "prompt": "A senate chamber in RAVENNA (NOT Rome) — smaller and less grand than the Roman Curia. Late Roman/early Byzantine brick construction, possibly with mosaic decoration in the Ravennate style. A BOY of approximately 15 stands before a handful of senators, removing the imperial diadem from his head. The regalia lies on a cushion before him: purple paludamentum, ornamenta palatii. Everything is comically OVERSIZED on his slight frame — the purple trails on the ground, the diadem barely stayed on, the campagi belong to a larger man. His face is bewildered, 'fainthearted.' A few senators watch with weary formality. Odoacer may be visible at the edge of frame — a Germanic chieftain in late Roman military dress (not a steppe warrior). The atmosphere is deliberately ANTICLIMACTIC, BUREAUCRATIC, QUIET. Not a dramatic scene but an administrative formality. The Western Roman Empire ends with a whimper.",
+      "refs": []
+    },
+    {
+      "index": 29, "name": "campo_vaccino", "timestamp": "58:00",
+      "chapter": "Part IX",
+      "prompt": "The Roman Forum as the Campo Vaccino — a cattle pasture. The ground level has risen METRES above the Roman pavement due to centuries of accumulated debris. Columns and arches are HALF-BURIED in earth. Lime kilns (simple stone-and-brick furnaces, smoky and crude) consume ancient marble to produce quicklime. Livestock graze among toppled columns. A farmer tends vegetables in the shadow of a triumphal arch. A medieval church has been built INTO a converted Roman temple (San Lorenzo in Miranda in the Temple of Antoninus and Faustina). The palette has shifted entirely: no golden warmth remains. Grey, earthy, rural. A painting-like quality evoking Claude Lorrain or Gaspar van Wittel's actual depictions of this scene.",
+      "refs": ["campo_vaccino_lorrain", "panini_forum"]
+    },
+    {
+      "index": 30, "name": "collapse_of_knowledge", "timestamp": "60:00",
+      "chapter": "Part IX",
+      "prompt": "A dim, cramped scriptorium in early medieval Britain or Gaul. A monk in a simple woolen robe sits at a rough wooden desk, copying a tattered Roman manuscript he cannot fully read — his letters are half-formed, uncertain, a crude approximation of the elegant Roman script before him. A single small window admits grey light. On the desk beside the manuscript: a CRUDE HANDMADE POT (uneven, rough) next to a FRAGMENT OF FINE ROMAN SAMIAN WARE pottery (smooth, red-glazed, stamped with a maker's mark). The visual juxtaposition of before and after in a single frame. Through the narrow window: a thatched roof where Roman tiles once were. The room is small, dark, intimate — a stark contrast to the grand panoramas. 'Somewhere in Britain, the last man who knew how to throw a pot on a wheel died, and the knowledge died with him.'",
+      "refs": ["syriac_sinaiticus"]
+    },
+    {
+      "index": 31, "name": "hagia_sophia_light", "timestamp": "62:00",
+      "chapter": "Part IX",
+      "prompt": "The interior of Hagia Sophia — Justinian's building, completed 537 AD. The pendentive dome soars 55 metres above the nave, light flooding through 40 arched windows arranged in a ring at the dome's base. Gold-glass mosaics on the semi-domes (primarily NON-FIGURAL at this early period — the great figural mosaics come from later restorations after iconoclasm). Marble columns in verde antico and porphyry. The marble floor. The largest enclosed interior space in the world — the visual statement that the Eastern Empire not only endured but surpassed what Rome had built. IMPORTANT: show NO Islamic calligraphy medallions, NO mihrab — these are Ottoman additions from a millennium later. Show 6th-century Byzantine Christian decoration. The Theodosian Walls (triple fortification, built 408-413) may be glimpsed through a window or in a framing device.",
+      "refs": ["hagia_sophia_interior", "theodosian_walls"]
+    },
+    {
+      "index": 32, "name": "forum_dawn_palimpsest", "timestamp": "64:00",
+      "chapter": "Part IX",
+      "prompt": "The Roman Forum at DAWN — NOT dusk (that was image 0). This is the bookend: twilight opened the story, morning closes it. The Forum's ruins are visible but golden morning light floods through: new growth on old stones, grass and wildflowers among the columns. Layered persistence is the visual thesis: Roman foundations, medieval church adaptations built into ancient temples, Renaissance additions visible. The Arch of Titus still stands, catching the first light. A place of layered civilisations — which IS, literally, a palimpsest. Roman text beneath medieval overwriting beneath modern life. The mood is hope after devastation: the long night has passed. 'Every civilisation leaves its imprint on those that follow — as letters on a palimpsest, never fully erased.' The fifth state of the Forum: not zenith, not fire, not pasture, but dawn.",
+      "refs": ["forum_today_sunset", "palimpsest_archimedes", "forum_sorrell"]
+    }
+  ]
+}
