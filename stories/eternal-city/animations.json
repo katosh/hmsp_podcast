@@ -1,0 +1,116 @@
+[
+  {
+    "image_file": "00_title_twilight_forum.png",
+    "tier": 1,
+    "loopable": true,
+    "motion_prompt": "Static camera. The last amber sunlight shifts imperceptibly, long shadows creeping across the polished marble pavement. A thin veil of wood-smoke drifts from a distant brazier. Gilded bronze roof fittings catch the fading light and glint. The sky deepens very slowly from amber toward purple. No camera movement. The motion is only light and atmosphere — twilight falling on a world that does not yet know it will end."
+  },
+  {
+    "image_file": "03_pantheon_interior_light.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "The shaft of sunlight from the oculus moves almost imperceptibly across the coffered ceiling — a sundial marking the hours of empire. Dust motes swirl slowly through the beam, each catching the light like tiny gold sparks. The gilt-bronze rosettes in the coffers glint as the angle of light shifts. On the marble floor, the bright disc of sunlight creeps laterally. The camera holds steady — only the light moves, patient and cosmic."
+  },
+  {
+    "image_file": "05_marcus_meditations_tent.png",
+    "tier": 3,
+    "loopable": true,
+    "motion_prompt": "Static camera. Near-stillness. The oil lamp flame wavers gently, causing warm shadows to shift across Marcus's careworn face and the leather tent walls. The brazier coals pulse faintly orange. Through the tent flap, snowflakes drift in the darkness beyond. His breath is faintly visible in the cold air. No camera movement. The motion is only flickering light and drifting snow — intimate and meditative."
+  },
+  {
+    "image_file": "07_marcus_deathbed_vindobona.png",
+    "tier": 1,
+    "loopable": false,
+    "motion_prompt": "The oil lamp gutters and dims, shadows swelling across the stone walls. Marcus's chest rises and falls with shallow, laboured breathing — each breath slightly weaker than the last. The centurion leans closer, straining to hear. Through the narrow window behind the bed, dawn light slowly intensifies — warm gold creeping across the sill while the room remains in shadow. The contrast between rising sun and fading life is the entire motion. Unhurried, intimate, inevitable."
+  },
+  {
+    "image_file": "08_commodus_ostrich_threat.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "Commodus walks slowly toward the camera and the senators, his bloodied gladius raised, the severed ostrich head swinging from his other hand. His grin is fixed, manic. Sand puffs beneath his bare feet. In the foreground, senators flinch and recoil — one turns his face away, another grips the marble seat. The velarium canvas ripples overhead. Blood drips from the gladius tip. The approach is deliberate, predatory — a slow-motion threat."
+  },
+  {
+    "image_file": "10_commodus_assassination.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "Steam drifts slowly through the bath chamber, curling around the marble columns. Multiple oil lamps flicker, casting shifting warm pools of light on the wet marble surfaces. The spilled wine from the overturned cup spreads slowly across the floor, catching lamplight. Commodus slumps motionless, grey-faced. In the doorway, Narcissus's massive silhouette is still — only his breathing visible in the rise and fall of his chest. Water drips from a pipe. The tension is in the stillness before violence."
+  },
+  {
+    "image_file": "16_split_palace_cabbages.png",
+    "tier": 3,
+    "loopable": true,
+    "motion_prompt": "Static camera. Warm Mediterranean afternoon light. A gentle Adriatic breeze stirs the cabbage leaves in the garden and ruffles Diocletian's plain tunic. Beyond the peristyle columns, sunlight sparkles on the blue sea — glints of silver-white shifting on the water surface. The limestone walls glow warm in the sun. Faint shadows of clouds drift across the courtyard. No camera movement. Peaceful, warm, the contentment of a man who has put down power."
+  },
+  {
+    "image_file": "19_constantinople_founding.png",
+    "tier": 3,
+    "loopable": false,
+    "motion_prompt": "Maritime light plays across the water of the Bosporus and Golden Horn — silver reflections shifting and rippling. Construction cranes turn slowly on the skyline. Banners and pennants snap in the sea breeze. Smoke drifts from construction fires. The statue atop the porphyry column catches the sun. Ships in the harbour rock gently at anchor, their masts swaying. The motion is a city being born — busy, wind-swept, luminous with maritime light."
+  },
+  {
+    "image_file": "20_huns_steppe.png",
+    "tier": 3,
+    "loopable": false,
+    "motion_prompt": "The Hunnic riders gallop at full speed across the grassland. Hooves pound the dry steppe, kicking up a billowing dust cloud that trails behind them. Shaggy-maned ponies stretch and surge. Longer grass and sparse scrub blur past in the foreground. The riders' cloaks and loose hair stream behind them. The motion is pure velocity — the terrifying speed of steppe cavalry."
+  },
+  {
+    "image_file": "21_lupicinus_banquet.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "Oil lamps in bronze candelabra flicker, casting shifting warm light across the banquet scene. Wine catches the lamplight in glass cups. Lupicinus on the triclinium is heavy-lidded, swaying slightly with drink. Fritigern stands rigid, alert, his hand resting on his sword hilt — only his eyes move, scanning the room. Smoke from the lamps drifts upward. The tension between drunken Roman indifference and Gothic coiled alertness — expressed through the contrast of loose and rigid posture."
+  },
+  {
+    "image_file": "22_danube_crossing_refugees.png",
+    "tier": 3,
+    "loopable": false,
+    "motion_prompt": "The Danube flows steadily beneath the pontoon bridges — brown-grey water lapping against the boats. Gothic families shuffle forward across the creaking timber planking, carrying bundled possessions. Ox carts roll slowly, wheels grinding on wood. On the Roman bank, a sentry shifts his weight, indifferent. The river wind catches cloaks and hair. The motion is the exhausted trudge of displacement — thousands of people crossing from one world into another."
+  },
+  {
+    "image_file": "24_valens_burning_hovel.png",
+    "tier": 1,
+    "loopable": false,
+    "motion_prompt": "A burning farmhouse at night. Nobody moves — all figures are frozen in place, watching. The FIRE is the only motion: flames lick upward through the timber roof, orange and yellow tongues dancing against the black sky. Sparks spiral upward in the thermal column. Embers drift and float. The fire pulses and breathes — brightening, dimming, surging. Through the doorway a dark silhouette is STATIONARY, unmoving, trapped. The Gothic warriors outside are STILL as statues, torchlight flickering across their motionless faces. Only fire and embers move. Slow, hypnotic, devastating."
+  },
+  {
+    "image_file": "25_porta_salaria_breach.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "Torchlight flickers across the brick-faced Aurelian Walls and the open Porta Salaria as Visigothic warriors stream through the gate. Flames from the burning Gardens of Sallust behind the walls throw shifting orange-red light and boiling smoke into the August night sky. Alaric's cloak catches the wind. The warriors' mail shirts and eagle fibulae glint as they pass torches. Shadows wheel and stretch across the gate towers. The motion is a relentless forward flow — an army pouring through a wound in the city's defences."
+  },
+  {
+    "image_file": "26_forum_fire_melted_coins.png",
+    "tier": 1,
+    "loopable": false,
+    "motion_prompt": "Ground-level camera locked on the marble pavement in the extreme foreground. Bronze coins on the stone glow orange-red, softening and deforming in the intense heat. The air above them shimmers with heat distortion. Behind and above — out of focus in the background — the colonnade is silhouetted black against a wall of orange-red fire. The fire flickers and pulses. Nothing falls from above. The focus is tight on the ground: heat shimmer, glowing coins, cracks in marble lit orange from within. Slow, forensic, intimate."
+  },
+  {
+    "image_file": "27_vandal_sack_menorah.png",
+    "tier": 2,
+    "loopable": false,
+    "motion_prompt": "A slow procession toward the ships. The golden menorah catches the light as it sways gently with the carriers' steps. Torchlight flickers across the faces of Vandal soldiers carrying plundered treasures. In the background, gilded bronze tiles are being levered off a temple roof — one slides free and falls with a glint. Ships rock gently at anchor, masts swaying. Genseric stands apart, still, overseeing — his cloak stirring in the harbour breeze. The motion is methodical, systematic — organised spoliation, not chaos."
+  },
+  {
+    "image_file": "29_campo_vaccino.png",
+    "tier": 3,
+    "loopable": true,
+    "motion_prompt": "Static camera. Thin grey smoke rises from the lime kilns, drifting across the ruined Forum. Cattle graze slowly among toppled columns, tails flicking. A farmer bends in his vegetable patch. The light is grey and flat — no golden warmth remains. Weeds sway in a light wind between half-buried arches. No camera movement. The motion is rural and pastoral — empire reduced to pasture, grandeur to subsistence."
+  },
+  {
+    "image_file": "30_collapse_of_knowledge.png",
+    "tier": 3,
+    "loopable": true,
+    "motion_prompt": "Static camera. The monk's quill scratches slowly across parchment — halting, uncertain strokes. The single oil lamp flickers, causing shadows to shift across the cramped scriptorium walls. Grey light from the small window shifts almost imperceptibly as a cloud passes. Dust motes hang in the dim light. The tattered Roman manuscript pages curl slightly. No camera movement. The motion is only lamplight and the slow, painstaking labour of imperfect copying."
+  },
+  {
+    "image_file": "31_hagia_sophia_light.png",
+    "tier": 2,
+    "loopable": true,
+    "motion_prompt": "Static camera. Light streams through the ring of arched windows at the dome's base, shifting slowly as if a cloud is passing outside. The gold-glass mosaic ripples and breathes — tesserae set at slightly different angles catch and release the light in a slow wave across the curved surface. Oil lamps on chains sway almost imperceptibly. Dust motes drift in the shafts of light. No camera movement. The dome appears to float, suspended from heaven. The motion is luminous, transcendent, breathing."
+  },
+  {
+    "image_file": "32_forum_dawn_palimpsest.png",
+    "tier": 1,
+    "loopable": true,
+    "motion_prompt": "Static camera. Golden morning light intensifies gradually — warm amber strengthening across the ancient stones. Long shadows shorten almost imperceptibly. Grass and small wildflowers among the columns sway in a faint breeze. No birds, no people, no animals. No camera movement. The only motion is the slow strengthening of light and the gentle movement of vegetation. Peaceful, quiet, luminous — dawn after a long night."
+  }
+]
