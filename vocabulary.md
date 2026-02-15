@@ -2,7 +2,7 @@
 
 A curated collection of rare and expressive English words for the discerning logophile.
 
-**Word Count:** 1,189 unique words across 31 categories (with collocations)
+**Word Count:** ~1,425 unique words across 38 categories (with collocations)
 
 ---
 
@@ -130,6 +130,7 @@ A curated collection of rare and expressive English words for the discerning log
 | **stoic** | enduring pain without complaint | *stoic acceptance* |
 | **dispassionate** | not influenced by emotion | *dispassionate analysis* |
 | **even-tempered** | not easily upset | *remained even-tempered* |
+| **equable** | calm and even-tempered; not easily disturbed | *equable temperament* |
 | **unruffled** | calm, not agitated | *unruffled by criticism* |
 | **self-possessed** | calm and confident | *remarkably self-possessed* |
 
@@ -267,6 +268,41 @@ A curated collection of rare and expressive English words for the discerning log
 > *Obsequious* behavior usually points upward in a hierarchy.
 > *Unctuous* adds a note of insincerity; *sycophantic* implies self-interest.
 
+### Servility (Agent Nouns)
+
+*The flatterers and followers themselves.*
+
+| Word | Definition |
+|------|------------|
+| **toady** | a person who flatters servilely to gain advantage |
+| **lickspittle** | a contemptible flatterer |
+| **lackey** | a servile follower or henchman |
+| **minion** | a servile dependent or follower |
+| **apparatchik** | a blindly devoted functionary |
+| **oleaginous** | excessively oily and ingratiating |
+| **fulsome** | excessively flattering to the point of insincerity |
+
+> *Toady* is the most common; *lickspittle* is the most contemptuous.
+> *Fulsome* is frequently misused to mean "full" or "abundant" — it actually implies nauseating excess.
+> *Oleaginous* literally means "oily" — it evokes the physical sensation of slimy flattery.
+
+### Systems of Social Organization
+
+*The principles by which power is allocated.*
+
+| Word | Definition |
+|------|------------|
+| **meritocratic** | based on talent and effort rather than privilege |
+| **egalitarian** | believing in equal rights and opportunities for all |
+| **plutocratic** | governed by or serving the wealthy |
+| **oligarchic** | governed by a small, powerful group |
+| **nepotistic** | favoring relatives, especially in appointments |
+| **kakistocracy** | government by the worst or least qualified |
+| **technocratic** | governed by technical experts rather than elected officials |
+
+> *Kakistocracy* (from Greek *kakistos*, "worst") — a word for our times.
+> *Meritocratic* sounds neutral but is often contested: who defines merit?
+
 ---
 
 ## 6. Completion, Decay, and Scale
@@ -392,8 +428,10 @@ A curated collection of rare and expressive English words for the discerning log
 | **frumpy** | unattractive and old-fashioned |
 | **unkempt** | untidy, disheveled |
 | **slovenly** | messy and careless |
+| **austere** | severe in manner or appearance; plain and unadorned |
 
 > *Pulchritudinous* is often used playfully because it sounds ugly.
+> *Austere* bridges personality and aesthetics: an austere person, an austere room.
 > *Meretricious* implies false attractiveness; *tawdry* implies cheapness.
 
 ---
@@ -647,9 +685,24 @@ A curated collection of rare and expressive English words for the discerning log
 | **circumlocution** | using many words where fewer would do |
 | **periphrasis** | roundabout way of speaking |
 | **pleonasm** | using more words than necessary |
+| **diatribe** | a forceful and bitter verbal attack |
+| **invective** | insulting or abusive language directed against someone |
+| **harangue** | a lengthy, aggressive speech; a tirade |
+| **polemic** | a strong written or spoken attack on a position |
+
+### Precision and Craft
+
+| Word | Definition |
+|------|------------|
+| **repartee** | quick, witty conversation or reply |
+| **trenchant** | vigorous and incisive in expression |
+| **lapidary** | elegant and concise, as if engraved on stone |
+| **limn** | depict or describe vividly in painting or words |
+| **adduce** | cite as evidence or proof in argument |
 
 > *Laconic* is economical; *taciturn* is temperamentally quiet; *reticent* is reluctant to speak.
 > *Glib* suggests shallow fluency; *eloquent* suggests moving persuasion.
+> *Trenchant* cuts deep; *lapidary* is polished stone; *limn* paints with words.
 
 ---
 
@@ -709,6 +762,7 @@ A curated collection of rare and expressive English words for the discerning log
 | **denounce** | publicly declare to be wrong |
 | **animadvert** | pass criticism or censure |
 | **objurgate** | rebuke severely |
+| **impugn** | dispute the truth, validity, or honesty of |
 
 ### Mitigating & Lessening
 | Word | Definition |
@@ -1723,9 +1777,292 @@ A curated collection of rare and expressive English words for the discerning log
 | **comeuppance** | a punishment or fate that someone deserves |
 | **depredation** | an act of attacking or plundering |
 
+### Useful in Criticism and Analysis
+
+| Word | Definition |
+|------|------------|
+| **anodyne** | not likely to provoke; inoffensive; bland |
+| **salient** | most noticeable or important; prominent |
+| **febrile** | feverish; having nervous excitement or energy |
+| **sclerotic** | rigid and unresponsive; failing to adapt |
+| **atavistic** | reverting to something ancient or ancestral |
+| **risible** | relating to laughter; laughable, ludicrous |
+| **invidious** | likely to arouse resentment; unfairly discriminating |
+| **nugatory** | having no purpose or value; useless |
+| **proffer** | present for acceptance; offer |
+| **inculcate** | instill an idea or habit by persistent instruction |
+| **conflate** | merge two distinct concepts, often erroneously |
+| **reify** | treat an abstraction as concrete reality |
+| **disabuse** | persuade someone that a belief is mistaken |
+| **obviate** | remove a need or difficulty; make unnecessary |
+| **brook** | tolerate or allow (usually negative: "brook no dissent") |
+| **hubris** | excessive pride or self-confidence that invites downfall |
+| **otiose** | serving no practical purpose; functionless; idle |
+| **supererogatory** | going beyond what is required or expected; superfluous |
+| **ersatz** | an inferior substitute; not real or genuine |
+| **peripatetic** | traveling from place to place; itinerant |
+| **bowdlerize** | to censor by removing passages considered vulgar |
+| **impecunious** | having little or no money; poor |
+| **eupeptic** | having good digestion; cheerful and optimistic |
+
+> *Anodyne* is the critic's knife — it makes blandness sound clinical.
+> *Conflate* and *reify* are indispensable in intellectual discourse.
+
 > *Palimpsest* literally means "scraped again"—medieval monks reused expensive parchment.
 > *Serendipity* was coined in 1754 from a Persian fairy tale.
 > *Quixotic* comes from Don Quixote; *Pyrrhic* from King Pyrrhus, whose victories cost him his army.
+
+---
+
+## 32. Pretension, Affectation, and Social Climbing
+
+*Social performance, inauthenticity of identity, and unearned airs.*
+
+### The Pretenders
+
+| Word | Definition |
+|------|------------|
+| **poseur** | one who affects attitudes or qualities to impress |
+| **parvenu** | newly rich person lacking established social graces |
+| **arriviste** | ambitious, often unscrupulous social climber |
+| **nouveau riche** | people who have recently acquired wealth (often derogatory) |
+| **popinjay** | a vain, conceited person given to self-display |
+| **coxcomb** | a vain, foolish man preoccupied with appearance |
+| **manqué** | having failed to become what one aspired to be |
+
+### Affectation and Pretense
+
+| Word | Definition |
+|------|------------|
+| **pretentious** | claiming undeserved importance or distinction |
+| **affected** | artificial and designed to impress |
+| **mannered** | having an exaggerated, artificial style |
+| **precious** | affectedly refined or delicate |
+| **histrionic** | overly theatrical or dramatic |
+| **vainglorious** | excessively proud; given to empty boasting |
+| **preciosity** | overrefinement in art, language, or manner |
+| **factitious** | artificially created; contrived |
+| **simulacrum** | a hollow imitation; a superficial likeness |
+| **rodomontade** | extravagant boasting or bragging |
+| **gasconade** | boastful, swaggering talk |
+| **bumptious** | crudely self-assertive; pushy and conceited |
+| **braggadocio** | boastful or arrogant behavior; empty bragging |
+
+> *Poseur* implies conscious fakery; *manqué* implies failed aspiration.
+> *Parvenu* emphasizes social origins; *arriviste* emphasizes ruthless ambition.
+> *Rodomontade* comes from Rodomonte, the boastful Saracen king in Italian romance.
+> See also: *ostentatious*, *meretricious* (§8); *grandiloquent*, *bombastic* (§14).
+
+---
+
+## 33. Urgency, Necessity, and Demand
+
+*Pressing circumstances and the imperative to act.*
+
+| Word | Definition |
+|------|------------|
+| **exigent** | pressing, demanding immediate action |
+| **exigency** | an urgent need or demand |
+| **imperative** | of vital importance; commanding |
+| **dire** | extremely serious or urgent |
+| **clamant** | pressing, urgent; demanding attention |
+| **parlous** | full of danger or uncertainty; perilous |
+| **fraught** | filled with anxiety or risk |
+| **exacting** | demanding great care, effort, or attention |
+| **straitened** | restricted; characterized by hardship |
+| **ineluctable** | unable to be avoided; inevitable |
+| **inexorable** | impossible to stop or prevent; unyielding |
+| **desideratum** | something needed or wanted (pl. *desiderata*) |
+| **compulsion** | an irresistible urge to act |
+
+> *Exigent* demands immediate response; *inexorable* cannot be stopped once in motion.
+> *Parlous* is archaic but alive in literary contexts: "parlous times."
+> *Desideratum* names what is missing; *exigency* names what is pressing.
+> See also: *imminent*, *impending* (§18); *peremptory* (§5).
+
+---
+
+## 34. Threat, Intimidation, and Menace
+
+*The vocabulary of danger, warning, and foreboding.*
+
+### Threatening Qualities
+
+| Word | Definition |
+|------|------------|
+| **minatory** | expressing or conveying a threat |
+| **baleful** | threatening harm; having a malevolent influence |
+| **baneful** | causing ruin or great distress; pernicious |
+| **fell** | fierce, cruel, terrible (literary) |
+| **forbidding** | unfriendly or threatening in appearance |
+| **lowering** | dark and threatening (of sky or expression) |
+| **inimical** | hostile; tending to obstruct or harm |
+| **Damoclean** | relating to imminent, ever-present danger |
+
+### Warnings and Curses
+
+| Word | Definition |
+|------|------------|
+| **admonitory** | serving as a warning |
+| **monitory** | giving or serving as a warning |
+| **premonitory** | warning of something about to happen |
+| **imprecation** | a spoken curse |
+| **malediction** | a curse; utterance of a curse |
+| **anathema** | something detested; a formal curse |
+| **execration** | an angry denunciation or curse |
+
+> *Minatory* is the threat itself; *admonitory* is the warning about it.
+> *Baleful* implies malevolent influence; *baneful* implies destructive effect.
+> *Fell* is rare but powerful — "one fell swoop" preserves its original force.
+> See also: *ominous*, *portentous* (§31); *sinister*, *malevolent* (§3).
+
+---
+
+## 35. Stubbornness and Intractability
+
+*Resistance to change, persuasion, or authority.*
+
+| Word | Definition |
+|------|------------|
+| **obstinate** | stubbornly refusing to change |
+| **obdurate** | stubbornly refusing to change opinion or course |
+| **intransigent** | unwilling to compromise or agree |
+| **intractable** | hard to control or deal with |
+| **recalcitrant** | obstinately uncooperative toward authority |
+| **refractory** | stubbornly resistant to authority or treatment |
+| **contumacious** | stubbornly disobedient to authority |
+| **froward** | willfully contrary; difficult to deal with (archaic) |
+| **mulish** | stubbornly resistant, like a mule |
+| **pigheaded** | stupidly obstinate |
+| **stiff-necked** | haughtily obstinate |
+| **adamant** | refusing to be persuaded |
+| **ossified** | rigid and fixed in attitude; ceased developing |
+| **procrustean** | enforcing uniformity without regard for individual differences |
+| **indurate** | hardened; made stubborn or callous |
+| **inveterate** | long-established and unlikely to change |
+| **incorrigible** | unable to be corrected or reformed |
+
+> *Obdurate* suggests hardness of heart; *intransigent* suggests refusal to negotiate.
+> *Recalcitrant* implies kicking back against authority; *refractory* implies resistance to treatment.
+> *Contumacious* is the legal/formal register; *mulish* is the earthy one.
+> Distinguish from positive determination: *tenacious*, *dogged*, *resolute* (§22).
+
+---
+
+## 36. Persuasion and Manipulation
+
+*How people influence others — from gentle coaxing to coercion.*
+
+### Soft Persuasion
+
+| Word | Definition |
+|------|------------|
+| **cajole** | persuade by sustained coaxing or flattery |
+| **wheedle** | employ endearments or flattery to persuade |
+| **coax** | gently and persistently persuade |
+| **inveigle** | persuade through deception or flattery |
+| **blandish** | coax with kind words or flattery |
+| **blandishments** | flattering words or actions used to persuade |
+| **suasion** | persuasion as opposed to force |
+| **prevail upon** | persuade or induce someone to act |
+
+### Firm Demand
+
+| Word | Definition |
+|------|------------|
+| **importune** | harass with persistent, pressing requests |
+| **adjure** | urge or request solemnly |
+| **exhort** | strongly encourage or urge |
+| **enjoin** | instruct or urge with authority |
+| **beseech** | implore urgently |
+
+### Coercion and Scheming
+
+| Word | Definition |
+|------|------------|
+| **coerce** | persuade by force or threats |
+| **browbeat** | intimidate someone into doing something |
+| **suborn** | bribe or induce to commit an unlawful act |
+| **co-opt** | divert for a different purpose; neutralize by absorbing |
+| **insinuate** | hint slyly; maneuver by subtle manipulation |
+| **machination** | a scheming plot to accomplish an end |
+| **stratagem** | a plan or scheme to outwit an opponent |
+| **gambit** | an opening move intended to gain advantage |
+
+> *Cajole* is warm; *wheedle* is cloying; *inveigle* is deceptive.
+> *Adjure* is solemn; *importune* is persistent; *browbeat* is aggressive.
+> *Co-opt* is particularly useful in political and cultural analysis.
+> See also: *chicanery*, *sophistry* (§11); *dissimulate* (§10).
+
+---
+
+## 37. Reputation and Standing
+
+*The vocabulary of public regard — earned, claimed, or lost.*
+
+| Word | Definition |
+|------|------------|
+| **repute** | the opinion generally held of someone |
+| **reputable** | held in high esteem |
+| **disreputable** | lacking respectability |
+| **renown** | the state of being widely acclaimed |
+| **renowned** | famous and celebrated |
+| **prestige** | widespread respect and admiration |
+| **prestigious** | inspiring respect and admiration |
+| **cachet** | a mark of distinction; fashionable exclusivity |
+| **notoriety** | fame for something bad |
+| **notorious** | famous for something bad |
+| **stature** | importance or reputation gained by achievement |
+| **eminence** | fame or recognized superiority |
+| **standing** | position or reputation within a group |
+
+> *Renown* is earned through achievement; *notoriety* is earned through scandal.
+> *Prestige* implies admiration; *cachet* implies fashionable exclusivity.
+> *Estimable* (§17) means "worthy of esteem" — not "able to be estimated."
+> See also: reputation damage vocabulary in §16.
+
+---
+
+## 38. Moral Complexity and Ethical Judgment
+
+*Words for ethical gray areas, difficult choices, and moral reasoning.*
+
+### Moral Frameworks
+
+| Word | Definition |
+|------|------------|
+| **expedient** | convenient and practical, though possibly improper |
+| **pragmatic** | dealing with things realistically rather than ideologically |
+| **utilitarian** | maximizing overall benefit; practical over attractive |
+| **realpolitik** | politics based on practical rather than moral considerations |
+| **Solomonic** | wise and judicious in resolving a difficult dilemma |
+| **Manichean** | viewing the world as starkly divided between good and evil |
+| **Faustian** | sacrificing moral integrity for power or knowledge |
+
+### Guilt, Blame, and Exoneration
+
+| Word | Definition |
+|------|------------|
+| **culpable** | deserving blame |
+| **complicit** | involved in wrongdoing, even passively |
+| **exculpate** | show or declare not guilty |
+| **exonerate** | absolve from blame or fault |
+| **extenuating** | partially excusing a fault or offense |
+| **venial** | (of a fault) slight and pardonable |
+| **qualm** | uneasy doubt about the rightness of an action |
+| **quandary** | state of perplexity about what to do |
+
+### Moral Compromise
+
+| Word | Definition |
+|------|------------|
+| **temporize** | delay or avoid deciding to gain time |
+| **trimmer** | one who changes positions to suit the moment |
+
+> *Venial* (pardonable) vs. *venal* (corrupt, §5) — easily confused, opposite in gravity.
+> *Faustian* implies a knowing sacrifice; *Pyrrhic* (§31) implies an unknowing cost.
+> *Expedient* is morally neutral; it becomes negative only when it replaces principle.
+> *Manichean* reduces complexity to binary; *Solomonic* navigates it wisely.
 
 ---
 
@@ -1821,6 +2158,30 @@ A curated collection of rare and expressive English words for the discerning log
 - **Copious** is plentiful; **meager** is scanty.
 - **Surfeit** is too much; **dearth** is too little.
 
+### Pretension & Identity
+- **Poseur** fakes it consciously; **manqué** failed to become it.
+- **Parvenu** has the money but not the manners; **arriviste** has the ambition but not the scruples.
+- **Affected** is the manner; **factitious** is the substance; **simulacrum** is the whole thing.
+
+### Urgency & Threat
+- **Exigent** demands action now; **inexorable** cannot be stopped.
+- **Minatory** threatens; **admonitory** warns; **premonitory** foreshadows.
+- **Baleful** implies malevolent influence; **baneful** implies destructive effect.
+- **Parlous** is literary peril; **dire** is plain-spoken crisis.
+
+### Stubbornness & Persuasion
+- **Obdurate** is hard-hearted; **intransigent** is uncompromising; **recalcitrant** kicks back.
+- **Cajole** is warm coaxing; **wheedle** is cloying flattery; **inveigle** is deceptive charm.
+- **Adjure** is solemn; **importune** is persistent; **browbeat** is aggressive.
+- **Contumacious** is the legal register; **mulish** is the barnyard register.
+
+### Reputation & Moral Judgment
+- **Renown** is earned by achievement; **notoriety** is earned by scandal.
+- **Prestige** implies admiration; **cachet** implies exclusivity.
+- **Venial** (pardonable) vs. **venal** (corrupt) — opposite in gravity.
+- **Faustian** implies a knowing sacrifice; **Pyrrhic** implies an unknowing cost.
+- **Manichean** reduces to binary; **Solomonic** navigates complexity.
+
 ---
 
 ## Collocations Reference
@@ -1849,6 +2210,19 @@ A curated collection of rare and expressive English words for the discerning log
 | wanton | *wanton destruction*, *wanton disregard* |
 | flagrant | *flagrant violation*, *flagrant disregard* |
 | abiding | *abiding interest*, *abiding faith* |
+| exigent | *exigent circumstances*, *exigent demands* |
+| minatory | *minatory glance*, *minatory tone* |
+| baleful | *baleful influence*, *baleful stare* |
+| obdurate | *obdurate refusal*, *remained obdurate* |
+| intransigent | *intransigent opposition*, *intransigent stance* |
+| recalcitrant | *recalcitrant child*, *recalcitrant debtor* |
+| cajole | *cajole into agreement*, *cajole and flatter* |
+| anodyne | *anodyne statement*, *anodyne pleasantries* |
+| trenchant | *trenchant criticism*, *trenchant analysis* |
+| lapidary | *lapidary prose*, *lapidary precision* |
+| invidious | *invidious comparison*, *invidious distinction* |
+| sclerotic | *sclerotic institution*, *sclerotic bureaucracy* |
+| parlous | *parlous state*, *parlous times* |
 
 ---
 
