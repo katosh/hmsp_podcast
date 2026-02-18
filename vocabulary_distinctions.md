@@ -66,8 +66,10 @@ All mean "make someone/something less intense," but they target different things
 | **soothe** | calm and comfort gently | the warmest, most *nurturing* term — soothe a baby, soothe nerves |
 | **salve** | apply a balm to wounded feelings | metaphor of *healing ointment* — salve one's conscience |
 | **temper** | moderate the excess of | implies *restraint from outside* — temper justice with mercy |
+| **propitiate** | win the favor of an angry superior or deity | *upward-directed, ritual* appeasement — you propitiate a god, an offended authority; implies submission and offering |
+| **ameliorate** | make a bad situation genuinely better | implies *real improvement* of the underlying condition, not just reduction of severity — you ameliorate living conditions |
 
-> You *appease* a bully, *placate* an angry friend, *mollify* a worried parent, *soothe* a child, *assuage* guilt, *salve* a conscience, *alleviate* poverty, *mitigate* risk, *palliate* pain, *temper* severity.
+> You *appease* a bully, *placate* an angry friend, *mollify* a worried parent, *soothe* a child, *assuage* guilt, *salve* a conscience, *alleviate* poverty, *mitigate* risk, *palliate* pain, *temper* severity, *propitiate* a deity, *ameliorate* conditions.
 >
 > **Usage trap:** Do not confuse *mitigate* (lessen severity) with *militate* (serve as a strong factor against). "Several factors *militate against* the proposal" ≠ "Several factors *mitigate* the proposal."
 
@@ -85,8 +87,10 @@ All mean "using few words," but the *quality* of that brevity differs.
 | **laconic** | using very few words habitually | *temperamental* preference for silence — the Spartan ideal |
 | **pithy** | concise AND forcefully meaningful | the *best* kind of brief — every word lands |
 | **curt** | rudely brief | the *worst* kind of brief — dismissive and impolite |
+| **taciturn** | habitually uncommunicative by temperament | not about a specific utterance but a *personality disposition* toward silence — the taciturn person simply has nothing they want to say |
+| **reticent** | reluctant to speak or reveal one's thoughts | implies *guarded* silence — the reticent person has things to say but chooses not to; widely misused as a synonym for "reluctant" in non-speech contexts |
 
-> A *concise* report, a *succinct* summary, a *terse* reply, a *laconic* cowboy, a *pithy* aphorism, a *curt* dismissal.
+> A *concise* report, a *succinct* summary, a *terse* reply, a *laconic* cowboy, a *pithy* aphorism, a *curt* dismissal. A *taciturn* man says little by nature; a *reticent* witness says little by choice.
 
 ---
 
@@ -104,8 +108,11 @@ All mean "using too many words," but the *nature* of the excess differs.
 | **voluble** | speaking fluently and at length | *positive* — implies eloquent abundance |
 | **bombastic** | high-sounding but empty | the words are impressive, the content is hollow |
 | **grandiloquent** | using pompous language | the speaker is *showing off* |
+| **turgid** | pompous and overblown; swollen with empty grandeur | the prose feels *bloated and waterlogged* — inflated past recognition; where bombastic is hollow, turgid is engorged |
+| **fustian** | pompous, pretentious speech made of cheap material | the *fabric metaphor* — fustian was coarse cloth passed off as finery; the speaker imitates a register they cannot sustain |
+| **sesquipedalian** | using unnecessarily long words | the most specific diagnosis — the problem is not volume (verbose) or pomposity (grandiloquent) but specifically *polysyllabic excess* |
 
-> *Loquacious* people talk a lot; *garrulous* people talk a lot about nothing; *voluble* people talk a lot and it's worth hearing.
+> *Loquacious* people talk a lot; *garrulous* people talk a lot about nothing; *voluble* people talk a lot and it's worth hearing. *Turgid* prose is bloated; *fustian* prose is cheap grandeur; *sesquipedalian* prose drowns in its own syllables.
 
 ---
 
@@ -124,9 +131,11 @@ All mean "won't change," but the *character* of resistance differs.
 | **dogged** | showing determination despite difficulty | *positive* — implies effort and stamina |
 | **mulish** | stubbornly resistant | earthy, informal — stupid stubbornness |
 | **pertinacious** | holding firmly, sometimes annoyingly | persistent like *tenacious* but with a hint of *obstinate* — the persistence grates |
+| **refractory** | stubbornly resistant to treatment or control | *medical/scientific* register — a refractory illness resists treatment, a refractory material resists heat; stubbornness as a physical property |
+| **contumacious** | stubbornly rebellious, willfully disobedient to authority | *legal/formal* register — contumacious defiance of a court order is contempt; the courtroom cousin of recalcitrant |
 | **intractable** | hard to control or deal with | applies to *problems* as well as people |
 
-> *Adamant* and *tenacious* can be virtues. *Obstinate* and *mulish* never are. *Pertinacious* sits in between — persistent but annoying. *Intransigent* is neutral — it depends whether the cause is good.
+> *Adamant* and *tenacious* can be virtues. *Obstinate* and *mulish* never are. *Pertinacious* sits in between — persistent but annoying. *Refractory* resists cure. *Contumacious* defies the court. *Intransigent* is neutral — it depends whether the cause is good.
 
 ---
 
@@ -143,8 +152,9 @@ All mean "stay away from," but the *reason* and *manner* differ.
 | **evade** | escape cleverly | implies *pursuit* — you evade taxes, questions, capture |
 | **elude** | escape by being hard to catch | subtler than evade — the meaning eluded me |
 | **circumvent** | find a way around an obstacle | implies *ingenuity* — you circumvent a rule, a blockade |
+| **abjure** | formally renounce or reject, especially under oath | stronger and more permanent than eschew — *ceremonial/legal* dimension; you abjure heresy, violence, a former allegiance |
 
-> You *eschew* on principle, *shun* socially, *abstain* from indulgence, *forgo* by choice, *evade* pursuers, *elude* by being elusive, *circumvent* by cleverness.
+> You *eschew* on principle, *shun* socially, *abstain* from indulgence, *forgo* by choice, *evade* pursuers, *elude* by being elusive, *circumvent* by cleverness, *abjure* by solemn oath.
 
 ---
 
@@ -246,6 +256,7 @@ All mean "not open," but the *reason for concealment* differs.
 | **stealthy** | cautious and secretive to avoid detection | about *method* — implies skill in hiding |
 | **cryptic** | hidden in meaning | *intellectual* — cryptic message, cryptic remark |
 | **latent** | existing but not yet visible | *dormant* — latent talent, latent disease |
+| **insidious** | proceeding in a subtle way with harmful effects | not just hidden but *actively corrosive* — an insidious influence works damage while appearing innocent |
 
 > A *clandestine* meeting is forbidden. A *covert* operation is strategic. A *surreptitious* glance is guilty. A *furtive* movement is nervous. A *latent* quality is dormant.
 
@@ -285,6 +296,7 @@ All describe cutting, hostile speech — but the *flavor* of the hostility diffe
 | **sardonic** | grimly mocking | implies *world-weariness* — the mocker has seen it all |
 | **vitriolic** | filled with bitter hatred | the most *toxic* — vitriol was the old word for sulfuric acid |
 | **trenchant** | vigorously effective and incisive | *not necessarily hostile* — can be admiringly sharp |
+| **invective** | abusive or venomous language directed against a person | the *substance itself* — sustained verbal attack as a mode of discourse; you *hurl* invective |
 
 > *Trenchant* criticism can be fair — it is the only word here that is not inherently hostile. In Sentence Equivalence, *trenchant* pairs with *incisive* as a neutral-positive answer, not with the negative words in this cluster. *Acerbic* criticism is sharp but composed. *Caustic* criticism burns. *Vitriolic* criticism poisons.
 
@@ -319,8 +331,9 @@ All mean "make more widespread," but *what* is being spread and *how* differ.
 | **proliferate** | increase rapidly in number | implies *uncontrolled multiplication* — weapons proliferate |
 | **pervade** | spread through every part of | implies *saturation* — fear pervades the city |
 | **permeate** | spread throughout, seep into | implies *penetration* — the smell permeated the room |
+| **inculcate** | instill an idea or habit by persistent instruction | ideas spread *into minds* rather than *across populations* — you disseminate a finding to a community; you inculcate a value into a child |
 
-> You *disseminate* knowledge, *propagate* a species, *promulgate* a law, note that problems *proliferate*, and observe that a mood *pervades* a place.
+> You *disseminate* knowledge, *propagate* a species, *promulgate* a law, note that problems *proliferate*, observe that a mood *pervades* a place, and *inculcate* values through repetition.
 
 ---
 
@@ -394,6 +407,7 @@ All mean "not genuine," but the *nature* of the falseness differs.
 | **apocryphal** | of doubtful authenticity | widely circulated but probably untrue — an apocryphal story |
 | **sophistic** | using clever but deliberately misleading reasoning | implies *intentional* misuse of logic — the arguer knows better (from the Sophists whom Plato attacked) |
 | **illusory** | based on or producing a false impression | *perceptual/cognitive* falseness — an illusory correlation, illusory sense of control |
+| **factitious** | artificially created, not spontaneous or natural | *manufactured to appear genuine* — factitious enthusiasm, factitious demand; subtler than fabricated because it need not involve outright deception |
 
 > A *specious* argument looks right but is not (the deception is in appearance). A *fallacious* argument has a structural flaw (the error is in logic). A *sophistic* argument is crafted to mislead (the fault is in intent). An *erroneous* conclusion is honest mistake. A *spurious* document is forged. A *fabricated* story is a lie. An *apocryphal* tale might be true. An *illusory* pattern exists only in the mind.
 
@@ -427,8 +441,10 @@ All mean "express high regard," but the *context* and *intensity* differ.
 | **venerate** | regard with deep reverence | implies *age* or *sanctity* — venerate ancestors, traditions |
 | **revere** | feel deep respect or admiration | similar to venerate but can apply to living people |
 | **lionize** | treat as a celebrity | implies *fashionable* admiration — often fleeting |
+| **panegyric** | a formal public speech of lavish praise | a deliberate *set-piece performance* of praise — often at a ceremony; implies rhetorical extravagance |
+| **encomium** | a formal written expression of high praise | cooler and more literary than panegyric — polished and essayistic; you *write* an encomium, you *deliver* a panegyric |
 
-> You *laud* an achievement. You *extol* a virtue. You *acclaim* a performance. You *eulogize* the dead. You *venerate* the ancient. You *revere* a mentor. You *lionize* a star.
+> You *laud* an achievement. You *extol* a virtue. You *acclaim* a performance. You *eulogize* the dead. You *venerate* the ancient. You *revere* a mentor. You *lionize* a star. A *panegyric* is warm and public; an *encomium* is polished and deliberate.
 
 ---
 
@@ -452,6 +468,419 @@ All mean "express high regard," but the *context* and *intensity* differ.
 > *Conceding* costs something. *Acknowledging* costs nothing. *Granting* is provisional. *Acceding* is formal. *Assenting* is willing. *Stipulating* is procedural. *Endorsing* lends your name. *Ratifying* makes it binding. *Consenting* exercises a right. *Allowing* admits a possibility. *Ceding* surrenders permanently. *Qualifying* narrows without surrendering.
 >
 > See also: [Yielding Reluctantly](#yielding-reluctantly) for the resistance-and-surrender end of this spectrum; [Agreeing and Disagreeing in Argument](#agreeing-and-disagreeing-in-argument) for the full agreement/disagreement range.
+
+---
+
+## Sadness and Melancholy
+
+All describe sorrow, but the *texture* of the feeling — its source, depth, and mode of expression — differs entirely.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **poignant** | sharply evocative, piercing the heart | not about the speaker's sadness but the *object's* power to wound — a poignant moment strikes the observer |
+| **plaintive** | expressing sorrow, especially in sound | the *auditory* dimension of grief — a plaintive cry, a plaintive melody; implies a quality heard in the voice |
+| **wistful** | full of yearning, often for something lost | softer and warmer than melancholy — wistfulness has hope in it, or at least the memory of something good |
+| **elegiac** | expressing sorrow for something past | *literary and tonal* — an elegiac passage mourns not a person but an era, a way of life, a vanished world |
+| **melancholic** | reflective, brooding sadness | the deepest interior state — melancholy is sadness that has settled into the bones; contemplative, not performative |
+| **lugubrious** | exaggeratedly or gloomily mournful | carries a faint accusation of *excess* — lugubrious sorrow is theatrical, perhaps self-indulgent |
+| **doleful** | expressing sorrow, mournful | plainer and more straightforward — a doleful face, a doleful song; the sorrow is visible but not analyzed |
+| **lachrymose** | tearful, given to weeping | the *physical* manifestation of grief — implies actual tears or their imminent approach |
+| **maudlin** | self-pityingly sentimental | the *moral failure* of sadness — maudlin grief has tipped into narcissistic wallowing |
+| **funereal** | having the solemn, oppressive quality of a funeral | *atmospheric* rather than emotional — a funereal silence, a funereal pace; describes the mood of a space |
+| **rueful** | expressing regret, often with a touch of humor | the lightest word here — rueful acknowledges a mistake with wry self-awareness; the opposite of self-pity |
+
+> Is the feeling sharp (*poignant*) or diffuse (*melancholic*)? Heard (*plaintive*) or seen (*doleful*)? About the past (*elegiac*) or about desire (*wistful*)? Excessive (*lugubrious*, *maudlin*) or restrained (*rueful*)? Each word puts the sentence in a different emotional key.
+
+---
+
+## Liveliness and Vitality
+
+All describe human energy, but the *quality* of that energy — its warmth, its social effect, its controllability — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **ebullient** | full of cheerful enthusiasm that bubbles over | irrepressible and warm — ebullience cannot be contained, like water boiling |
+| **exuberant** | filled with lively energy and excitement | broader and sometimes *excessive* — an exuberant performance may overwhelm |
+| **vivacious** | attractively lively and animated | specifically about *charm* — vivacity draws people in; liveliness as social grace |
+| **effervescent** | bubbly, vivacious | lighter than ebullient — a delightful surface fizz rather than deep emotional warmth |
+| **sprightly** | lively, energetic, full of spirit | implies *surprising* energy — a sprightly octogenarian; the liveliness defies expectation |
+| **buoyant** | cheerful and optimistic | the *physics metaphor* — buoyancy implies the capacity to rise back up after being pushed down |
+| **irrepressible** | impossible to control or restrain | the strongest word here — implies defiance as well as vitality; the energy cannot be dampened |
+| **jovial** | cheerful and friendly | warmer and more social — joviality is expansive good humor, often associated with physical heartiness |
+
+> Is this person's energy charming (*vivacious*), overwhelming (*exuberant*), sparkling (*effervescent*), resilient (*buoyant*), or ungovernable (*irrepressible*)? The wrong word mischaracterizes the personality.
+
+---
+
+## Weariness and Languor
+
+All describe depleted energy, but the *cause* and *quality* of the tiredness — pleasant, pathological, existential — differ completely.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **lassitude** | weariness, lack of energy | the most neutral and clinical — simply names the state of being tired |
+| **languor** | pleasant state of dreamy weariness | the crucial word: languor is *enjoyable* tiredness — the delicious heaviness of a warm afternoon |
+| **lethargy** | sluggishness, abnormal lack of energy | implies something *pathological* — the body or mind refuses to move |
+| **torpor** | state of mental or physical inactivity | deeper than lethargy — near-total shutdown, the hibernating state; the mind is *paralyzed* |
+| **listlessness** | lack of energy or enthusiasm | the *emotional* dimension — not physical exhaustion but the absence of desire to do anything |
+| **enervation** | feeling drained of energy by something external | implies something *took* the energy — the tiredness has a cause |
+| **ennui** | listless boredom from a lack of stimulation | the existential dimension — not just tiredness but dissatisfaction; nothing in the world seems worth doing |
+| **acedia** | spiritual sloth, apathy | the *medieval monastic* word — ennui's theological ancestor; implies a moral or spiritual failure, not just a mood |
+
+> Is the weariness pleasant (*languor*), pathological (*lethargy*), existential (*ennui*), spiritual (*acedia*), or simply the physical state (*lassitude*)? These words create entirely different narrative atmospheres.
+
+---
+
+## Composure Under Pressure
+
+All describe maintained calm, but the *source* and *style* of that composure — philosophical, social, temperamental — differ.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **equanimity** | calm composure under pressure | the broadest term — evenness of mind and temperament; implies a philosophical disposition |
+| **sangfroid** | composure under strain, especially danger | coolness when you should be *terrified* — implies grace under fire, not just routine composure |
+| **aplomb** | self-confidence in demanding situations | the *social* dimension — composure that others witness and admire; poise as performance |
+| **poise** | self-assured balance | the *physical metaphor* — a body in equilibrium; composure manifested in bearing and gesture |
+| **self-possession** | calm and confident control of oneself | implies *ownership* of one's reactions — the self-possessed person seems to choose their emotional state |
+| **imperturbable** | unable to be upset or excited | the strongest claim — not maintained calm but the *absence of disturbance*; nothing reaches the person |
+| **unflappable** | remaining calm in a crisis | more informal and endearing — handles chaos with good humor; resilience rather than invulnerability |
+
+> *Equanimity* is philosophical. *Sangfroid* is dangerous. *Aplomb* is elegant. *Self-possession* is controlled. *Imperturbable* is monolithic. *Unflappable* is human.
+
+---
+
+## Irritability and Bad Temper
+
+All describe being easily angered, but the *flavor* of the anger — explosive, whiny, combative, childish — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **irascible** | easily provoked to anger | the *disposition* itself — an irascible temperament means the threshold for anger is low |
+| **choleric** | hot-tempered, prone to sudden outbursts | from humor theory (excess yellow bile) — implies *explosive* anger that comes in bursts and then subsides |
+| **petulant** | childishly sulky or bad-tempered | implies *immaturity* — the petulant person pouts and stamps their feet; the anger is undignified |
+| **peevish** | easily irritated by unimportant things | implies *small-scale, chronic* irritability — peevish about noise, food; trivial grievances |
+| **querulous** | habitually complaining in a whining tone | the focus is on *mode of expression* — the querulous person does not rage but whines, often at length |
+| **cantankerous** | bad-tempered, argumentative, and difficult | implies *stubbornness combined with irritability* — picks fights and refuses to back down |
+| **fractious** | irritable, quarrelsome; hard to control | applies to people or *groups* — a fractious coalition, a fractious child; irritability that leads to disorder |
+| **truculent** | eager to argue or fight; aggressively defiant | the anger turns *outward* — the truculent person actively seeks confrontation |
+
+> *Irascible* is a low threshold. *Choleric* is explosive. *Petulant* is childish. *Peevish* is chronic and trivial. *Querulous* is whining. *Cantankerous* is combative and stubborn. *Fractious* causes disorder. *Truculent* seeks confrontation.
+
+---
+
+## Social Awkwardness and Rudeness
+
+All describe social failure, but the *nature* of the failure — ignorant, hostile, clumsy, oblivious — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **churlish** | rude in a mean-spirited, surly way | implies *deliberate* surliness — the person *could* be gracious but chooses not to be |
+| **boorish** | rough and ill-mannered | implies *ignorance* rather than malice — the boor simply does not know how to behave |
+| **loutish** | uncouth and aggressively rude | adds *physical* clumsiness and *menace* — boorish with an intimidating edge |
+| **gauche** | socially awkward; lacking grace | implies *embarrassment-inducing* clumsiness without hostility — the person means well but gets it wrong |
+| **uncouth** | lacking refinement or good manners | the broadest and most neutral term — simply means unpolished |
+| **crass** | lacking sensitivity, especially regarding social norms | implies *obliviousness to others' feelings* — a crass joke bulldozes through without noticing the damage |
+| **maladroit** | clumsy, bungling, especially in social situations | implies *incompetence in execution* — the intent may be fine but the delivery is disastrous |
+
+> A *churlish* person is deliberately rude. A *boorish* person is rude from ignorance. A *loutish* person is rude and threatening. A *gauche* person is awkwardly inept. A *crass* person is obliviously insensitive. A *maladroit* person bungles the execution. *Uncouth* is the catch-all.
+
+---
+
+## Arrogance and Contempt
+
+All describe social superiority, but *how the contempt is performed* differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **supercilious** | behaving as if one is superior, with an air of disdain | literally "raised eyebrow" — *silent* superiority expressed through bearing |
+| **haughty** | arrogantly superior and disdainful | the most straightforward — open, undisguised contempt |
+| **disdainful** | showing contempt for something considered unworthy | adds *judgment* — the disdainful person has considered the object and found it wanting |
+| **contemptuous** | showing contempt | the strongest and most *emotional* — active rejection, not just passive superiority |
+| **imperious** | arrogantly domineering, assuming authority | adds *command* — the imperious person expects obedience, not just deference |
+| **condescending** | patronizingly superior | the most *insidious* — poses as kindness while asserting superiority; lowering oneself only emphasizes the height |
+
+> *Supercilious* raises an eyebrow. *Haughty* stands openly tall. *Disdainful* passes judgment. *Contemptuous* reacts with disgust. *Imperious* issues commands. *Condescending* offers poisoned kindness. Each creates a different power dynamic.
+
+---
+
+## Friendliness and Warmth
+
+All describe positive social energy, but the *character* of the warmth differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **affable** | friendly, good-natured, easy to talk to | the most accessible — implies the absence of barriers; puts others at ease without effort |
+| **amiable** | friendly, pleasant, agreeable | warmer but less energetic — implies a sweet disposition rather than active social skill |
+| **genial** | friendly, cheerful, and warm | adds radiant energy — a genial host lights up the room |
+| **cordial** | warm and friendly, but sometimes politely formal | carries slight *stiffness* — cordial relations are friendly but measured |
+| **convivial** | lively, cheerful, and fond of company and feasting | the *social-event* word — implies food, drink, laughter, shared pleasure |
+| **gregarious** | fond of company, sociable | the *temperamental* word — describes the need for others; a gregarious person seeks company, warm or not |
+| **bonhomie** | cheerful friendliness, heartiness | the French import — implies physical heartiness and easy good nature; less refined than geniality |
+
+> *Affable* is easy. *Amiable* is sweet. *Genial* is radiant. *Cordial* is proper. *Convivial* is festive. *Gregarious* is social. *Bonhomie* is hearty.
+
+---
+
+## Generosity and Giving
+
+All describe giving, but the *type* of generosity — moral, material, institutional — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **magnanimous** | generous, especially toward a rival or enemy | the generosity is *moral* — rising above pettiness; you are magnanimous toward those you could justly resent |
+| **munificent** | extremely generous in giving | the generosity is *material and lavish* — a munificent donation; the scale of the gift matters |
+| **benevolent** | well-meaning, kindly; desiring to do good | the generosity is in the *intention* — benevolence does not require action, only goodwill |
+| **beneficent** | doing good; producing beneficial results | the generosity is in the *effect* — the goodwill has been translated into actual help |
+| **altruistic** | selflessly concerned for the welfare of others | the generosity is in *self-sacrifice* — the altruist gives at cost to themselves |
+| **philanthropic** | seeking to promote welfare through charitable action | the generosity is *institutional and organized* — systematic, large-scale giving |
+
+> A *magnanimous* victor spares the defeated. A *munificent* patron endows a hospital. A *benevolent* smile costs nothing. A *beneficent* policy changes lives. An *altruistic* donor saves a stranger. A *philanthropic* foundation distributes millions.
+
+---
+
+## Inexperience and Immaturity
+
+All describe the unformed mind, but the *moral judgment* attached to the greenness differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **callow** | inexperienced and immature | the harshest — implies an unappealing *rawness*; the callow youth has not yet been shaped by the world |
+| **naive** | lacking experience, wisdom, or judgment | the most neutral — naivety can be charming or simply factual; lacks the sting of callow |
+| **jejune** | naive, simplistic, superficial; also dull and lacking nourishment | adds an *intellectual* dimension — jejune work is thin and fails to engage seriously |
+| **sophomoric** | pretentiously intellectual but actually immature | the cruelest — implies the person *thinks* they are wise when they are obviously not; names the Dunning-Kruger effect |
+| **puerile** | childishly silly, immature | behavior appropriate in a child but *contemptible* in an adult — puerile humor, puerile arguments |
+| **green** | inexperienced, untried | the most forgiving — greenness implies *potential*; a green recruit will learn |
+| **fledgling** | young, inexperienced, just beginning | the kindest — a fledgling writer is just starting out; the word looks forward to flight |
+
+> *Callow* is raw. *Naive* is innocent. *Jejune* is thin. *Sophomoric* is self-deceived. *Puerile* is infantile. *Green* has potential. *Fledgling* will fly.
+
+---
+
+## Fleeting vs. Enduring
+
+All describe temporal duration, but the *quality* of the brevity or permanence — natural, beautiful, mechanical — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **ephemeral** | lasting a very short time | implies *natural brevity*, often with preciousness — an ephemeral bloom; the thing was never meant to last |
+| **evanescent** | quickly fading away | implies *delicate disappearance* — beautiful precisely because it is vanishing; an evanescent scent |
+| **transient** | lasting only a short time; passing through | implies *impermanence as a condition* — a transient guest, transient feelings; just passing through |
+| **fugacious** | fleeting, tending to disappear | rare, botanical/literary — implies the thing *actively flees* from your grasp (Latin *fugax*, "apt to flee") |
+| **transitory** | not permanent; brief | the most neutral — a transitory phase; the impermanence is expected and unremarkable |
+| **momentary** | lasting only a moment | the most strictly *temporal* — a momentary hesitation; a single instant of duration |
+| **perennial** | lasting an indefinitely long time; recurring | implies *cyclical renewal* — a perennial question keeps coming back, season after season |
+| **sempiternal** | eternal, everlasting | *without beginning or end* — theological/philosophical; distinct from perpetual (which could have had a beginning) |
+
+> *Ephemeral* things were always brief. *Evanescent* things are beautiful in their vanishing. *Transient* things are passing through. *Fugacious* things flee from your grasp. *Perennial* things return. *Sempiternal* things never end.
+
+---
+
+## Excess and Surplus
+
+All describe "too much," but the *nature* of the overabundance — economic, physical, aesthetic — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **plethora** | an excess, more than needed | often misused as a mere synonym for "many" — properly, a plethora implies the excess is a *problem* |
+| **surfeit** | an excessive amount, especially of food or drink | the *physical* dimension — surfeit implies satiation past the point of pleasure |
+| **glut** | an excessive supply that exceeds demand | the *economic* dimension — a glut drives down value; abundance that has become destructive |
+| **superfluous** | more than is needed, unnecessary | the most neutral — superfluity simply names what could be removed without loss |
+| **profusion** | an abundance, a lavish quantity | the *positive* excess — a profusion of flowers is beautiful; the word does not judge |
+| **repletion** | the state of being filled to satisfaction or beyond | the *internal experience* of having had enough — felt in the body |
+
+> A *plethora* is a problem. A *surfeit* is satiation. A *glut* is economic. The *superfluous* can be removed. A *profusion* is beautiful. *Repletion* is felt in the body.
+
+---
+
+## Moral Excess and Overindulgence
+
+All describe lives of excess, but the *character* of the dissolution — general, wasteful, corrupted, sexual — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **dissolute** | morally loose; lax in conduct regarding pleasure | implies *general* moral looseness — all standards have slipped |
+| **profligate** | recklessly extravagant; shamelessly immoral | adds *wastefulness* — the profligate burns through money, health, and reputation |
+| **debauched** | corrupted by excessive indulgence in sensual pleasures | implies *corruption from a former state* — the debauched nobleman was not always this way |
+| **licentious** | sexually or morally unrestrained | specifically *sexual* freedom taken too far — narrower than dissolute |
+| **intemperate** | lacking moderation; excessive | the broadest term — applies to drink, speech, behavior, or emotion; not necessarily sexual |
+| **dissipated** | overindulging in sensual pleasures; squandering resources | close to dissolute but with a stronger connotation of *wasting away* — the effects are visible on the body |
+
+> The *dissolute* have abandoned standards. The *profligate* are burning through everything. The *debauched* have been corrupted. The *licentious* have thrown off sexual restraint. The *intemperate* lack moderation. The *dissipated* show the visible toll.
+
+---
+
+## Omens and Portents
+
+All relate to signs of what is to come, but whether the sign is *neutral, positive, or threatening* — and how it is read — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **harbinger** | a person or thing that signals the approach of something | the harbinger *arrives before* the main event — a concrete precursor, not a feeling |
+| **portent** | an omen of something momentous, especially calamitous | implies *gravity* — portents are serious; rarely trivial |
+| **augury** | an omen, especially one interpreted from signs | implies an *interpretive act* — reading auguries is a practice; classical/divinatory connotations |
+| **presage** | an omen, or to foretell | can be verb or noun — the sign itself *actively foreshadows*; "the storm presaged disaster" |
+| **auspicious** | favorable, suggesting a positive outcome | from Latin *auspicium* (bird-watching for omens) — the *beginning* looks promising |
+| **propitious** | favorable, giving a good opportunity for success | the *conditions* are right — more about circumstances than about signs |
+| **ominous** | giving the impression that something bad is going to happen | implies *threatening foreboding* — always negative |
+
+> A *harbinger* arrives before the event. A *portent* is a weighty sign. *Augury* involves interpretation. A *presage* foreshadows. *Auspicious* beginnings suggest success. *Propitious* conditions enable it. *Ominous* signs warn of danger.
+
+---
+
+## Boasting and Empty Display
+
+All describe swagger and self-aggrandizement, but the *register* and *quality* of the boasting differ.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **rodomontade** | extravagant, arrogant boasting | literary — the boasting is so extreme it becomes theatrical; named after Rodomonte in Ariosto |
+| **gasconade** | boastful, swaggering talk | named after Gascons, reputed for bragging — implies a *cultural style* of vaunting |
+| **braggadocio** | empty bragging; also, a braggart | from Spenser's *Faerie Queene* — the bragging is hollow and the braggart ultimately contemptible |
+| **vainglorious** | excessively proud, given to empty boasting | a *character flaw* — excessive vanity about achievements, especially undeserved ones |
+| **bumptious** | crudely self-assertive; pushy and conceited | the boasting lacks *finesse* — bumptious is to vainglorious what boorish is to supercilious |
+
+> *Rodomontade* is theatrical. *Gasconade* is cultural swagger. *Braggadocio* is hollow pretense. *Vainglorious* is a character flaw. *Bumptious* is crude pushiness. See also: [Being Wordy](#being-wordy) for bombastic/grandiloquent (empty rhetoric rather than empty boasting).
+
+---
+
+## Softening the Blow
+
+All involve verbal indirection, but the *mechanism* and *motive* for avoiding directness differ.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **euphemism** | a mild word substituted for a harsh or blunt one | the *replacement itself* — "passed away" for "died"; the substitution is in the word choice |
+| **circumlocution** | using many words to avoid saying something directly | the indirection is in *sentence structure* — talking around a subject by taking the long route; almost always pejorative |
+| **periphrasis** | a roundabout way of speaking or writing | close to circumlocution but more *neutral* — periphrasis can be elegant ("the Bard of Avon" for Shakespeare) |
+| **anodyne** | deliberately bland and inoffensive | the softening drains *content* — an anodyne statement is not indirect but neutered; almost always negative |
+| **mealy-mouthed** | afraid to speak frankly; evasive | the softening is in the *character* of the speaker — they lack the courage to say what they mean |
+| **diplomatic** | skilled in handling delicate situations | the softening is *strategic and skilled* — a diplomatic response is tactful, not cowardly |
+
+> You use a *euphemism* when the word is too harsh. You resort to *circumlocution* when the topic is too sensitive. *Periphrasis* can be elegant. *Anodyne* has been drained of substance. *Mealy-mouthed* lacks nerve. *Diplomatic* chooses indirection wisely.
+
+---
+
+## The Showy and the Tasteless
+
+All describe visual or aesthetic excess, but the *nature* of the bad taste — bright, cheap, deceptive, sentimental — differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **garish** | obtrusively bright and showy | the *visual assault* — colors or decoration that hurt the eye; no attempt at sophistication |
+| **gaudy** | extravagantly bright or showy, lacking taste | slightly less aggressive — excessive *ornament* rather than raw brightness |
+| **ostentatious** | designed to impress or attract notice | the crucial addition of *intent* — the display is deliberate; this may or may not involve bad taste |
+| **meretricious** | superficially attractive but having no real value | the deepest cut — the attractiveness is a *lie*, a seduction masking emptiness; from Latin *meretrix*, "prostitute" |
+| **tawdry** | showy but cheap and of poor quality | the *class* dimension — tawdry things are tasteless AND cheap; carries condescension |
+| **kitsch** | art or decoration in poor taste due to excessive sentimentality | the *cultural-criticism* word — kitsch offers easy feeling without earning it |
+| **lurid** | unpleasantly bright; or sensationally vivid | double meaning — lurid colors assault the eye; lurid details assault the sensibility; both imply something unwholesome |
+
+> *Garish* is just bright. *Gaudy* is over-ornamented. *Ostentatious* is deliberately performative. *Meretricious* is deceptively attractive. *Tawdry* is cheap. *Kitsch* is sentimentally false. *Lurid* is unwholesomely vivid.
+
+---
+
+## Walking and Moving
+
+All describe human gait, but each verb reveals something different about the character's inner state.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **saunter** | walk in a slow, relaxed manner | implies leisure and *self-assurance* — the walk is the point; no urgent destination |
+| **amble** | walk at an easy, unhurried pace | gentler and less self-conscious than saunter — *aimless* without being performative |
+| **trudge** | walk slowly with heavy steps | the weight of the world in every footfall — implies exhaustion, obligation, or *dread* |
+| **plod** | walk heavily and slowly | duller than trudge — *mechanical* forward motion without emotional narrative |
+| **shamble** | shuffle, walk awkwardly | implies *physical dysfunction* — the gait of the ill, the old, or the undead |
+| **strut** | walk with a vain, proud gait | the body is performing *confidence or dominance* — announces self-regard to everyone present |
+| **swagger** | walk with an aggressive, self-important air | harder and more *threatening* than strut — carries an implicit challenge |
+| **slink** | move smoothly, quietly, and often guiltily | the *guilty or predatory* gait — a desire not to be noticed, combined with unsettling grace |
+| **skulk** | move stealthily, usually with sinister intent | darker than slink — implies *lurking, plotting*; the motion is furtive and the purpose suspect |
+| **sidle** | walk furtively, approaching sideways | the *oblique* approach — the walker does not want to be seen approaching directly |
+
+> A character *saunters* with confidence, *ambles* aimlessly, *trudges* in dread, *shambles* in decay, *struts* in vanity, *swaggers* in menace, *slinks* in guilt, *skulks* in malice, *sidles* in furtiveness. Every one tells you something about the inner state.
+
+---
+
+## Types of Humor and Wit
+
+All describe what makes something funny, but the *tone* and *intent* of the humor differ.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **droll** | amusing in an odd, understated way | the quietest humor — presents absurdity with a straight face and lets the audience find it |
+| **waggish** | humorous in a playful, mischievous way | lighter and more active — a deliberate poke, delivered with a grin |
+| **jocular** | fond of joking, habitually humorous | describes the *person* more than the remark — humor as social style |
+| **whimsical** | playfully quaint or fanciful | the *imagination* dimension — not joke-telling but the creation of unexpected, charming strangeness |
+| **sardonic** | grimly mocking, with world-weary bitterness | the darkest — sees through everything and finds it contemptible; the laughter is cold |
+| **mordant** | bitingly sharp with dark wit | close to sardonic but more *intellectual* — mordant humor dissects; sardonic humor dismisses |
+| **arch** | deliberately teasing or mischievous, often with raised eyebrow | the subtlest — carries its joke in delivery, not content; the humor is in the knowing tone |
+
+> *Droll* is quiet. *Waggish* is playful. *Jocular* is habitual. *Whimsical* is imaginative. *Sardonic* is bitter. *Mordant* is cutting. *Arch* is knowing. See also: [Harsh Criticism](#harsh-criticism) for sardonic/mordant in a hostile context.
+
+---
+
+## Softness of Light
+
+All describe gentle illumination, but the *source* and *quality* of the light differ.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **lambent** | softly bright or radiant | the gentlest light — plays over surfaces without harsh edges; also figurative: lambent wit |
+| **lustrous** | having a gentle sheen | implies *reflected* light from a smooth surface — lustrous hair, lustrous silk |
+| **luminous** | full of or shedding light | broader — implies *internal* light; a luminous face, a luminous idea; the source radiates |
+| **lucent** | glowing with or giving off light | more formal and literary — implies *translucency*; light passes through rather than bouncing off |
+| **opalescent** | showing varying colors like an opal | the *color* dimension — shifting, iridescent; a quality of light that cannot be pinned down |
+| **burnished** | polished to shine | the *worked* quality — the sheen was produced by effort; burnished gold testifies to labor |
+
+> *Lambent* light caresses. *Lustrous* light gleams. *Luminous* light radiates. *Lucent* light passes through. *Opalescent* light shifts. *Burnished* light was earned.
+
+---
+
+## Darkness and Gloom
+
+All describe absence of light, but the *literary texture* of the darkness differs.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **tenebrous** | dark, shadowy, obscure | the most literary and versatile — can describe a room, a mood, or a piece of writing |
+| **stygian** | extremely dark, as if of the underworld | the *mythological* register — darkness of death, of the River Styx; metaphysical weight |
+| **cimmerian** | very dark or gloomy | from Homer's Cimmerians, who lived in perpetual darkness; rarer and more literary than stygian |
+| **murky** | dark and gloomy, hard to see through | the most *physical* — murky water, murky shadows; implies something is hidden in the darkness |
+| **somber** | dark, dull, serious | bridges visual darkness and *emotional weight* — a somber room is both dim and solemn |
+| **gloaming** | twilight, dusk | not darkness itself but its *arrival* — the threshold between day and night; darkness in the act of coming |
+
+> *Tenebrous* is literary darkness. *Stygian* is mythological. *Cimmerian* is Homeric. *Murky* hides things. *Somber* is grave. *Gloaming* is the threshold.
+
+---
+
+## Beginnings and Emergence
+
+All describe things coming into being, but the *stage of development* and *attitude toward the future* differ.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **inchoate** | just beginning, not fully formed | implies *formlessness* and incompleteness — an inchoate idea has shape but not definition |
+| **incipient** | starting to emerge, in the earliest stages | more clinical — an incipient crisis shows first signs; emphasis on *initial appearance* |
+| **nascent** | just coming into existence | the most hopeful — implies birth and *promise*; a nascent democracy, a nascent talent |
+| **embryonic** | in early developmental stages | the biological metaphor — embryonic plans develop according to internal logic but are not yet viable |
+| **fledgling** | young, inexperienced, just beginning | applies to *agents* — a fledgling company will eventually take flight; looks forward with hope |
+| **burgeoning** | beginning to grow rapidly | the *turning point* — something burgeoning has passed the earliest stage and entered acceleration |
+
+> *Inchoate* is still shapeless. *Incipient* just showed first signs. *Nascent* is freshly born. *Embryonic* is developing internally. *Fledgling* is young but promising. *Burgeoning* is already accelerating.
+
+---
+
+## Longing and Yearning
+
+All describe desire for the absent, but the *quality* of the longing — gentle, bitter, existential, specific — differs. Several loan-words fill gaps English cannot natively cover.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **wistful** | full of yearning, often for something past | gentle, contemplative longing that looks backward without despair |
+| **nostalgic** | sentimentally longing for the past | the most common and least precise — cheapened by overuse, but names the fundamental experience |
+| **hiraeth** | deep longing for a lost homeland (Welsh) | the place longed for may no longer exist or may never have existed in the form remembered |
+| **saudade** | melancholic longing for something absent (Portuguese) | bittersweet and may coexist with acceptance — *savors* the absence rather than fighting it |
+| **sehnsucht** | intense longing for something distant or unattainable (German) | the longing is for something you may never have had — C.S. Lewis called it "the inconsolable longing" |
+
+> *Wistful* looks backward gently. *Nostalgia* remembers sentimentally. *Hiraeth* aches for a home that may not exist. *Saudade* savors absence. *Sehnsucht* reaches toward the unreachable.
 
 ---
 
