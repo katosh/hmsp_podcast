@@ -2126,3 +2126,24 @@ These sub-clusters address specific legal distinctions that are routinely confus
 | **culpable** | "you're to blame" | deserving of blame; implies a morally blameworthy mental state | stronger than responsible -- *culpability* attaches when you knew or should have known your conduct was wrong; in criminal law, levels of culpability include purposeful, knowing, reckless, and negligent |
 
 > A person who caused a car accident is *responsible* (they caused it). They are *liable* if a court orders them to pay damages (civil). They are *culpable* if they were driving drunk (morally and legally blameworthy). You can be *responsible* without being *liable* (no duty of care owed), and *liable* without being *culpable* (strict liability requires no fault at all).
+
+---
+
+## Genuine and Real
+
+All mean "not fake," but each certifies realness in a different way — and two mark the opposite pole.
+
+| Word | What it really means | Key distinction |
+|------|---------------------|-----------------|
+| **genuine** | actually what it appears to be | the plain, unmarked term — *genuine leather*, *genuine concern*; stresses material reality over pretense |
+| **authentic** | of undisputed origin or authorship | emphasizes *provenance* — an authentic Vermeer, authentic cuisine; also used for personal integrity: "living an authentic life" |
+| **bona fide** | made in good faith; not fraudulent | Latin legal term that stresses *sincerity of intent* — a bona fide offer, a bona fide member; implies the claim has been *verified* |
+| **veritable** | used as an emphatic intensifier: "in every sense of the word" | does NOT verify authenticity — it *amplifies*; always pre-nominal and hyperbolic: "a veritable feast," "a veritable labyrinth"; never used to certify origin or counter a fraud claim |
+| **legitimate** | conforming to law, rules, or accepted standards | adds a *normative* dimension the others lack — a legitimate heir, a legitimate grievance; implies rightful status, not just realness |
+| **unfeigned** | not pretended; spontaneous | applied almost exclusively to *emotions and reactions* — unfeigned delight, unfeigned surprise; the negation of feigning |
+| **ersatz** | an inferior substitute for the real thing | the *opposite* pole — ersatz coffee (made from chicory), ersatz charm; German loanword implying a wartime or makeshift replacement |
+| **spurious** | false or fake, especially in a way intended to deceive | also the opposite pole, but stresses *deception* rather than inferiority — spurious claims, spurious documents; implies someone is trying to pass off a fake |
+
+> An *authentic* painting has verified provenance. A *genuine* smile is not forced. A *bona fide* offer is made in good faith. A *veritable* avalanche of emails is just a lot of emails (not a real avalanche). A *legitimate* complaint meets the threshold for being taken seriously. *Unfeigned* joy is spontaneous. An *ersatz* version is a cheap stand-in. A *spurious* claim is deliberately false.
+>
+> **Usage trap:** *Veritable* is the odd one out — it never means "verified as real." Saying "a veritable Picasso" means "so good it might as well be a Picasso," NOT "confirmed to be a Picasso." For that, use *authentic* or *bona fide*.

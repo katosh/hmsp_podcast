@@ -1,0 +1,3 @@
+[submodule "vocab_trainer"]
+	path = vocab_trainer
+	url = iar:baregits/vocab_trainer.git
